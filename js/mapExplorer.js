@@ -24,10 +24,11 @@ export function initMapExplorer(datasets) {
     scrollWheelZoom: true,
   });
 
-  // Reusable Modern / Period Map Engine (index.html renders its own interactive boundaries)
+  // Reusable Modern / Period Atlas / Historic Aerial Engine
   const mainStatusEl = document.getElementById("main-period-status");
   const btnModern = document.getElementById("main-basemap-modern");
   const btnPeriod = document.getElementById("main-basemap-period");
+  const btnAerial = document.getElementById("main-basemap-aerial");
 
   const periodMap = createPeriodMapController(map, {
     initialMode: "modern",
@@ -37,17 +38,17 @@ export function initMapExplorer(datasets) {
     onStateChange(info) {
       if (mainStatusEl) {
         mainStatusEl.textContent = info.periodLabel;
-        mainStatusEl.classList.toggle("is-period", info.mode === "period");
+        mainStatusEl.classList.toggle("is-period", info.mode !== "modern");
       }
     },
   });
 
-  [btnModern, btnPeriod].forEach((btn) => {
+  const mainBasemapBtns = [btnModern, btnPeriod, btnAerial];
+  mainBasemapBtns.forEach((btn) => {
     if (!btn) return;
     btn.addEventListener("click", () => {
       const next = btn.dataset.basemap;
-      btnModern?.classList.toggle("active", next === "modern");
-      btnPeriod?.classList.toggle("active", next === "period");
+      mainBasemapBtns.forEach((b) => b?.classList.toggle("active", b.dataset.basemap === next));
       periodMap.setMode(next);
     });
   });

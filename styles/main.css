@@ -2372,13 +2372,89 @@ code {
   font-weight: 600;
 }
 
-/* Override default OSM archival sepia filter when showing real Period Aerials or Bare-Earth LiDAR */
-.toronto-map.is-period-aerial .leaflet-tile-pane {
-  filter: contrast(1.04) brightness(1.02);
+/* Period Atlas vintage parchment canvas & Historic Aerial framing */
+.toronto-map.is-period-atlas {
+  background: #f1e8d6;
+  box-shadow: inset 0 0 42px rgba(96, 72, 42, 0.16);
 }
 
-.toronto-map.is-period-terrain .leaflet-tile-pane {
-  filter: sepia(32%) saturate(65%) brightness(1.08) contrast(0.9);
+.toronto-map.is-period-aerial {
+  background: #ebe2d0;
+}
+
+.toronto-map.is-period-aerial .leaflet-tile-pane {
+  filter: contrast(1.05) brightness(1.03);
+}
+
+/* Period Atlas Dynamic Serif Cartographic Typography */
+.atlas-label {
+  background: transparent;
+  border: none;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.atlas-label span {
+  display: inline-block;
+  font-family: var(--font-serif);
+  text-shadow:
+    0 1px 2px rgba(241, 232, 214, 0.96),
+    0 -1px 2px rgba(241, 232, 214, 0.96),
+    1px 0 2px rgba(241, 232, 214, 0.96),
+    -1px 0 2px rgba(241, 232, 214, 0.96);
+}
+
+.atlas-label-water span {
+  font-size: 0.95rem;
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  color: #365e73;
+  text-shadow: 0 1px 3px rgba(193, 214, 224, 0.9);
+}
+
+.atlas-label-water_sm span {
+  font-size: 0.72rem;
+  font-style: italic;
+  letter-spacing: 0.1em;
+  color: #3d687d;
+  text-shadow: 0 1px 2px rgba(193, 214, 224, 0.9);
+}
+
+.atlas-label-river span {
+  font-size: 0.68rem;
+  font-style: italic;
+  color: #2f657a;
+}
+
+.atlas-label-city span {
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: #2b1d14;
+}
+
+.atlas-label-muni span {
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #4f463d;
+  opacity: 0.85;
+}
+
+.atlas-label-village span {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #4a3a2d;
+}
+
+.atlas-label-landmark span {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #6b4628;
 }
 
 /* Responsive */

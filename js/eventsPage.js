@@ -119,6 +119,7 @@ async function initEventsPage() {
 
   const btnBasemapModern = document.getElementById("story-basemap-modern");
   const btnBasemapPeriod = document.getElementById("story-basemap-period");
+  const btnBasemapAerial = document.getElementById("story-basemap-aerial");
   const plateToggleWrap = document.getElementById("story-plate-toggle-wrap");
   const plateToggle = document.getElementById("story-plate-toggle");
   const periodStatusBar = document.getElementById("story-period-status");
@@ -137,11 +138,11 @@ async function initEventsPage() {
       initialYear: 1793,
       includeBoundaryVectors: true,
       includeArchivalPlate: true,
-      plateOpacity: 0.48,
+      plateOpacity: 0.44,
       onStateChange(info) {
         if (periodStatusBar) {
           periodStatusBar.textContent = info.periodLabel;
-          periodStatusBar.classList.toggle("is-period", info.mode === "period");
+          periodStatusBar.classList.toggle("is-period", info.mode !== "modern");
         }
         if (plateToggleWrap) {
           plateToggleWrap.hidden = !(info.mode === "period" && info.hasArchivalPlate);
@@ -149,12 +150,12 @@ async function initEventsPage() {
       },
     });
 
-    [btnBasemapModern, btnBasemapPeriod].forEach((btn) => {
+    const storyBasemapBtns = [btnBasemapModern, btnBasemapPeriod, btnBasemapAerial];
+    storyBasemapBtns.forEach((btn) => {
       if (!btn) return;
       btn.addEventListener("click", () => {
         const next = btn.dataset.basemap;
-        btnBasemapModern?.classList.toggle("active", next === "modern");
-        btnBasemapPeriod?.classList.toggle("active", next === "period");
+        storyBasemapBtns.forEach((b) => b?.classList.toggle("active", b.dataset.basemap === next));
         periodMap.setMode(next);
       });
     });

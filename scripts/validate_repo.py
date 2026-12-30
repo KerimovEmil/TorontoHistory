@@ -198,6 +198,15 @@ def validate_all() -> list[str]:
             if not v.get("source_ids"):
                 errors.append(f"vignettes.json entry {v.get('id')} has no source_ids")
 
+    # 4d. Validate Period Atlas cartographic context citations
+    atlas_ctx_path = DATA_DIR / "physical" / "period_atlas_context.json"
+    if atlas_ctx_path.exists():
+        atlas_ctx = load_json(atlas_ctx_path)
+        ctx_refs: set[str] = set()
+        collect_source_ids(atlas_ctx, ctx_refs)
+        if ctx_refs - valid_source_ids:
+            errors.append(f"period_atlas_context.json references unknown source_ids: {sorted(ctx_refs - valid_source_ids)}")
+
     # 5. Validate historical maps catalog & local WebP previews
     map_schema = load_json(SCHEMAS_DIR / "historical_map.schema.json")
     map_data = load_json(DATA_DIR / "maps" / "catalog.json")

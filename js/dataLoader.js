@@ -4,17 +4,23 @@
 
 const cache = new Map();
 
-export async function fetchJSON(relativePath) {
+export function fetchJSON(relativePath) {
   if (cache.has(relativePath)) {
     return cache.get(relativePath);
   }
-  const resp = await fetch(relativePath);
-  if (!resp.ok) {
-    throw new Error(`Failed to fetch ${relativePath} (${resp.status})`);
-  }
-  const data = await resp.json();
-  cache.set(relativePath, data);
-  return data;
+  const promise = fetch(relativePath)
+    .then((resp) => {
+      if (!resp.ok) {
+        throw new Error(`Failed to fetch ${relativePath} (${resp.status})`);
+      }
+      return resp.json();
+    })
+    .catch((err) => {
+      cache.delete(relativePath);
+      throw err;
+    });
+  cache.set(relativePath, promise);
+  return promise;
 }
 
 export async function loadCoreDatasets() {
