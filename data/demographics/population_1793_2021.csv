@@ -1,0 +1,57 @@
+year,boundary_definition_id,municipality,population,is_estimate,census_type,source_ids,notes
+1797,town_of_york,Town of York,241,False,Colonial return,firth-town-of-york-champlain-society,Early garrison and townspeople return compiled in Firth (Town of York).
+1805,town_of_york,Town of York,473,False,Colonial return,firth-town-of-york-champlain-society,Town of York municipal assessment return.
+1812,town_of_york,Town of York,703,False,Colonial return,firth-town-of-york-champlain-society,Population on the eve of the War of 1812 and the 1813 Battle of York.
+1820,town_of_york,Town of York,1240,False,Colonial return,firth-town-of-york-champlain-society,Post-war recovery and British immigration.
+1830,town_of_york,Town of York,2860,False,Colonial return,firth-town-of-york-champlain-society,Rapid pre-incorporation commercial growth.
+1834,old_toronto_contemporaneous,City of Toronto (Old),9252,False,Incorporation census,firth-town-of-york-champlain-society;cot-archives-history,"Population at incorporation of the City of Toronto on March 6, 1834 (City & Liberties)."
+1851,old_toronto_contemporaneous,City of Toronto (Old),30775,False,Census of Canada,statcan-historical-censuses-1851-1996,Includes surge from Irish Famine immigration (1847–1851).
+1861,old_toronto_contemporaneous,City of Toronto (Old),44821,False,Census of Canada,statcan-historical-censuses-1851-1996,Post-railway arrival industrial expansion.
+1871,old_toronto_contemporaneous,City of Toronto (Old),56092,False,First Dominion Census,statcan-historical-censuses-1851-1996,First census following Canadian Confederation (1867).
+1881,old_toronto_contemporaneous,City of Toronto (Old),86415,False,Census of Canada,statcan-historical-censuses-1851-1996,Prior to the major 1883–1891 suburban annexation wave.
+1891,old_toronto_contemporaneous,City of Toronto (Old),181215,False,Census of Canada,statcan-historical-censuses-1851-1996;borealis-fortin-2023-annexations,"More than doubled in a decade following annexations of Yorkville (1883), Brockton (1884), Riverdale, and Parkdale (1889)."
+1901,old_toronto_contemporaneous,City of Toronto (Old),208040,False,Census of Canada,statcan-historical-censuses-1851-1996,Turn-of-the-century industrial core.
+1911,old_toronto_contemporaneous,City of Toronto (Old),376471,False,Census of Canada,statcan-historical-censuses-1851-1996;borealis-fortin-2023-annexations,"Reflects 1905–1910 annexations (Rosedale, East Toronto, West Toronto Junction, Earlscourt) and heavy immigration."
+1921,old_toronto_contemporaneous,City of Toronto (Old),521893,False,Census of Canada,statcan-historical-censuses-1851-1996,Includes North Toronto and Moore Park annexed in December 1912.
+1931,old_toronto_contemporaneous,City of Toronto (Old),631207,False,Census of Canada,statcan-historical-censuses-1851-1996,Great Depression onset; outer townships begin growing faster than core.
+1941,old_toronto_contemporaneous,City of Toronto (Old),667457,False,Census of Canada,statcan-historical-censuses-1851-1996,Wartime manufacturing mobilization.
+1951,old_toronto_contemporaneous,City of Toronto (Old),675754,False,Census of Canada,statcan-historical-censuses-1851-1996,Pre-Metro peak for pre-1967 Old Toronto boundaries.
+1956,old_toronto_contemporaneous,City of Toronto (Old),667706,False,Quinquennial Census,statcan-historical-censuses-1851-1996,"Suburban shift toward North York, Scarborough, and Etobicoke."
+1961,old_toronto_contemporaneous,City of Toronto (Old),672407,False,Census of Canada,statcan-historical-censuses-1851-1996,High-rise apartment boom begins in central neighbourhoods.
+1966,old_toronto_contemporaneous,City of Toronto (Old),664584,False,Quinquennial Census,statcan-historical-censuses-1851-1996,Final census before 1967 annexation of Forest Hill and Swansea.
+1971,old_toronto_contemporaneous,City of Toronto (Old),712786,False,Census of Canada,statcan-historical-censuses-1851-1996;borealis-fortin-2023-annexations,"Includes Forest Hill and Swansea (annexed Jan 1, 1967); peak population of Old Toronto until post-2006 condo boom."
+1976,old_toronto_contemporaneous,City of Toronto (Old),633318,False,Quinquennial Census,statcan-historical-censuses-1851-1996,Shrinking household sizes and suburbanization.
+1981,old_toronto_contemporaneous,City of Toronto (Old),599217,False,Census of Canada,statcan-historical-censuses-1851-1996,Post-war trough for Old Toronto inner-city population.
+1986,old_toronto_contemporaneous,City of Toronto (Old),612289,False,Quinquennial Census,statcan-historical-censuses-1851-1996,Inner-city residential revitalization begins.
+1991,old_toronto_contemporaneous,City of Toronto (Old),635395,False,Census of Canada,statcan-historical-censuses-1851-1996,Continued downtown intensification.
+1996,old_toronto_contemporaneous,City of Toronto (Old),653734,False,Quinquennial Census,statcan-historical-censuses-1851-1996,"Final census before January 1, 1998 amalgamation."
+1861,metro_amalgamated_footprint,Toronto (Modern Footprint),65085,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,"Combined population of Old Toronto plus York, Etobicoke, and Scarborough townships within modern city limits."
+1871,metro_amalgamated_footprint,Toronto (Modern Footprint),75903,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1881,metro_amalgamated_footprint,Toronto (Modern Footprint),113128,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1891,metro_amalgamated_footprint,Toronto (Modern Footprint),165740,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1901,metro_amalgamated_footprint,Toronto (Modern Footprint),238080,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1911,metro_amalgamated_footprint,Toronto (Modern Footprint),409992,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1921,metro_amalgamated_footprint,Toronto (Modern Footprint),611483,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1931,metro_amalgamated_footprint,Toronto (Modern Footprint),818348,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1941,metro_amalgamated_footprint,Toronto (Modern Footprint),909928,False,Reconstructed Constant Geography,statcan-historical-censuses-1851-1996,
+1951,metro_amalgamated_footprint,Toronto (Modern Footprint),1117470,False,Census of Canada,statcan-historical-censuses-1851-1996,Crosses 1 million residents across the 13 municipalities that formed Metro Toronto in 1954.
+1956,metro_amalgamated_footprint,Metropolitan Toronto,1358028,False,Quinquennial Census,statcan-historical-censuses-1851-1996,First census under Municipality of Metropolitan Toronto.
+1961,metro_amalgamated_footprint,Metropolitan Toronto,1618787,False,Census of Canada,statcan-historical-censuses-1851-1996,
+1966,metro_amalgamated_footprint,Metropolitan Toronto,1881691,False,Quinquennial Census,statcan-historical-censuses-1851-1996,
+1971,metro_amalgamated_footprint,Metropolitan Toronto,2089729,False,Census of Canada,statcan-historical-censuses-1851-1996,"Crosses 2 million residents; rapid growth in North York, Scarborough, and Etobicoke."
+1976,metro_amalgamated_footprint,Metropolitan Toronto,2124291,False,Quinquennial Census,statcan-historical-censuses-1851-1996,
+1981,metro_amalgamated_footprint,Metropolitan Toronto,2137395,False,Census of Canada,statcan-historical-censuses-1851-1996,
+1986,metro_amalgamated_footprint,Metropolitan Toronto,2192721,False,Quinquennial Census,statcan-historical-censuses-1851-1996,
+1991,metro_amalgamated_footprint,Metropolitan Toronto,2275771,False,Census of Canada,statcan-historical-censuses-1851-1996,
+1996,metro_amalgamated_footprint,Metropolitan Toronto,2385421,False,Quinquennial Census,statcan-historical-censuses-1851-1996,"Final census before January 1, 1998 amalgamation; exact sum of the 6 former municipalities."
+1996,metro_constituent_municipality,Old Toronto,653734,False,Quinquennial Census,statcan-historical-censuses-1851-1996;cot-open-former-municipalities,
+1996,metro_constituent_municipality,North York,589653,False,Quinquennial Census,statcan-historical-censuses-1851-1996;cot-open-former-municipalities,
+1996,metro_constituent_municipality,Scarborough,558960,False,Quinquennial Census,statcan-historical-censuses-1851-1996;cot-open-former-municipalities,
+1996,metro_constituent_municipality,Etobicoke,328718,False,Quinquennial Census,statcan-historical-censuses-1851-1996;cot-open-former-municipalities,
+1996,metro_constituent_municipality,York,146534,False,Quinquennial Census,statcan-historical-censuses-1851-1996;cot-open-former-municipalities,
+1996,metro_constituent_municipality,East York,107822,False,Quinquennial Census,statcan-historical-censuses-1851-1996;cot-open-former-municipalities,
+2001,metro_amalgamated_footprint,City of Toronto (Amalgamated),2481494,False,Census of Population,statcan-census-2001-2021,First census of the amalgamated single-tier City of Toronto.
+2006,metro_amalgamated_footprint,City of Toronto (Amalgamated),2503281,False,Census of Population,statcan-census-2001-2021,
+2011,metro_amalgamated_footprint,City of Toronto (Amalgamated),2615060,False,Census of Population,statcan-census-2001-2021,
+2016,metro_amalgamated_footprint,City of Toronto (Amalgamated),2731571,False,Census of Population,statcan-census-2001-2021,
+2021,metro_amalgamated_footprint,City of Toronto (Amalgamated),2794356,False,Census of Population,statcan-census-2001-2021;cot-open-neighbourhood-profiles,Most recent complete Statistics Canada census count (CSD 3520005).

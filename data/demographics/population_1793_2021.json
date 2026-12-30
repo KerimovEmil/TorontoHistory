@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "description": "Disambiguated historical population counts for Toronto (1797–2021) tagged by exact municipal boundary definition.",
+  "records": [
+    {
+      "year": 1797,
+      "boundary_definition_id": "town_of_york",
+      "municipality": "Town of York",
+      "population": 241,
+      "is_estimate": false,
+      "census_type": "Colonial return",
+      "notes": "Early garrison and townspeople return compiled in Firth (Town of York).",
+      "source_ids": [
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "year": 1805,
+      "boundary_definition_id": "town_of_york",
+      "municipality": "Town of York",
+      "population": 473,
+      "is_estimate": false,
+      "census_type": "Colonial return",
+      "notes": "Town of York municipal assessment return.",
+      "source_ids": [
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "year": 1812,
+      "boundary_definition_id": "town_of_york",
+      "municipality": "Town of York",
+      "population": 703,
+      "is_estimate": false,
+      "census_type": "Colonial return",
+      "notes": "Population on the eve of the War of 1812 and the 1813 Battle of York.",
+      "source_ids": [
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "year": 1820,
+      "boundary_definition_id": "town_of_york",
+      "municipality": "Town of York",
+      "population": 1240,
+      "is_estimate": false,
+      "census_type": "Colonial return",
+      "notes": "Post-war recovery and British immigration.",
+      "source_ids": [
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "year": 1830,
+      "boundary_definition_id": "town_of_york",
+      "municipality": "Town of York",
+      "population": 2860,
+      "is_estimate": false,
+      "census_type": "Colonial return",
+      "notes": "Rapid pre-incorporation commercial growth.",
+      "source_ids": [
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "year": 1834,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 9252,
+      "is_estimate": false,
+      "census_type": "Incorporation census",
+      "notes": "Population at incorporation of the City of Toronto on March 6, 1834 (City & Liberties).",
+      "source_ids": [
+        "firth-town-of-york-champlain-society",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "year": 1851,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 30775,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Includes surge from Irish Famine immigration (1847–1851).",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1861,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 44821,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Post-railway arrival industrial expansion.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1871,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 56092,
+      "is_estimate": false,
+      "census_type": "First Dominion Census",
+      "notes": "First census following Canadian Confederation (1867).",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1881,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 86415,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Prior to the major 1883–1891 suburban annexation wave.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1891,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 181215,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "More than doubled in a decade following annexations of Yorkville (1883), Brockton (1884), Riverdale, and Parkdale (1889).",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "borealis-fortin-2023-annexations"
+      ]
+    },
+    {
+      "year": 1901,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 208040,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Turn-of-the-century industrial core.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1911,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 376471,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Reflects 1905–1910 annexations (Rosedale, East Toronto, West Toronto Junction, Earlscourt) and heavy immigration.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "borealis-fortin-2023-annexations"
+      ]
+    },
+    {
+      "year": 1921,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 521893,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Includes North Toronto and Moore Park annexed in December 1912.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1931,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 631207,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Great Depression onset; outer townships begin growing faster than core.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1941,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 667457,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Wartime manufacturing mobilization.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1951,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 675754,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Pre-Metro peak for pre-1967 Old Toronto boundaries.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1956,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 667706,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "Suburban shift toward North York, Scarborough, and Etobicoke.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1961,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 672407,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "High-rise apartment boom begins in central neighbourhoods.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1966,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 664584,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "Final census before 1967 annexation of Forest Hill and Swansea.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1971,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 712786,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Includes Forest Hill and Swansea (annexed Jan 1, 1967); peak population of Old Toronto until post-2006 condo boom.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "borealis-fortin-2023-annexations"
+      ]
+    },
+    {
+      "year": 1976,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 633318,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "Shrinking household sizes and suburbanization.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1981,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 599217,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Post-war trough for Old Toronto inner-city population.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1986,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 612289,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "Inner-city residential revitalization begins.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1991,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 635395,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Continued downtown intensification.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "municipality": "City of Toronto (Old)",
+      "population": 653734,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "Final census before January 1, 1998 amalgamation.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1861,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 65085,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "notes": "Combined population of Old Toronto plus York, Etobicoke, and Scarborough townships within modern city limits.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1871,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 75903,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1881,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 113128,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1891,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 165740,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1901,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 238080,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1911,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 409992,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1921,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 611483,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1931,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 818348,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1941,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 909928,
+      "is_estimate": false,
+      "census_type": "Reconstructed Constant Geography",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1951,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Toronto (Modern Footprint)",
+      "population": 1117470,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Crosses 1 million residents across the 13 municipalities that formed Metro Toronto in 1954.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1956,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 1358028,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "First census under Municipality of Metropolitan Toronto.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1961,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 1618787,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1966,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 1881691,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1971,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 2089729,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "notes": "Crosses 2 million residents; rapid growth in North York, Scarborough, and Etobicoke.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1976,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 2124291,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1981,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 2137395,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1986,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 2192721,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1991,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 2275771,
+      "is_estimate": false,
+      "census_type": "Census of Canada",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "Metropolitan Toronto",
+      "population": 2385421,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "notes": "Final census before January 1, 1998 amalgamation; exact sum of the 6 former municipalities.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_constituent_municipality",
+      "municipality": "Old Toronto",
+      "population": 653734,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_constituent_municipality",
+      "municipality": "North York",
+      "population": 589653,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_constituent_municipality",
+      "municipality": "Scarborough",
+      "population": 558960,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_constituent_municipality",
+      "municipality": "Etobicoke",
+      "population": 328718,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_constituent_municipality",
+      "municipality": "York",
+      "population": 146534,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_constituent_municipality",
+      "municipality": "East York",
+      "population": 107822,
+      "is_estimate": false,
+      "census_type": "Quinquennial Census",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    },
+    {
+      "year": 2001,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "City of Toronto (Amalgamated)",
+      "population": 2481494,
+      "is_estimate": false,
+      "census_type": "Census of Population",
+      "notes": "First census of the amalgamated single-tier City of Toronto.",
+      "source_ids": [
+        "statcan-census-2001-2021"
+      ]
+    },
+    {
+      "year": 2006,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "City of Toronto (Amalgamated)",
+      "population": 2503281,
+      "is_estimate": false,
+      "census_type": "Census of Population",
+      "source_ids": [
+        "statcan-census-2001-2021"
+      ]
+    },
+    {
+      "year": 2011,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "City of Toronto (Amalgamated)",
+      "population": 2615060,
+      "is_estimate": false,
+      "census_type": "Census of Population",
+      "source_ids": [
+        "statcan-census-2001-2021"
+      ]
+    },
+    {
+      "year": 2016,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "City of Toronto (Amalgamated)",
+      "population": 2731571,
+      "is_estimate": false,
+      "census_type": "Census of Population",
+      "source_ids": [
+        "statcan-census-2001-2021"
+      ]
+    },
+    {
+      "year": 2021,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "municipality": "City of Toronto (Amalgamated)",
+      "population": 2794356,
+      "is_estimate": false,
+      "census_type": "Census of Population",
+      "notes": "Most recent complete Statistics Canada census count (CSD 3520005).",
+      "source_ids": [
+        "statcan-census-2001-2021",
+        "cot-open-neighbourhood-profiles"
+      ]
+    }
+  ]
+}

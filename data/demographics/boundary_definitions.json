@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "description": "Disambiguates historical Toronto municipal geographies so demographic time series never mix incompatible city boundaries.",
+  "definitions": [
+    {
+      "id": "town_of_york",
+      "label": "Town of York (1793–1833)",
+      "start_year": 1793,
+      "end_year": 1833,
+      "approx_area_km2": 1.6,
+      "notes": "Unincorporated colonial capital town plot along Toronto Harbour prior to incorporation as the City of Toronto in March 1834.",
+      "source_ids": [
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "id": "old_toronto_contemporaneous",
+      "label": "Former City of Toronto (Contemporaneous Annexed Limits, 1834–1997)",
+      "start_year": 1834,
+      "end_year": 1997,
+      "approx_area_km2": 97.15,
+      "notes": "Reflects the legal corporate limits of the City of Toronto at each census year as it expanded via 51 annexations (1834–1967, culminating with Forest Hill and Swansea in 1967).",
+      "source_ids": [
+        "borealis-fortin-2023-annexations",
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "id": "metro_amalgamated_footprint",
+      "label": "Modern City of Toronto Footprint (Constant Geography: Metro Toronto 1954–1997 / Amalgamated City 1998–Present)",
+      "start_year": 1861,
+      "end_year": null,
+      "approx_area_km2": 630.2,
+      "notes": "Constant-geography series summing Old Toronto, York, East York, North York, Etobicoke, and Scarborough (and their predecessor York County townships/villages) to match the modern 630.2 km² City of Toronto (CSD 3520005).",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "statcan-census-2001-2021",
+        "cot-open-regional-boundary"
+      ]
+    },
+    {
+      "id": "metro_constituent_municipality",
+      "label": "Individual Former Metro Toronto Municipality (Pre-1998)",
+      "start_year": 1951,
+      "end_year": 1996,
+      "approx_area_km2": null,
+      "notes": "Disaggregated census counts for the six lower-tier municipalities of Metropolitan Toronto prior to January 1, 1998 amalgamation.",
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-open-former-municipalities"
+      ]
+    }
+  ]
+}

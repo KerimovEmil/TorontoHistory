@@ -1,0 +1,24 @@
+[project]
+name = "toronto-history"
+version = "0.1.0"
+description = "Authoritative, strictly cited historical geospatial, demographic, cartographic, and timeline archive for Toronto."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "jsonschema>=4.23.0",
+    "Pillow>=10.4.0",
+    "pyproj>=3.6.1",
+    "pyshp>=2.3.1",
+    "shapely>=2.0.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"

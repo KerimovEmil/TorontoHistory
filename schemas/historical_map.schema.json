@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://torontohistory.local/schemas/historical_map.schema.json",
+  "title": "TorontoHistory Historical Map Catalog Schema",
+  "type": "object",
+  "required": ["schema_version", "maps"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "maps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "year",
+          "title",
+          "cartographer",
+          "archive_source",
+          "license",
+          "commercial_use_allowed",
+          "approx_bbox_wgs84",
+          "high_res_source_url",
+          "source_ids"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "year": { "type": "integer", "minimum": 1600, "maximum": 2100 },
+          "title": { "type": "string", "minLength": 3 },
+          "cartographer": { "type": "string" },
+          "archive_source": { "type": "string" },
+          "call_number": { "type": ["string", "null"] },
+          "license": { "type": "string" },
+          "commercial_use_allowed": { "type": "boolean" },
+          "approx_bbox_wgs84": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": { "type": "number" }
+          },
+          "high_res_source_url": { "type": "string", "pattern": "^https?://" },
+          "georeferenced_tile_url": { "type": ["string", "null"] },
+          "local_preview_path": { "type": ["string", "null"] },
+          "local_preview_sha256": { "type": ["string", "null"] },
+          "local_preview_bytes": { "type": ["integer", "null"] },
+          "image_dimensions": {
+            "type": ["array", "null"],
+            "minItems": 2,
+            "maxItems": 2,
+            "items": { "type": "integer" }
+          },
+          "notes": { "type": "string" },
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+          }
+        }
+      }
+    }
+  }
+}

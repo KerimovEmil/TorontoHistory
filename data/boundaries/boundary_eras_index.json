@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-30T05:05:18Z",
+  "annexation_keyframe_years": [
+    1834,
+    1883,
+    1884,
+    1887,
+    1888,
+    1889,
+    1890,
+    1893,
+    1903,
+    1905,
+    1906,
+    1907,
+    1908,
+    1909,
+    1910,
+    1912,
+    1914,
+    1920,
+    1921,
+    1922,
+    1923,
+    1924,
+    1925,
+    1930,
+    1934,
+    1947,
+    1950,
+    1954,
+    1967
+  ],
+  "eras": [
+    {
+      "era_id": "pre_1793_indigenous",
+      "label": "Pre-1793: Indigenous Homelands, Portage Trails & Treaties",
+      "start_year": -1000,
+      "end_year": 1793,
+      "layers": [
+        "data/boundaries/indigenous_treaties.geojson"
+      ],
+      "description": "Huron-Wendat, Haudenosaunee, and Mississaugas of the Credit presence along the Toronto Carrying Place Trail; 1750 Fort Rouill\u00e9; 1787/1805 Treaty 13 Toronto Purchase.",
+      "source_ids": [
+        "cirnac-treaty-13-toronto-purchase",
+        "cirnac-williams-treaties-1923",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
+      "era_id": "1793_1834_town_of_york",
+      "label": "1793\u20131834: Town of York (Capital of Upper Canada)",
+      "start_year": 1793,
+      "end_year": 1834,
+      "layers": [
+        "data/boundaries/town_of_york_1793_1834.geojson",
+        "data/physical/shoreline_evolution.geojson"
+      ],
+      "description": "Aitken 10-block founding plan (1793) and 1797 westward New Town extension along the natural Lake Ontario shoreline.",
+      "source_ids": [
+        "firth-town-of-york-champlain-society",
+        "tpl-digital-archive-maps",
+        "cot-open-shoreline-evolution"
+      ]
+    },
+    {
+      "era_id": "1834_1882_early_city",
+      "label": "1834\u20131882: Incorporation of Toronto & Early Wards",
+      "start_year": 1834,
+      "end_year": 1882,
+      "layers": [
+        "data/boundaries/annexations_1834_1967.geojson",
+        "data/boundaries/wards_1834_1914.geojson"
+      ],
+      "filter_max_year": 1882,
+      "description": "City of Toronto incorporated March 6, 1834 (City & Liberties) bounded roughly by Bathurst, Bloor/Queen, Parliament/Don River, and Lake Ontario.",
+      "source_ids": [
+        "borealis-fortin-2023-annexations",
+        "borealis-fortin-2022-wards",
+        "ontario-statutes-city-of-toronto-acts"
+      ]
+    },
+    {
+      "era_id": "1883_1914_great_annexations",
+      "label": "1883\u20131914: The Great Annexation & Streetcar Boom",
+      "start_year": 1883,
+      "end_year": 1914,
+      "layers": [
+        "data/boundaries/annexations_1834_1967.geojson",
+        "data/boundaries/wards_1834_1914.geojson",
+        "data/physical/streetcar_routes_1861_1961.geojson"
+      ],
+      "filter_max_year": 1914,
+      "description": "Rapid annexation of Yorkville (1883), Brockton (1884), Parkdale (1889), Rosedale (1905), East Toronto (1908), West Toronto Junction (1909), Earlscourt (1910), North Toronto & Moore Park (1912).",
+      "source_ids": [
+        "borealis-fortin-2023-annexations",
+        "borealis-fortin-2022-streetcars"
+      ]
+    },
+    {
+      "era_id": "1915_1953_interwar_consolidation",
+      "label": "1915\u20131953: Interwar Growth & Harbourfront Reclamation",
+      "start_year": 1915,
+      "end_year": 1953,
+      "layers": [
+        "data/boundaries/annexations_1834_1967.geojson",
+        "data/physical/shoreline_evolution.geojson"
+      ],
+      "filter_max_year": 1953,
+      "description": "Minor border adjustments to the City of Toronto while surrounding York County townships (North York, Etobicoke, Scarborough, York, East York) suburbanize rapidly.",
+      "source_ids": [
+        "borealis-fortin-2023-annexations",
+        "cot-open-shoreline-evolution"
+      ]
+    },
+    {
+      "era_id": "1954_1997_metro_toronto",
+      "label": "1954\u20131997: Municipality of Metropolitan Toronto",
+      "start_year": 1954,
+      "end_year": 1997,
+      "layers": [
+        "data/boundaries/metro_municipalities_1954_1997.geojson",
+        "data/boundaries/annexations_1834_1967.geojson"
+      ],
+      "description": "Two-tier Metro Toronto federation established Jan 1, 1954 (originally 13 municipalities), consolidated in 1967 into 6 municipalities (Old Toronto annexing Forest Hill & Swansea, plus York, East York, North York, Etobicoke, and Scarborough).",
+      "source_ids": [
+        "cot-open-former-municipalities",
+        "ontario-statutes-city-of-toronto-acts"
+      ]
+    },
+    {
+      "era_id": "1998_present_amalgamated",
+      "label": "1998\u2013Present: Amalgamated City of Toronto (Megacity)",
+      "start_year": 1998,
+      "end_year": null,
+      "layers": [
+        "data/boundaries/city_boundary_1998_present.geojson",
+        "data/boundaries/neighbourhoods_modern.geojson"
+      ],
+      "description": "Dissolution of Metro Toronto and merger of the six lower-tier municipalities into a single-tier City of Toronto on January 1, 1998.",
+      "source_ids": [
+        "cot-open-regional-boundary",
+        "cot-open-neighbourhoods",
+        "ontario-statutes-city-of-toronto-acts"
+      ]
+    }
+  ]
+}

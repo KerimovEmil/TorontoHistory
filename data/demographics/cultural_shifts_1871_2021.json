@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "description": "Documented shifts in Toronto's ethnocultural composition, foreign-born share, and immigration waves from Confederation to the 2021 Census.",
+  "methodology_note": "Historical Canadian censuses changed classification methodologies across eras (e.g., paternal 'racial/ethnic origin' in 1871–1971 vs. self-reported 'population group / visible minority' and multiple ethnic origins in 1996–2021). Categories are reported faithfully to each era's official Statistics Canada definitions.",
+  "snapshots": [
+    {
+      "year": 1871,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "total_population": 56092,
+      "era_summary": "Overwhelmingly British & Irish Protestant/Catholic city (~93% British Isles origin) with small German, French, and Black (Underground Railroad refugee) communities.",
+      "highlights": [
+        {
+          "group": "British Isles Origin (English, Irish, Scottish)",
+          "share_pct": 93.4
+        },
+        {
+          "group": "German Origin",
+          "share_pct": 1.8
+        },
+        {
+          "group": "French Origin",
+          "share_pct": 1.0
+        },
+        {
+          "group": "African / Black Origin",
+          "share_pct": 0.9
+        },
+        {
+          "group": "Other Origins",
+          "share_pct": 2.9
+        }
+      ],
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1911,
+      "boundary_definition_id": "old_toronto_contemporaneous",
+      "total_population": 376471,
+      "era_summary": "Early industrial immigration wave diversifies St. John's Ward ('The Ward'): rapid growth in Jewish (Eastern European), Italian, and early Chinese communities alongside continued British migration.",
+      "highlights": [
+        {
+          "group": "British Isles Origin",
+          "share_pct": 86.2
+        },
+        {
+          "group": "Jewish Origin",
+          "share_pct": 4.8
+        },
+        {
+          "group": "German Origin",
+          "share_pct": 2.6
+        },
+        {
+          "group": "Italian Origin",
+          "share_pct": 1.2
+        },
+        {
+          "group": "French Origin",
+          "share_pct": 1.3
+        },
+        {
+          "group": "Chinese, Black & Other Origins",
+          "share_pct": 3.9
+        }
+      ],
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "year": 1951,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "total_population": 1117470,
+      "era_summary": "Eve of postwar transformation: British Isles ancestry remains the majority (~73%), while Jewish, Italian, Ukrainian, Polish, and French communities expand rapidly.",
+      "highlights": [
+        {
+          "group": "British Isles Origin",
+          "share_pct": 72.7
+        },
+        {
+          "group": "Jewish Origin",
+          "share_pct": 5.3
+        },
+        {
+          "group": "French Origin",
+          "share_pct": 2.9
+        },
+        {
+          "group": "Italian Origin",
+          "share_pct": 2.5
+        },
+        {
+          "group": "Ukrainian & Polish Origins",
+          "share_pct": 4.5
+        },
+        {
+          "group": "Other Origins",
+          "share_pct": 12.1
+        }
+      ],
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 1971,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "total_population": 2089729,
+      "era_summary": "Post-WWII Southern & Eastern European boom (Italian, Portuguese, Greek, Polish, Ukrainian) reshapes Metro Toronto; 1967 points-based immigration reform opens major Caribbean and Asian migration.",
+      "highlights": [
+        {
+          "group": "British Isles Origin",
+          "share_pct": 56.9
+        },
+        {
+          "group": "Italian Origin",
+          "share_pct": 10.3
+        },
+        {
+          "group": "German Origin",
+          "share_pct": 4.4
+        },
+        {
+          "group": "French Origin",
+          "share_pct": 3.5
+        },
+        {
+          "group": "Jewish Origin",
+          "share_pct": 4.1
+        },
+        {
+          "group": "Greek, Portuguese, Chinese, Caribbean & Other",
+          "share_pct": 20.8
+        }
+      ],
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
+      "year": 1996,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "total_population": 2385421,
+      "era_summary": "Metro Toronto approaches majority-immigrant status (~48% foreign-born); Chinese, South Asian, Black/Caribbean, and Filipino populations expand sharply across Scarborough, North York, and downtown.",
+      "foreign_born_pct": 47.6,
+      "visible_minority_pct": 36.9,
+      "highlights": [
+        {
+          "group": "Not a Visible Minority (predominantly European)",
+          "share_pct": 62.6
+        },
+        {
+          "group": "Chinese",
+          "share_pct": 9.8
+        },
+        {
+          "group": "Black",
+          "share_pct": 8.0
+        },
+        {
+          "group": "South Asian",
+          "share_pct": 7.9
+        },
+        {
+          "group": "Filipino",
+          "share_pct": 3.1
+        },
+        {
+          "group": "Latin American, West Asian, Korean, Arab & Other",
+          "share_pct": 8.6
+        }
+      ],
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "year": 2021,
+      "boundary_definition_id": "metro_amalgamated_footprint",
+      "total_population": 2794356,
+      "era_summary": "One of the most multicultural cities in the world: 55.7% identify as racialized/visible minority and 46.6% are foreign-born immigrants speaking 180+ languages.",
+      "foreign_born_pct": 46.6,
+      "visible_minority_pct": 55.7,
+      "highlights": [
+        {
+          "group": "European / Not a Visible Minority",
+          "share_pct": 43.5
+        },
+        {
+          "group": "South Asian",
+          "share_pct": 14.0
+        },
+        {
+          "group": "Chinese",
+          "share_pct": 10.7
+        },
+        {
+          "group": "Black",
+          "share_pct": 9.6
+        },
+        {
+          "group": "Filipino",
+          "share_pct": 6.2
+        },
+        {
+          "group": "Latin American",
+          "share_pct": 3.3
+        },
+        {
+          "group": "West Asian",
+          "share_pct": 2.5
+        },
+        {
+          "group": "Southeast Asian",
+          "share_pct": 2.0
+        },
+        {
+          "group": "Korean",
+          "share_pct": 1.5
+        },
+        {
+          "group": "Arab",
+          "share_pct": 1.5
+        },
+        {
+          "group": "Indigenous Identity",
+          "share_pct": 0.8
+        },
+        {
+          "group": "Japanese, Multiple & Other Visible Minorities",
+          "share_pct": 4.4
+        }
+      ],
+      "source_ids": [
+        "statcan-census-2001-2021",
+        "cot-open-neighbourhood-profiles"
+      ]
+    }
+  ]
+}

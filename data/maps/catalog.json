@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "maps": [
+    {
+      "id": "1792-bouchette-toronto-harbour",
+      "year": 1792,
+      "title": "Plan of Toronto Harbour (Pre-Founding Natural Peninsula & Bay)",
+      "cartographer": "Joseph Bouchette",
+      "archive_source": "Library and Archives Canada / Toronto Public Library",
+      "call_number": "TPL Baldwin Collection / LAC NMC",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.44,
+        43.6,
+        -79.31,
+        43.67
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_Toronto_Harbour,_Joseph_Bouchette,_1792.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1792-bouchette-toronto-harbour.webp",
+      "local_preview_sha256": "36875d2b68ecfada66648d3ac02de0bbfc370f3400dea5daa5b2946a01be3be8",
+      "local_preview_bytes": 312952,
+      "image_dimensions": [
+        2000,
+        1511
+      ],
+      "notes": "Captures the natural sandbar peninsula (before the 1858 Eastern Gap breach), Ashbridges Bay marsh, and Toronto Bay prior to Simcoe's founding of York.",
+      "source_ids": [
+        "lac-cartographic-collection",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1793-aitken-plan-of-york-harbour",
+      "year": 1793,
+      "title": "Plan of York Harbour Surveyed by Order of Lieut.-Gov. Simcoe",
+      "cartographer": "Alexander Aitken",
+      "archive_source": "Library and Archives Canada / Toronto Public Library",
+      "call_number": "LAC NMC 0016419",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.44,
+        43.6,
+        -79.32,
+        43.67
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Plan_of_York_harbour_surveyed_by_order_of_Lieut._Govr._Simcoe_by_A._Aitken.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1793-aitken-plan-of-york-harbour.webp",
+      "local_preview_sha256": "fe3cb88666e2e4945c0dab88eed9d668099bde81ff185d8148f1ced34164926a",
+      "local_preview_bytes": 243776,
+      "image_dimensions": [
+        1920,
+        1403
+      ],
+      "notes": "Founding survey showing the original 10-block Town of York grid, Garrison (Fort York), and natural shoreline.",
+      "source_ids": [
+        "lac-cartographic-collection",
+        "tpl-digital-archive-maps",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1818-phillpotts-plan-of-york",
+      "year": 1818,
+      "title": "Plan of York (Post-War of 1812 Town, Fort York & Garrison Creek)",
+      "cartographer": "George Phillpotts (Royal Engineers)",
+      "archive_source": "City of Toronto Archives / Toronto Public Library",
+      "call_number": "TPL MT-109",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.42,
+        43.63,
+        -79.35,
+        43.66
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:1818Phillpotts.mt-109x.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1818-phillpotts-plan-of-york.webp",
+      "local_preview_sha256": "ec53810399f682bbf61e5df67f98845339919f6a301328edfd6731c7dc4c4d97",
+      "local_preview_bytes": 766176,
+      "image_dimensions": [
+        2000,
+        1750
+      ],
+      "notes": "Detailed Royal Engineers survey showing post-1813 rebuilt Fort York, Garrison Creek, and the New Town westward grid.",
+      "source_ids": [
+        "tpl-digital-archive-maps",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1834-chewett-city-of-toronto-and-liberties",
+      "year": 1834,
+      "title": "City of Toronto and Liberties (Incorporation Plan)",
+      "cartographer": "James Grant Chewett",
+      "archive_source": "Toronto Public Library (Baldwin Collection)",
+      "call_number": "TPL 912.71354 C32",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.44,
+        43.62,
+        -79.34,
+        43.68
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:City_of_Toronto_and_Liberties,_1834.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1834-chewett-city-of-toronto-and-liberties.webp",
+      "local_preview_sha256": "63df25fc3a3def701ee8651384416781dc8e6c32fc5a740120710d8e43262a66",
+      "local_preview_bytes": 130616,
+      "image_dimensions": [
+        1920,
+        1060
+      ],
+      "notes": "Documents Toronto's exact 1834 incorporation boundaries, the five original wards, and the surrounding Liberties.",
+      "source_ids": [
+        "tpl-digital-archive-maps",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1842-cane-topographical-plan",
+      "year": 1842,
+      "title": "Topographical Plan of the City and Liberties of Toronto",
+      "cartographer": "James Cane",
+      "archive_source": "Toronto Public Library / City of Toronto Archives",
+      "call_number": "TPL Baldwin Collection 1842",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.43,
+        43.62,
+        -79.34,
+        43.68
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Toronto_Cane_map_1842.jpg",
+      "georeferenced_tile_url": "https://www.arcgis.com/home/item.html?id=d38469bfb363441d98b21f239adfd0a3",
+      "local_preview_path": "data/maps/keyframes/1842-cane-topographical-plan.webp",
+      "local_preview_sha256": "4838e1bbfca2a59c5d8bb3465acae4fc88578faf547e2b639e82267cb45b2784",
+      "local_preview_bytes": 787208,
+      "image_dimensions": [
+        1813,
+        2000
+      ],
+      "notes": "Building-footprint-level topographical survey of early Victorian Toronto prior to railway arrival and Esplanade landfill.",
+      "source_ids": [
+        "tpl-digital-archive-maps",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1851-dennis-topographical-plan",
+      "year": 1851,
+      "title": "Topographical Plan of the City of Toronto from Actual Survey",
+      "cartographer": "J. Stoughton Dennis, Provincial Land Surveyor",
+      "archive_source": "Toronto Public Library / Library and Archives Canada",
+      "call_number": "TPL / LAC 1851",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.44,
+        43.62,
+        -79.34,
+        43.68
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Topographical_plan_of_the_city_of_Toronto,_in_the_province_of_Canada,_from_actual_survey,_by_J_Stoughton_Dennis,_Provincial_land_surveyor._(29652746254).jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1851-dennis-topographical-plan.webp",
+      "local_preview_sha256": "fb25481bc013e453dafa31f326de11c4cf968903dd01762c72aad38ddec09f06",
+      "local_preview_bytes": 572750,
+      "image_dimensions": [
+        1920,
+        1433
+      ],
+      "notes": "Shows rapid post-1847 urban growth on the eve of railway construction and harbourfront reclamation.",
+      "source_ids": [
+        "tpl-digital-archive-maps",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1858-boulton-toronto",
+      "year": 1858,
+      "title": "Plan of the City of Toronto (1858)",
+      "cartographer": "W.S. & H.C. Boulton",
+      "archive_source": "Toronto Public Library / City of Toronto Archives",
+      "call_number": "TPL Boulton Atlas 1858",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.44,
+        43.62,
+        -79.34,
+        43.68
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Toronto_in_1858.jpg",
+      "georeferenced_tile_url": "https://www.arcgis.com/home/item.html?id=d38469bfb363441d98b21f239adfd0a3",
+      "local_preview_path": "data/maps/keyframes/1858-boulton-toronto.webp",
+      "local_preview_sha256": "b696fe6d53acaa23d7dbf54c9a7d7080dff164c4b8bb789e98fbf445aefe04c2",
+      "local_preview_bytes": 427048,
+      "image_dimensions": [
+        1920,
+        1541
+      ],
+      "notes": "Illustrates the newly built Esplanade railway corridor and the 1858 shoreline right as the Toronto Peninsula became the Toronto Islands.",
+      "source_ids": [
+        "tpl-digital-archive-maps",
+        "cot-open-shoreline-evolution",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1886-don-river-straightening-plan",
+      "year": 1886,
+      "title": "Don River Straightening / Don Improvement Plan (1886)",
+      "cartographer": "City of Toronto Engineer's Department",
+      "archive_source": "City of Toronto Archives",
+      "call_number": "City of Toronto Archives 1886",
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.37,
+        43.64,
+        -79.33,
+        43.67
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Don_River_Straightening_Plan,_1886.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1886-don-river-straightening-plan.webp",
+      "local_preview_sha256": "ab5a79015f84d98018f6631c39e1a15602a813fd023b0dad91559bc4767fdfec",
+      "local_preview_bytes": 195366,
+      "image_dimensions": [
+        2000,
+        1044
+      ],
+      "notes": "Engineering plan for channelizing the meandering Lower Don River—a decision being reversed over 130 years later by the 2017–2025 Port Lands Flood Protection naturalization.",
+      "source_ids": [
+        "cot-archives-history",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1894-toronto-railways-and-harbour",
+      "year": 1894,
+      "title": "Map of Toronto Railways and Harbourfront (1894)",
+      "cartographer": "Historical Municipal / Railway Survey",
+      "archive_source": "Toronto Public Library / Wikimedia Commons",
+      "call_number": null,
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.48,
+        43.61,
+        -79.3,
+        43.7
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Map_of_toronto_railways,_1894.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1894-toronto-railways-and-harbour.webp",
+      "local_preview_sha256": "4b7130ee858060057cea3d9fa904d57602aa72bc75dd1506ece61f5d5b5375b4",
+      "local_preview_bytes": 554420,
+      "image_dimensions": [
+        1920,
+        1693
+      ],
+      "notes": "Captures late-19th-century industrial rail corridors, Belt Line Railway, and post-1883–1889 annexed city borders.",
+      "source_ids": [
+        "tpl-digital-archive-maps",
+        "wikimedia-commons-toronto-maps"
+      ]
+    },
+    {
+      "id": "1912-toronto-streetcar-map",
+      "year": 1912,
+      "title": "Toronto Streetcar & Municipal Network Map (1912)",
+      "cartographer": "Toronto Railway Company / Municipal Publication",
+      "archive_source": "City of Toronto Archives / Wikimedia Commons",
+      "call_number": null,
+      "license": "Public Domain",
+      "commercial_use_allowed": true,
+      "approx_bbox_wgs84": [
+        -79.5,
+        43.61,
+        -79.28,
+        43.73
+      ],
+      "high_res_source_url": "https://commons.wikimedia.org/wiki/File:Toronto_streetcar_map_-1912.jpg",
+      "georeferenced_tile_url": null,
+      "local_preview_path": "data/maps/keyframes/1912-toronto-streetcar-map.webp",
+      "local_preview_sha256": "40189bbbcebe0bdf0b5988019b1e1e87f8eec1aee5cef12ba8d27557b0271270",
+      "local_preview_bytes": 386002,
+      "image_dimensions": [
+        2000,
+        1521
+      ],
+      "notes": "Snapshot of Toronto at the culmination of its Great Annexation wave (North Toronto, West Toronto, East Toronto) connected by electric streetcar lines.",
+      "source_ids": [
+        "cot-archives-history",
+        "borealis-fortin-2022-streetcars",
+        "wikimedia-commons-toronto-maps"
+      ]
+    }
+  ]
+}
