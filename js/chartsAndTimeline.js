@@ -224,11 +224,13 @@ export function initDemographicsCharts(populationData, culturalData) {
     },
   });
 
-  // 3. Cultural & Immigration Shifts Interactive Explorer (1871–2021)
+  // 3. Cultural & Immigration Shifts Interactive Explorer (moved to dedicated culture.html)
+  const cultCanvas = document.getElementById("cultural-chart");
+  if (!cultCanvas) return;
   const pillsEl = document.getElementById("cultural-year-pills");
   const summaryEl = document.getElementById("cultural-era-summary");
   const metaEl = document.getElementById("cultural-meta");
-  const cultCtx = document.getElementById("cultural-chart").getContext("2d");
+  const cultCtx = cultCanvas.getContext("2d");
 
   const cultChart = new Chart(cultCtx, {
     type: "bar",

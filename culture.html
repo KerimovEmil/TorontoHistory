@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethnocultural &amp; Immigration Shifts (1871–2021) — TorontoHistory</title>
+  <meta name="description" content="Explore how Toronto transformed from 93.4% British Isles origin in 1871 to one of the world's most multicultural cities by the 2021 Census, backed by official Statistics Canada records." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js 4.4 -->
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/culturePage.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="index.html#atlas" class="nav-link">Borders &amp; Map</a>
+        <a href="index.html#timeline" class="nav-link">Major Events</a>
+        <a href="index.html#demographics" class="nav-link">Population</a>
+        <a href="culture.html" class="nav-link active" aria-current="page">Culture &amp; Immigration</a>
+        <a href="index.html#maps-gallery" class="nav-link">Archival Maps</a>
+        <a href="index.html#sources" class="nav-link">Sources</a>
+      </nav>
+
+      <div class="header-meta">
+        <a href="index.html" class="btn-secondary header-back-btn">&larr; Main Atlas</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Band -->
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Official Censuses · 1871–2021</p>
+          <h1>Ethnocultural &amp; Immigration Shifts</h1>
+          <p class="hero-lead">
+            Across 150 years of official Canadian censuses, Toronto evolved from a predominantly British and Irish colonial city into one of the world's most diverse global metropolises.
+          </p>
+        </div>
+        <dl class="hero-metrics" aria-label="150-year demographic arc">
+          <div class="metric-item">
+            <dt>1871 British Isles Share</dt>
+            <dd>93.4% <span class="metric-unit">56,092 pop.</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>2021 Visible Minority</dt>
+            <dd>55.7% <span class="metric-unit">2.79M pop.</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>2021 Foreign-Born</dt>
+            <dd>46.6% <span class="metric-unit">180+ languages</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Benchmark Censuses</dt>
+            <dd>6 <span class="metric-unit">1871–2021</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Primary Interactive Composition Studio -->
+    <section class="content-section culture-studio-section" aria-labelledby="studio-heading">
+      <div class="section-intro culture-intro-compact">
+        <h2 id="studio-heading">Census-by-Census Composition Explorer</h2>
+        <p class="section-subtitle">Select any benchmark census along the fixed timeline rail below, use left/right arrow keys, or press Play to step through 150 years of demographic change.</p>
+      </div>
+
+      <!-- Fixed-Geometry Timeline Stepper Bar (Zero Layout Shift) -->
+      <div class="timeline-stepper-bar" id="timeline-stepper-bar" role="region" aria-label="Census year timeline controls">
+        <div class="stepper-transport">
+          <button type="button" id="btn-prev-year" class="btn-secondary stepper-btn" aria-label="Previous census year">&larr; Prev</button>
+          <button type="button" id="btn-play-culture" class="btn-primary stepper-play-btn" aria-label="Play census timeline">
+            <span id="culture-play-icon">&#9654;</span> <span id="culture-play-label">Play</span>
+          </button>
+          <button type="button" id="btn-next-year" class="btn-secondary stepper-btn" aria-label="Next census year">Next &rarr;</button>
+        </div>
+
+        <div class="census-rail" id="census-rail" role="tablist" aria-label="Select benchmark census year"></div>
+      </div>
+
+      <!-- Main Fixed-Height 2-Column Stage -->
+      <div class="culture-stage-grid">
+        <article class="chart-card culture-chart-card">
+          <div class="culture-chart-top">
+            <div>
+              <h3 id="stage-chart-title">Census Composition</h3>
+              <p class="chart-note" id="stage-boundary-note">Official Statistics Canada distribution</p>
+            </div>
+            <span class="year-badge" id="stage-year-badge">2021</span>
+          </div>
+
+          <!-- 100% Proportional Composition Strip -->
+          <div class="composition-strip-wrap">
+            <div class="composition-strip" id="composition-strip" role="img" aria-label="100 percent proportional composition bar"></div>
+          </div>
+
+          <div class="chart-canvas-wrap culture-canvas-wrap">
+            <canvas id="culture-main-chart"></canvas>
+          </div>
+        </article>
+
+        <aside class="chart-card culture-context-card" aria-live="polite">
+          <div class="culture-context-top">
+            <span class="year-label">Benchmark Census</span>
+            <div class="culture-big-year" id="context-year">2021</div>
+            <span class="boundary-chip" id="context-boundary-label">Modern City of Toronto Footprint</span>
+          </div>
+
+          <div class="culture-kpi-grid" id="context-kpis"></div>
+
+          <div class="culture-narrative-block">
+            <h4>Historical Context</h4>
+            <p id="context-summary"></p>
+          </div>
+
+          <div class="culture-sources-block">
+            <span class="mini-label">Primary Citations</span>
+            <div id="context-citations" class="culture-citation-links"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 150-Year Structural Arc & Side-by-Side Comparison -->
+    <section class="content-section section-tinted" aria-labelledby="compare-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Long-Term Trajectory &amp; Direct Comparison</p>
+        <h2 id="compare-heading">150 Years of Diversification at a Glance</h2>
+        <p class="section-subtitle">Track the long-term shift from a British-majority city to a pluralistic global metropolis, or compare any two benchmark censuses side by side.</p>
+      </div>
+
+      <div class="culture-compare-grid">
+        <article class="chart-card">
+          <div class="chart-card-header">
+            <div>
+              <h3>Majority European / British Isles vs. All Other Communities (1871–2021)</h3>
+              <p class="chart-note">Click any census point on the chart to jump the explorer above to that year.</p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-canvas-sm">
+            <canvas id="culture-arc-chart"></canvas>
+          </div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-card-header">
+            <div>
+              <h3>Side-by-Side Era Comparison</h3>
+              <p class="chart-note">Contrast total population and top recorded communities between any two census benchmarks.</p>
+            </div>
+          </div>
+
+          <div class="compare-selectors">
+            <label class="compare-select-label">
+              <span>Era A</span>
+              <select id="compare-select-a" aria-label="Select first census year to compare"></select>
+            </label>
+            <span class="compare-vs" aria-hidden="true">vs.</span>
+            <label class="compare-select-label">
+              <span>Era B</span>
+              <select id="compare-select-b" aria-label="Select second census year to compare"></select>
+            </label>
+          </div>
+
+          <div class="compare-columns" id="compare-columns"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Related Cultural & Immigration Milestones + Methodology -->
+    <section class="content-section" aria-labelledby="milestones-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Historical Context &amp; Census Methodology</p>
+        <h2 id="milestones-heading">Key Demographic &amp; Cultural Turning Points</h2>
+        <p class="section-subtitle">Sourced milestones from the repository timeline explaining the waves of migration and policy reforms behind the census numbers.</p>
+      </div>
+
+      <div class="timeline-grid" id="culture-milestones-grid"></div>
+
+      <div class="methodology-callout" id="methodology-callout">
+        <h3>Census Classification Methodology Note</h3>
+        <p id="methodology-text"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory</strong> — Open-source historical archive (<a href="https://github.com/KerimovEmil/TorontoHistory" target="_blank" rel="noopener">GitHub Repository</a>). <a href="index.html">Return to Main Atlas</a>.</p>
+      <p class="footer-note">Every statistic traces directly to verified Statistics Canada records in <code>sources/registry.json</code>.</p>
+    </div>
+  </footer>
+</body>
+</html>
