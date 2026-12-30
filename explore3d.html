@@ -93,10 +93,11 @@
           </div>
 
           <div class="layers-panel">
-            <h3>3D Color Mode</h3>
-            <div class="color-mode-group" role="group" aria-label="3D building color mode">
-              <button type="button" class="pill-btn active" id="mode-era" data-mode="era">Architectural Era</button>
-              <button type="button" class="pill-btn" id="mode-source" data-mode="source">Data Provenance</button>
+            <h3>3D Architectural Style</h3>
+            <div class="color-mode-group" role="group" aria-label="3D building style mode">
+              <button type="button" class="pill-btn active" id="mode-realistic" data-mode="realistic">Realistic</button>
+              <button type="button" class="pill-btn" id="mode-era" data-mode="era">Era Colors</button>
+              <button type="button" class="pill-btn" id="mode-source" data-mode="source">Provenance</button>
             </div>
             <div class="legend-3d" id="legend-3d"></div>
 
@@ -108,7 +109,7 @@
                 <span>Annexation Borders <small>(1834–1967)</small></span>
               </label>
               <label class="layer-toggle">
-                <input type="checkbox" id="toggle-3d-shoreline" checked />
+                <input type="checkbox" id="toggle-3d-shoreline" />
                 <span class="swatch swatch-shoreline"></span>
                 <span>Historical Shoreline <small>(1818–1910)</small></span>
               </label>
@@ -129,7 +130,19 @@
         </aside>
 
         <div class="map-stage">
-          <div id="map-3d" class="toronto-map" role="application" aria-label="Interactive 3D historical map of Toronto"></div>
+          <div class="map-3d-topbar">
+            <div class="basemap-switcher" role="group" aria-label="3D lighting atmosphere">
+              <button type="button" class="basemap-btn active" id="light-golden" data-light="golden">Golden Hour</button>
+              <button type="button" class="basemap-btn" id="light-noon" data-light="noon">Midday</button>
+              <button type="button" class="basemap-btn" id="light-night" data-light="night">Night</button>
+            </div>
+            <div class="basemap-switcher" role="group" aria-label="3D ground basemap">
+              <button type="button" class="basemap-btn active" id="ground-streets" data-ground="streets">Realistic Streets</button>
+              <button type="button" class="basemap-btn" id="ground-aerial" data-ground="aerial">Historic Aerial</button>
+            </div>
+            <div class="period-status-pill" id="ground-3d-status" hidden></div>
+          </div>
+          <div id="map-3d" class="toronto-map map-3d-golden" role="application" aria-label="Interactive 3D historical map of Toronto"></div>
         </div>
       </div>
     </section>

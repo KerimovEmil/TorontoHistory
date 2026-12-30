@@ -2457,6 +2457,31 @@ code {
   color: #6b4628;
 }
 
+/* 3D Photorealistic Atmosphere & Ground Toolbar */
+.map-3d-topbar {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: calc(100% - 4.25rem);
+}
+
+.map-3d-golden {
+  background: linear-gradient(180deg, #7ea8cf 0%, #f1dab8 52%, #e8e3d8 100%);
+}
+
+.map-3d-noon {
+  background: linear-gradient(180deg, #8cbbe3 0%, #e4edf5 55%, #e6e0d4 100%);
+}
+
+.map-3d-night {
+  background: linear-gradient(180deg, #0b1424 0%, #1c2e48 52%, #121a24 100%);
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   .hero-inner {
