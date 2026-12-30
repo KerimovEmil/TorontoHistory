@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Major Events &amp; Toronto Namesakes Timeline — TorontoHistory</title>
-  <meta name="description" content="Explore a chronological timeline of major events in Toronto's history alongside the people and Indigenous origins behind Toronto's streets and neighbourhoods—including Sheriff William Botsford Jarvis, Joseph Bloore, Yorkville, Baldwin, and Simcoe." />
+  <title>Major Events &amp; Toronto Namesakes Exhibition — TorontoHistory</title>
+  <meta name="description" content="Explore Toronto's history from Tkaronto and Muddy York to the modern global metropolis through a synchronized Story + Map exhibition, proportional time-density ribbon, archival vignettes, and 21 Toronto namesake biographies." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet 1.9.4 for synchronized Story + Map exhibition -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 
   <link rel="stylesheet" href="styles/main.css" />
   <script defer type="module" src="js/eventsPage.js"></script>
@@ -41,10 +45,10 @@
     <section class="hero-band">
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Chronicle &amp; Biographical Archive · Pre-1793–2025</p>
+          <p class="eyebrow">Interactive Historical Exhibition · Pre-1793–2025</p>
           <h1>Major Events &amp; The People Behind Toronto's Names</h1>
           <p class="hero-lead">
-            Follow Toronto's turning points along an interactive chronological timeline, and discover the historical figures—from Sheriff William Botsford Jarvis and Yorkville founder Joseph Bloore to the Baldwins, Simcoes, and William Peyton Hubbard—whose names still anchor the city's streets and neighbourhoods.
+            Journey from <em>Tkaronto</em> and "Muddy York" through Victorian "Toronto the Good" to today's global metropolis. Scroll the chronicle to watch the archival map fly to each historical site, scrub the proportional time-density ribbon, and explore the figures behind Toronto's streets and neighbourhoods.
           </p>
         </div>
         <dl class="hero-metrics" aria-label="Events & namesakes summary">
@@ -57,8 +61,8 @@
             <dd id="metric-namesake-count">—</dd>
           </div>
           <div class="metric-item">
-            <dt>Thematic Tracks</dt>
-            <dd>8 <span class="metric-unit">verified</span></dd>
+            <dt>Archival Vignettes</dt>
+            <dd id="metric-vignette-count">—</dd>
           </div>
           <div class="metric-item">
             <dt>Map Integration</dt>
@@ -68,26 +72,92 @@
       </div>
     </section>
 
-    <!-- Chronological Timeline Section -->
+    <!-- Interactive Exhibition Section -->
     <section class="content-section" id="chronicle" aria-labelledby="chronicle-heading">
       <div class="events-toolbar">
         <div>
-          <p class="eyebrow">Chronological Archive</p>
-          <h2 id="chronicle-heading">Toronto Historical Timeline</h2>
+          <p class="eyebrow">Chronological Exhibition</p>
+          <h2 id="chronicle-heading">Toronto Historical Chronicle</h2>
         </div>
 
         <div class="events-toolbar-controls">
-          <input type="search" id="events-search" class="search-input" placeholder="Search events, Jarvis, Yorkville, 1904…" aria-label="Search timeline events" />
+          <input type="search" id="events-search" class="search-input" placeholder="Search events, Jarvis, Yorkville, 1813, 1904…" aria-label="Search timeline events" />
           <div class="view-toggle-group" role="group" aria-label="Timeline view mode">
-            <button type="button" class="pill-btn active" id="btn-view-timeline" data-view="timeline">Timeline View</button>
+            <button type="button" class="pill-btn active" id="btn-view-story" data-view="story">Story + Map</button>
+            <button type="button" class="pill-btn" id="btn-view-timeline" data-view="timeline">Timeline Spine</button>
             <button type="button" class="pill-btn" id="btn-view-grid" data-view="grid">Card Grid</button>
           </div>
         </div>
       </div>
 
+      <!-- Proportional Time-Density Ribbon (1720–2025) -->
+      <div class="density-ribbon-card" aria-label="Proportional historical time-density ribbon from 1720 to 2025">
+        <div class="density-ribbon-head">
+          <span class="density-ribbon-title">Proportional Time-Density Ribbon (1720–2025)</span>
+          <span class="density-ribbon-hint" id="density-ribbon-preview">Hover or click any milestone dot to jump across three centuries</span>
+        </div>
+        <div class="density-ribbon-track" id="density-ribbon-track"></div>
+        <div class="density-ribbon-axis" aria-hidden="true">
+          <span>1720</span>
+          <span>1793</span>
+          <span>1834</span>
+          <span>1883</span>
+          <span>1914</span>
+          <span>1954</span>
+          <span>1998</span>
+          <span>2025</span>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
       <div class="filter-bar" id="events-filter-bar" role="group" aria-label="Filter events by category"></div>
 
-      <div id="events-container" class="timeline-spine-wrap"></div>
+      <!-- Chapter Jump Bar -->
+      <nav class="chapter-jump-bar" id="chapter-jump-bar" aria-label="Jump to historical chapter"></nav>
+
+      <!-- Story + Synchronized Map Exhibition View (Default) -->
+      <div id="story-exhibition" class="story-exhibition-grid">
+        <aside class="story-sticky-stage" aria-label="Synchronized archival map and vignette">
+          <div class="story-stage-card">
+            <div class="story-stage-head">
+              <div class="story-stage-meta">
+                <span class="story-stage-year" id="story-active-year">—</span>
+                <span class="story-stage-era" id="story-active-era">Loading…</span>
+              </div>
+              <h3 class="story-stage-title" id="story-active-title">Select or scroll to a milestone</h3>
+              <p class="story-stage-loc" id="story-active-loc">Toronto, Ontario</p>
+            </div>
+
+            <div class="story-mini-map-wrap">
+              <div id="story-mini-map" class="toronto-map story-mini-map" role="application" aria-label="Synchronized historical milestone map"></div>
+            </div>
+
+            <div class="story-stage-actions">
+              <a id="story-link-2d" href="index.html" class="btn-secondary story-action-btn">Full 2D Borders Map &rarr;</a>
+              <a id="story-link-3d" href="explore3d.html" class="btn-secondary story-action-btn">Explore Year in 3D &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Curated Archival Vignette Card -->
+          <div class="vignette-card" id="story-vignette-card" aria-live="polite">
+            <div class="vignette-head">
+              <span class="vignette-eyebrow">Archival Vignette</span>
+              <div class="vignette-controls">
+                <span class="vignette-year-tag" id="vignette-year-tag">—</span>
+                <button type="button" class="vignette-next-btn" id="vignette-next-btn" title="Cycle archival vignettes">Next Story &rarr;</button>
+              </div>
+            </div>
+            <h4 class="vignette-title" id="vignette-title">—</h4>
+            <p class="vignette-body" id="vignette-body"></p>
+            <div class="vignette-sources" id="vignette-sources"></div>
+          </div>
+        </aside>
+
+        <div class="story-chronicle" id="story-chronicle"></div>
+      </div>
+
+      <!-- Alternative Timeline Spine / Card Grid Container -->
+      <div id="events-container" class="timeline-spine-wrap" hidden></div>
     </section>
 
     <!-- Dedicated Namesakes Section -->
@@ -96,7 +166,7 @@
         <div>
           <p class="eyebrow">Street &amp; Neighbourhood Origins</p>
           <h2 id="namesakes-heading">People &amp; Origins Behind Toronto's Names</h2>
-          <p class="section-subtitle">Search any street, park, or neighbourhood (e.g. Jarvis, Bloor, Yorkville, Rosedale, Spadina, Danforth, High Park, Ossington) to see who it is named after and why.</p>
+          <p class="section-subtitle">Search any street, landmark, or neighbourhood (e.g. Jarvis, Bloor, Yorkville, Casa Loma, Nathan Phillips, Mirvish, Strachan, Spadina, Danforth, High Park) to see who it is named after and why.</p>
         </div>
         <div class="events-toolbar-controls">
           <input type="search" id="namesakes-search" class="search-input" placeholder="Filter by street or person…" aria-label="Search Toronto namesakes" />
@@ -109,8 +179,8 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <p><strong>TorontoHistory</strong> — Open-source historical archive (<a href="https://github.com/KerimovEmil/TorontoHistory" target="_blank" rel="noopener">GitHub Repository</a>). Every milestone and biography is cited in <a href="sources.html">Sources</a>.</p>
-      <p class="footer-note">Click "Locate on Map" on any entry to jump straight to its historical year and site.</p>
+      <p><strong>TorontoHistory</strong> — Open-source historical archive (<a href="https://github.com/KerimovEmil/TorontoHistory" target="_blank" rel="noopener">GitHub Repository</a>). Every milestone, vignette, and biography is cited in <a href="sources.html">Sources</a>.</p>
+      <p class="footer-note">Cross-checked against City of Toronto Archives, Statistics Canada, and Frommer's Toronto History.</p>
     </div>
   </footer>
 </body>

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "event_count": 50,
+  "event_count": 72,
   "events": [
     {
       "id": "indigenous-carrying-place-trail",
@@ -50,6 +50,30 @@
       ]
     },
     {
+      "id": "magasin-royal-french-post-1720",
+      "title": "French Establish First Trading Post (Magasin Royal) on the Toronto Passage",
+      "start_year": 1720,
+      "end_year": 1730,
+      "exact_date": "1720",
+      "date_display": "1720",
+      "era_id": "pre_1793_indigenous",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "French authorities established the first European trading post (Magasin Royal) along the Humber River's Toronto Passage to intercept Indigenous fur traders heading across Lake Ontario to British rivals in New York—precursor to Fort Rouillé (1750–1751).",
+      "location": {
+        "label": "Humber River / Magasin Royal Site",
+        "lat": 43.653,
+        "lon": -79.493
+      },
+      "related_boundary_ids": [
+        "indigenous_treaties"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "fort-rouille-established",
       "title": "Construction & Destruction of Fort Rouillé (Fort Toronto)",
       "start_year": 1750,
@@ -74,6 +98,30 @@
       ]
     },
     {
+      "id": "treaty-of-paris-1763",
+      "title": "Treaty of Paris Ends French Rule on Lake Ontario",
+      "start_year": 1763,
+      "end_year": null,
+      "exact_date": "1763-02-10",
+      "date_display": "February 10, 1763",
+      "era_id": "pre_1793_indigenous",
+      "category": "governance_and_borders",
+      "significance": 2,
+      "summary": "Ending the Seven Years' War, the Treaty of Paris ceded New France to Britain, terminating French colonial claims along the Toronto Passage and setting the stage for Loyalist settlement after the American Revolution.",
+      "location": {
+        "label": "Toronto Harbour / Lake Ontario North Shore",
+        "lat": 43.638,
+        "lon": -79.385
+      },
+      "related_boundary_ids": [
+        "indigenous_treaties"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "toronto-purchase-1787-1805",
       "title": "Treaty 13: The Toronto Purchase (1787 & 1805)",
       "start_year": 1787,
@@ -94,6 +142,30 @@
       ],
       "source_ids": [
         "cirnac-treaty-13-toronto-purchase"
+      ]
+    },
+    {
+      "id": "upper-canada-created-1791",
+      "title": "Constitutional Act Establishes Province of Upper Canada",
+      "start_year": 1791,
+      "end_year": null,
+      "exact_date": "1791-12-26",
+      "date_display": "December 1791",
+      "era_id": "pre_1793_indigenous",
+      "category": "governance_and_borders",
+      "significance": 3,
+      "summary": "Britain divided the Province of Quebec into Lower Canada and Upper Canada (modern Ontario) to accommodate Loyalist refugees. Lieutenant-Governor John Graves Simcoe was appointed to establish its new capital, selecting Toronto Bay in 1793.",
+      "location": {
+        "label": "Upper Canada / Toronto Bay",
+        "lat": 43.649,
+        "lon": -79.369
+      },
+      "related_boundary_ids": [
+        "town_of_york_1793_1834"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "firth-town-of-york-champlain-society"
       ]
     },
     {
@@ -142,6 +214,30 @@
       "source_ids": [
         "firth-town-of-york-champlain-society",
         "tpl-digital-archive-maps"
+      ]
+    },
+    {
+      "id": "first-parliament-buildings-york-1795",
+      "title": "First Parliament Buildings Erected in 'Muddy York'",
+      "start_year": 1795,
+      "end_year": 1797,
+      "exact_date": "1795",
+      "date_display": "1795–1797",
+      "era_id": "1793_1834_town_of_york",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Construction began on Upper Canada's first wooden Parliament Buildings at Parliament and Front streets, confirming York as the provincial capital despite settlers' complaints about the unpaved, marshy streets of 'Muddy York'.",
+      "location": {
+        "label": "Parliament & Front Streets East",
+        "lat": 43.6502,
+        "lon": -79.3638
+      },
+      "related_boundary_ids": [
+        "town_of_york_1793_1834"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "firth-town-of-york-champlain-society"
       ]
     },
     {
@@ -266,6 +362,31 @@
       ]
     },
     {
+      "id": "kings-college-university-of-toronto-1827",
+      "title": "Royal Charter of King's College (University of Toronto)",
+      "start_year": 1827,
+      "end_year": 1843,
+      "exact_date": "1827-03-15",
+      "date_display": "1827 (Classes 1843)",
+      "era_id": "1793_1834_town_of_york",
+      "category": "demographics_and_culture",
+      "significance": 3,
+      "summary": "Secured by Anglican leader John Strachan in 1827, King's College began formal instruction in 1843 before being secularized as the University of Toronto in 1850—becoming Canada's premier research university and architectural landmark around Queen's Park.",
+      "location": {
+        "label": "University of Toronto (King's College Circle)",
+        "lat": 43.6629,
+        "lon": -79.3957
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "dcb-dictionary-canadian-biography",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "yorkville-founded-joseph-bloore-1830",
       "title": "Joseph Bloore & Sheriff Jarvis Co-Found Yorkville (Origin of Bloor Street)",
       "start_year": 1830,
@@ -288,6 +409,30 @@
         "dcb-dictionary-canadian-biography",
         "toronto-street-names-wise-gould",
         "borealis-fortin-2023-annexations"
+      ]
+    },
+    {
+      "id": "slavery-abolition-act-1833-1834",
+      "title": "Slavery Abolition Act & Early Black Community in Toronto",
+      "start_year": 1833,
+      "end_year": 1834,
+      "exact_date": "1834-08-01",
+      "date_display": "1833–1834",
+      "era_id": "1834_1882_early_city",
+      "category": "demographics_and_culture",
+      "significance": 3,
+      "summary": "Following Simcoe's 1793 Upper Canada anti-slavery statute, the British Slavery Abolition Act (passed 1833, effective August 1, 1834) outlawed slavery across the Empire. Toronto became a major terminus of the Underground Railroad, with Black residents comprising roughly 3% of the city by the 1840s.",
+      "location": {
+        "label": "St. John's Ward & First Baptist Church",
+        "lat": 43.6552,
+        "lon": -79.3832
+      },
+      "related_boundary_ids": [
+        "wards_1834_1914"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "cot-archives-history"
       ]
     },
     {
@@ -485,6 +630,30 @@
       ]
     },
     {
+      "id": "canadian-confederation-ontario-capital-1867",
+      "title": "Canadian Confederation Establishes Toronto as Capital of Ontario",
+      "start_year": 1867,
+      "end_year": null,
+      "exact_date": "1867-07-01",
+      "date_display": "July 1, 1867",
+      "era_id": "1834_1882_early_city",
+      "category": "governance_and_borders",
+      "significance": 3,
+      "summary": "Confederation created the Province of Ontario with Toronto as its capital—channeling northern Ontario's timber, mining, and railway wealth directly through Toronto's banks, stock exchange, and wholesale houses.",
+      "location": {
+        "label": "Queen's Park / Financial Core",
+        "lat": 43.6624,
+        "lon": -79.3917
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "high-park-john-george-howard-1873",
       "title": "Architect John George Howard Deedes High Park to Toronto",
       "start_year": 1873,
@@ -506,6 +675,30 @@
       "source_ids": [
         "dcb-dictionary-canadian-biography",
         "cot-archives-history"
+      ]
+    },
+    {
+      "id": "women-in-medicine-and-uoft-1875-1884",
+      "title": "Trailblazing Women: Dr. Jennie Kidd Trout, Dr. Emily Stowe & U of T",
+      "start_year": 1875,
+      "end_year": 1884,
+      "exact_date": "1875",
+      "date_display": "1875–1884",
+      "era_id": "1834_1882_early_city",
+      "category": "people_and_namesakes",
+      "significance": 3,
+      "summary": "In 1875, Dr. Jennie Kidd Trout became the first woman licensed to practice medicine in Canada, joined in 1880 by Toronto suffragist Dr. Emily Stowe (who had practiced since 1867). In 1884, the University of Toronto formally admitted women to degree programs.",
+      "location": {
+        "label": "University of Toronto & Women's Medical College",
+        "lat": 43.6612,
+        "lon": -79.391
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "dcb-dictionary-canadian-biography"
       ]
     },
     {
@@ -583,6 +776,30 @@
       ]
     },
     {
+      "id": "victorian-architectural-boom-1892-1893",
+      "title": "Late-Victorian Boom: Gooderham Flatiron, Board of Trade & Queen's Park",
+      "start_year": 1892,
+      "end_year": 1893,
+      "exact_date": "1893-04-04",
+      "date_display": "1892–1893",
+      "era_id": "1883_1914_great_annexations",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Industrial and financial wealth reshaped the skyline with Toronto's early skyscrapers and Romanesque landmarks: the Board of Trade Building (1892), the Gooderham Flatiron Building (1892), George Gooderham's mansion at St. George & Bloor (1892), and the Ontario Legislative Building at Queen's Park (1893).",
+      "location": {
+        "label": "Ontario Legislative Building (Queen's Park)",
+        "lat": 43.6624,
+        "lon": -79.3917
+      },
+      "related_boundary_ids": [
+        "heritage_landmarks"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "cot-open-heritage-register"
+      ]
+    },
+    {
       "id": "william-peyton-hubbard-elected-1894",
       "title": "Election of William Peyton Hubbard, Toronto's First Black Alderman",
       "start_year": 1894,
@@ -628,6 +845,30 @@
       "source_ids": [
         "cot-open-heritage-register",
         "cot-archives-history"
+      ]
+    },
+    {
+      "id": "cultural-institutions-ago-rom-royal-alex-1900-1914",
+      "title": "Founding of the AGO, Royal Ontario Museum & Royal Alexandra Theatre",
+      "start_year": 1900,
+      "end_year": 1914,
+      "exact_date": "1914-03-19",
+      "date_display": "1900–1914",
+      "era_id": "1883_1914_great_annexations",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Before World War I, Toronto established its enduring cultural and publishing institutions: the Art Museum of Toronto / AGO (founded 1900, later anchored at The Grange), King Edward Hotel (1903), Maclean's magazine (1905), Royal Alexandra Theatre (1907), and the Royal Ontario Museum (opened 1914).",
+      "location": {
+        "label": "Royal Ontario Museum (100 Queen's Park)",
+        "lat": 43.6677,
+        "lon": -79.3948
+      },
+      "related_boundary_ids": [
+        "heritage_landmarks"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "cot-open-heritage-register"
       ]
     },
     {
@@ -704,6 +945,54 @@
       ]
     },
     {
+      "id": "kensington-market-and-toronto-the-good-1912",
+      "title": "Kensington Market Flourishes & 'Toronto the Good' Sunday Blue Laws",
+      "start_year": 1912,
+      "end_year": 1950,
+      "exact_date": "1912",
+      "date_display": "1912–1950",
+      "era_id": "1883_1914_great_annexations",
+      "category": "demographics_and_culture",
+      "significance": 2,
+      "summary": "By 1912, Eastern European Jewish immigrants had established vibrant Kensington Market and the Spadina garment district, while Little Italy grew around College and Grace. Simultaneously, Toronto earned its nickname 'Toronto the Good' for strict Lord's Day bylaws—even banning Sunday tobogganing in 1912 until Sunday sports were legalized in 1950.",
+      "location": {
+        "label": "Kensington Market (Augusta & Baldwin)",
+        "lat": 43.6547,
+        "lon": -79.4005
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "statcan-historical-censuses-1851-1996"
+      ]
+    },
+    {
+      "id": "world-war-i-aviation-mobilization-1914",
+      "title": "World War I Industrial & Aviation Mobilization",
+      "start_year": 1914,
+      "end_year": 1918,
+      "exact_date": "1914-08-04",
+      "date_display": "1914–1918",
+      "era_id": "1915_1953_interwar_consolidation",
+      "category": "disasters_and_turning_points",
+      "significance": 2,
+      "summary": "Toronto became Canada's primary wartime aviation training and munitions manufacturing hub, drawing thousands of women into industrial factories and transforming the city's economy and workforce.",
+      "location": {
+        "label": "Exhibition Place / Leaside Aerodrome",
+        "lat": 43.6332,
+        "lon": -79.4177
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "cot-archives-history"
+      ]
+    },
+    {
       "id": "prince-edward-viaduct-1918",
       "title": "Completion of the Prince Edward (Bloor) Viaduct",
       "start_year": 1918,
@@ -728,6 +1017,30 @@
       ]
     },
     {
+      "id": "group-of-seven-first-exhibition-1920",
+      "title": "Group of Seven Holds Inaugural Exhibition at the Art Gallery of Toronto",
+      "start_year": 1920,
+      "end_year": null,
+      "exact_date": "1920-05-07",
+      "date_display": "May 7, 1920",
+      "era_id": "1915_1953_interwar_consolidation",
+      "category": "demographics_and_culture",
+      "significance": 2,
+      "summary": "Working largely out of Toronto's Studio Building on Severn Street, Lawren Harris, J.E.H. MacDonald, Arthur Lismer, Frederick Varley, A.Y. Jackson, Frank Johnston, and Franklin Carmichael held their landmark first Group of Seven exhibition, redefining Canadian visual art.",
+      "location": {
+        "label": "Art Gallery of Ontario (The Grange)",
+        "lat": 43.6536,
+        "lon": -79.3925
+      },
+      "related_boundary_ids": [
+        "heritage_landmarks"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "ttc-established-1921",
       "title": "Creation of the Toronto Transportation Commission (TTC)",
       "start_year": 1921,
@@ -749,6 +1062,30 @@
       "source_ids": [
         "ttc-historical-archive",
         "borealis-fortin-2022-streetcars"
+      ]
+    },
+    {
+      "id": "chinese-exclusion-act-1923-repeal-1947",
+      "title": "Chinese Exclusion Act (1923) & Its Postwar Repeal (1947)",
+      "start_year": 1923,
+      "end_year": 1947,
+      "exact_date": "1923-07-01",
+      "date_display": "1923–1947",
+      "era_id": "1915_1953_interwar_consolidation",
+      "category": "demographics_and_culture",
+      "significance": 3,
+      "summary": "Canada's Chinese Immigration Act of 1923 virtually banned Chinese immigration for 24 years, separating families in Toronto's First Chinatown along Elizabeth Street. Repealed in 1947, its end reopened Chinese immigration and laid the groundwork for Chinatown West (Spadina & Dundas) and later Scarborough/North York communities.",
+      "location": {
+        "label": "First Chinatown (Elizabeth & Dundas)",
+        "lat": 43.6556,
+        "lon": -79.3853
+      },
+      "related_boundary_ids": [
+        "wards_1834_1914"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "statcan-historical-censuses-1851-1996"
       ]
     },
     {
@@ -799,6 +1136,30 @@
       ]
     },
     {
+      "id": "maple-leaf-gardens-opens-1931",
+      "title": "Opening of Maple Leaf Gardens During the Great Depression",
+      "start_year": 1931,
+      "end_year": null,
+      "exact_date": "1931-11-12",
+      "date_display": "November 12, 1931",
+      "era_id": "1915_1953_interwar_consolidation",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Built in just five months at Carlton and Church streets at the height of the Great Depression, Maple Leaf Gardens became Canada's cathedral of ice hockey, host to Depression-era political rallies, concerts (including The Beatles), and civic gatherings for nearly 70 years.",
+      "location": {
+        "label": "Maple Leaf Gardens (60 Carlton St)",
+        "lat": 43.6622,
+        "lon": -79.3802
+      },
+      "related_boundary_ids": [
+        "heritage_landmarks"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "cot-open-heritage-register"
+      ]
+    },
+    {
       "id": "christie-pits-riot-1933",
       "title": "Christie Pits Riot",
       "start_year": 1933,
@@ -818,6 +1179,54 @@
         "annexations_1834_1967"
       ],
       "source_ids": [
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
+      "id": "world-war-ii-wartime-toronto-1939",
+      "title": "World War II Mobilization & Industrial Transformation",
+      "start_year": 1939,
+      "end_year": 1945,
+      "exact_date": "1939-09-10",
+      "date_display": "1939–1945",
+      "era_id": "1915_1953_interwar_consolidation",
+      "category": "disasters_and_turning_points",
+      "significance": 3,
+      "summary": "Following Canada's independent declaration of war on September 10, 1939, Toronto's factories (including de Havilland aircraft and John Inglis Co.) shifted to full wartime production, ending Depression unemployment and accelerating the postwar suburban boom.",
+      "location": {
+        "label": "Downsview / Industrial Waterfront",
+        "lat": 43.638,
+        "lon": -79.419
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
+      "id": "don-mills-and-yorkdale-suburban-model-1952",
+      "title": "Don Mills Planned Suburb (1952–1965) & Yorkdale Shopping Centre (1964)",
+      "start_year": 1952,
+      "end_year": 1965,
+      "exact_date": "1952",
+      "date_display": "1952–1965",
+      "era_id": "1954_1997_metro_toronto",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Developed by E.P. Taylor in North York, Don Mills became Canada's first master-planned postwar suburb—pioneering cul-de-sacs, greenbelts, and modernist architecture—followed by Yorkdale Shopping Centre (1964), then the world's largest enclosed mall.",
+      "location": {
+        "label": "Don Mills & Lawrence (North York)",
+        "lat": 43.7367,
+        "lon": -79.3436
+      },
+      "related_boundary_ids": [
+        "metro_municipalities_1954_1997"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
         "the-canadian-encyclopedia-toronto"
       ]
     },
@@ -894,6 +1303,31 @@
       ]
     },
     {
+      "id": "nathan-phillips-first-jewish-mayor-1955",
+      "title": "Nathan Phillips Elected Toronto's First Jewish Mayor",
+      "start_year": 1955,
+      "end_year": 1962,
+      "exact_date": "1955-01-01",
+      "date_display": "1955–1962",
+      "era_id": "1954_1997_metro_toronto",
+      "category": "people_and_namesakes",
+      "significance": 3,
+      "summary": "Breaking a century of Orange Order Protestant dominance at City Hall, Nathan Phillips ('Mayor of All the People') served four terms (1955–1962) and spearheaded the international architectural competition for New City Hall and the civic square now bearing his name.",
+      "location": {
+        "label": "Nathan Phillips Square (100 Queen St W)",
+        "lat": 43.6525,
+        "lon": -79.3835
+      },
+      "related_boundary_ids": [
+        "heritage_landmarks"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "dcb-dictionary-canadian-biography",
+        "cot-archives-history"
+      ]
+    },
+    {
       "id": "yorkville-1960s-bohemian-folk-era",
       "title": "Yorkville Becomes Canada's 1960s Folk Music & Counterculture Hub",
       "start_year": 1964,
@@ -914,7 +1348,8 @@
       ],
       "source_ids": [
         "the-canadian-encyclopedia-toronto",
-        "cot-archives-history"
+        "cot-archives-history",
+        "frommers-toronto-history"
       ]
     },
     {
@@ -1014,6 +1449,30 @@
       ]
     },
     {
+      "id": "ontario-place-and-metro-zoo-1971-1974",
+      "title": "Opening of Ontario Place (1971) & Metropolitan Toronto Zoo (1974)",
+      "start_year": 1971,
+      "end_year": 1974,
+      "exact_date": "1971-05-22",
+      "date_display": "1971–1974",
+      "era_id": "1954_1997_metro_toronto",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Designed by Eberhard Zeidler on three artificial Lake Ontario islands, Ontario Place (1971) debuted the world's first permanent IMAX theatre (Cinesphere), followed in 1974 by the Metro Toronto Zoo in Scarborough's Rouge Valley.",
+      "location": {
+        "label": "Ontario Place / Cinesphere",
+        "lat": 43.6285,
+        "lon": -79.4136
+      },
+      "related_boundary_ids": [
+        "metro_municipalities_1954_1997"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "spadina-expressway-cancelled-1971",
       "title": "Cancellation of the Spadina Expressway",
       "start_year": 1971,
@@ -1081,6 +1540,30 @@
       ],
       "source_ids": [
         "statcan-historical-censuses-1851-1996",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
+      "id": "theatre-and-skydome-renaissance-1982-1989",
+      "title": "Roy Thomson Hall (1982), Mirvish Theatre Renaissance (1986) & SkyDome (1989)",
+      "start_year": 1982,
+      "end_year": 1989,
+      "exact_date": "1989-06-03",
+      "date_display": "1982–1989",
+      "era_id": "1954_1997_metro_toronto",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "The 1980s revitalized Toronto's cultural and heritage core: Arthur Erickson's Roy Thomson Hall opened (1982), Ed and David Mirvish launched Mirvish Productions (1986) alongside the restoration of the Elgin & Winter Garden theatres, and SkyDome (Rogers Centre) opened in 1989 as the world's first fully retractable-roof stadium.",
+      "location": {
+        "label": "King Street Theatre District & Rogers Centre",
+        "lat": 43.6466,
+        "lon": -79.3864
+      },
+      "related_boundary_ids": [
+        "metro_municipalities_1954_1997"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
         "the-canadian-encyclopedia-toronto"
       ]
     },
@@ -1158,6 +1641,30 @@
       ]
     },
     {
+      "id": "cultural-and-waterfront-renaissance-2006-2010",
+      "title": "21st-Century Cultural & Adaptive-Reuse Waterfront Renaissance",
+      "start_year": 2006,
+      "end_year": 2010,
+      "exact_date": "2006-06-14",
+      "date_display": "2006–2010",
+      "era_id": "1998_present_amalgamated",
+      "category": "economy_and_architecture",
+      "significance": 2,
+      "summary": "Toronto opened its purpose-built opera house (Four Seasons Centre, 2006) alongside landmark renovations of the ROM (Libeskind Crystal) and AGO (Frank Gehry), while adaptive reuse transformed industrial sites into Artscape Wychwood Barns (2008), Evergreen Brick Works (2010), Sugar Beach (2010), and Sherbourne Common.",
+      "location": {
+        "label": "Four Seasons Centre / Sugar Beach / Brick Works",
+        "lat": 43.6508,
+        "lon": -79.3858
+      },
+      "related_boundary_ids": [
+        "city_boundary_1998_present"
+      ],
+      "source_ids": [
+        "frommers-toronto-history",
+        "waterfront-toronto-port-lands"
+      ]
+    },
+    {
       "id": "toronto-purchase-settlement-2010",
       "title": "Treaty 13 (Toronto Purchase) Specific Claim Settlement",
       "start_year": 2010,
@@ -1203,6 +1710,29 @@
       ],
       "source_ids": [
         "waterfront-toronto-port-lands"
+      ]
+    },
+    {
+      "id": "cannabis-legalization-ontario-2018",
+      "title": "Legalization of Recreational Cannabis in Canada & Ontario",
+      "start_year": 2018,
+      "end_year": 2019,
+      "exact_date": "2018-10-17",
+      "date_display": "October 17, 2018",
+      "era_id": "1998_present_amalgamated",
+      "category": "governance_and_borders",
+      "significance": 1,
+      "summary": "Canada legalized adult recreational cannabis nationwide on October 17, 2018, launching the Ontario Cannabis Store online and licensed private retail storefronts across Toronto starting April 2019—marking a striking cultural contrast with the city's historic 'Toronto the Good' blue laws.",
+      "location": {
+        "label": "Downtown Toronto",
+        "lat": 43.6532,
+        "lon": -79.3832
+      },
+      "related_boundary_ids": [
+        "city_boundary_1998_present"
+      ],
+      "source_ids": [
+        "frommers-toronto-history"
       ]
     }
   ]

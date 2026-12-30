@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 15,
+  "count": 21,
   "namesakes": [
     {
       "id": "indigenous-place-names-tkaronto",
@@ -347,6 +347,143 @@
       "source_ids": [
         "dcb-dictionary-canadian-biography",
         "cot-archives-history"
+      ]
+    },
+    {
+      "id": "bishop-john-strachan",
+      "person_or_origin": "Bishop John Strachan",
+      "lifespan": "1778–1867",
+      "role": "First Anglican Bishop of Toronto & Family Compact Leader",
+      "era_year": 1827,
+      "places_named": [
+        "Strachan Avenue",
+        "Trinity College (U of T)"
+      ],
+      "biography": "Scottish-born educator and Anglican rector who became the most influential figure in early York's Family Compact, securing the 1827 Royal Charter for King's College (University of Toronto) and later founding Trinity College (1851).",
+      "legacy_notes": "Strachan Avenue runs south from Queen Street West past Trinity Bellwoods Park to Fort York and Exhibition Place.",
+      "location": {
+        "label": "Strachan Avenue & Trinity Bellwoods",
+        "lat": 43.6448,
+        "lon": -79.4126
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "frommers-toronto-history",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "darcy-boulton-jr",
+      "person_or_origin": "D'Arcy Boulton Jr. & The Boulton Family",
+      "lifespan": "1785–1846",
+      "role": "Lawyer, Judge & Builder of The Grange",
+      "era_year": 1817,
+      "places_named": [
+        "The Grange (Art Gallery of Ontario)",
+        "Grange Park",
+        "Boulton Avenue"
+      ],
+      "biography": "Prominent Family Compact lawyer and son of Attorney General D'Arcy Boulton; he built The Grange (1817), a Georgian brick manor on a 100-acre estate north of Queen Street that was later bequeathed to become the original home of the Art Gallery of Ontario.",
+      "legacy_notes": "The Grange remains one of Toronto's oldest surviving brick residences, integrated directly into the AGO.",
+      "location": {
+        "label": "The Grange / Art Gallery of Ontario",
+        "lat": 43.6536,
+        "lon": -79.3925
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "frommers-toronto-history",
+        "cot-open-heritage-register"
+      ]
+    },
+    {
+      "id": "dr-emily-stowe-and-jennie-kidd-trout",
+      "person_or_origin": "Dr. Emily Stowe & Dr. Jennie Kidd Trout",
+      "lifespan": "1831–1903 / 1841–1921",
+      "role": "Canada's First Licensed Female Physicians & Suffrage Pioneers",
+      "era_year": 1875,
+      "places_named": [
+        "Women's College Hospital Legacy",
+        "Emily Stowe Scholars"
+      ],
+      "biography": "Jennie Kidd Trout became Canada's first licensed female physician in 1875; Emily Stowe (who practiced in Toronto from 1867 after studying in New York) obtained her Ontario license in 1880 and co-founded the Canadian women's suffrage movement and the Women's Medical College in Toronto.",
+      "legacy_notes": "Their advocacy helped open the University of Toronto to women students in 1884.",
+      "location": {
+        "label": "Women's College Hospital / Queen's Park",
+        "lat": 43.6612,
+        "lon": -79.3886
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "frommers-toronto-history"
+      ]
+    },
+    {
+      "id": "sir-henry-mill-pellatt",
+      "person_or_origin": "Sir Henry Mill Pellatt",
+      "lifespan": "1859–1939",
+      "role": "Financier, Hydroelectric Pioneer & Builder of Casa Loma",
+      "era_year": 1914,
+      "places_named": [
+        "Casa Loma",
+        "Pellatt Avenue"
+      ],
+      "biography": "Toronto stockbroker and president of the Toronto Electric Light Company who brought Niagara Falls hydroelectric power to the city and constructed the 98-room Gothic Revival castle Casa Loma (1911–1914) overlooking the Davenport escarpment.",
+      "legacy_notes": "After financial reverses in the 1920s, Casa Loma passed to the City of Toronto and became one of its most recognizable historic landmarks.",
+      "location": {
+        "label": "Casa Loma (1 Austin Terrace)",
+        "lat": 43.678,
+        "lon": -79.4094
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "frommers-toronto-history",
+        "cot-open-heritage-register"
+      ]
+    },
+    {
+      "id": "nathan-phillips",
+      "person_or_origin": "Nathan Phillips",
+      "lifespan": "1892–1976",
+      "role": "Mayor of Toronto (1955–1962)",
+      "era_year": 1955,
+      "places_named": [
+        "Nathan Phillips Square"
+      ],
+      "biography": "After 28 years as a city alderman, Nathan Phillips became Toronto's first Jewish mayor in 1955—breaking the long-standing Orange Order monopoly at City Hall and championing the bold modernist New City Hall and public civic plaza that now carries his name.",
+      "legacy_notes": "Known affectionately as 'Mayor of All the People', Phillips symbolized Toronto's transition into a pluralistic postwar metropolis.",
+      "location": {
+        "label": "Nathan Phillips Square",
+        "lat": 43.6525,
+        "lon": -79.3835
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "frommers-toronto-history",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "ed-mirvish",
+      "person_or_origin": "Ed Mirvish ('Honest Ed')",
+      "lifespan": "1914–2007",
+      "role": "Entrepreneur, Philanthropist & Theatre Impresario",
+      "era_year": 1986,
+      "places_named": [
+        "Mirvish Village",
+        "Ed Mirvish Theatre",
+        "Honest Ed's Alley"
+      ],
+      "biography": "Opened the iconic Honest Ed's discount store at Bloor and Bathurst in 1948, rescued the Royal Alexandra Theatre from demolition in 1963, nurtured an arts enclave on Markham Street (Mirvish Village), and founded Mirvish Productions (1986), turning King Street West into North America's third-largest English-language theatre district.",
+      "legacy_notes": "His son David Mirvish continued the family's theatre and contemporary art patronage across downtown Toronto.",
+      "location": {
+        "label": "Royal Alexandra Theatre / Mirvish Village",
+        "lat": 43.6472,
+        "lon": -79.3871
+      },
+      "source_ids": [
+        "frommers-toronto-history",
+        "the-canadian-encyclopedia-toronto"
       ]
     }
   ]

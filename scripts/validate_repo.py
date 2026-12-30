@@ -184,6 +184,20 @@ def validate_all() -> list[str]:
     if ns_refs - valid_source_ids:
         errors.append(f"namesakes.json references unknown source_ids: {sorted(ns_refs - valid_source_ids)}")
 
+    # 4c. Validate archival vignettes
+    vig_path = DATA_DIR / "timeline" / "vignettes.json"
+    if not vig_path.exists():
+        errors.append("Missing data/timeline/vignettes.json")
+    else:
+        vig_data = load_json(vig_path)
+        vig_refs: set[str] = set()
+        collect_source_ids(vig_data, vig_refs)
+        if vig_refs - valid_source_ids:
+            errors.append(f"vignettes.json references unknown source_ids: {sorted(vig_refs - valid_source_ids)}")
+        for v in vig_data.get("vignettes", []):
+            if not v.get("source_ids"):
+                errors.append(f"vignettes.json entry {v.get('id')} has no source_ids")
+
     # 5. Validate historical maps catalog & local WebP previews
     map_schema = load_json(SCHEMAS_DIR / "historical_map.schema.json")
     map_data = load_json(DATA_DIR / "maps" / "catalog.json")

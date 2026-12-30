@@ -1873,6 +1873,397 @@ code {
   margin-top: 0.35rem;
 }
 
+/* ==========================================================================
+   Events Exhibition: Proportional Time-Density Ribbon, Story + Map & Vignettes
+   ========================================================================== */
+
+.density-ribbon-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 0.9rem 1.15rem 0.75rem;
+  margin-bottom: 1.05rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.density-ribbon-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.55rem;
+}
+
+.density-ribbon-title {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+}
+
+.density-ribbon-hint {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.density-ribbon-track {
+  position: relative;
+  height: 54px;
+  border-radius: var(--radius-sm);
+  background:
+    repeating-linear-gradient(
+      to right,
+      transparent 0,
+      transparent calc(100% / 7 - 1px),
+      rgba(23, 35, 46, 0.07) calc(100% / 7 - 1px),
+      rgba(23, 35, 46, 0.07) calc(100% / 7)
+    ),
+    var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.density-ribbon-track::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--border-strong);
+  pointer-events: none;
+}
+
+.ribbon-dot {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 2px solid var(--bg-surface);
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  z-index: 1;
+}
+
+.ribbon-dot:hover,
+.ribbon-dot:focus-visible {
+  transform: translate(-50%, -50%) scale(1.45);
+  z-index: 5;
+  box-shadow: 0 0 0 3px rgba(181, 69, 38, 0.25);
+  outline: none;
+}
+
+.ribbon-dot.is-active {
+  transform: translate(-50%, -50%) scale(1.55);
+  z-index: 6;
+  box-shadow: 0 0 0 3px rgba(19, 32, 44, 0.35);
+}
+
+.density-ribbon-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* Chapter Jump Bar */
+.chapter-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+}
+
+.chapter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  padding: 0.32rem 0.72rem;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.chapter-pill small {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  background: var(--bg-page);
+  padding: 0.05rem 0.35rem;
+  border-radius: 999px;
+}
+
+.chapter-pill:hover {
+  border-color: var(--accent-teal);
+  color: var(--text-primary);
+}
+
+.chapter-pill.is-active {
+  background: var(--bg-ink);
+  border-color: var(--bg-ink);
+  color: var(--text-inverse);
+}
+
+.chapter-pill.is-active small {
+  background: rgba(247, 244, 237, 0.18);
+  color: var(--text-inverse);
+}
+
+/* Story + Synchronized Map Exhibition Layout */
+.story-exhibition-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.story-exhibition-grid[hidden] {
+  display: none;
+}
+
+.story-sticky-stage {
+  position: sticky;
+  top: 76px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.story-stage-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.story-stage-head {
+  padding: 1rem 1.15rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+  background: linear-gradient(180deg, #fdfbf7 0%, #f8f4ec 100%);
+}
+
+.story-stage-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin-bottom: 0.3rem;
+}
+
+.story-stage-year {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 600;
+  color: var(--accent-brick);
+  line-height: 1.1;
+}
+
+.story-stage-era {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-teal);
+  background: rgba(28, 107, 120, 0.1);
+  padding: 0.18rem 0.5rem;
+  border-radius: 4px;
+}
+
+.story-stage-title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.story-stage-loc {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.story-mini-map-wrap {
+  position: relative;
+  height: 270px;
+  background: #e9e4d9;
+}
+
+.story-mini-map {
+  width: 100%;
+  height: 100%;
+  min-height: 270px;
+}
+
+.story-stage-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+}
+
+.story-action-btn {
+  text-align: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  padding: 0.45rem 0.6rem;
+}
+
+/* Archival Vignette Card */
+.vignette-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-brass);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.15rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.vignette-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.vignette-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-brass);
+}
+
+.vignette-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.vignette-year-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.vignette-next-btn {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--accent-teal);
+  background: rgba(28, 107, 120, 0.09);
+  border: 1px solid rgba(28, 107, 120, 0.25);
+  border-radius: 999px;
+  padding: 0.18rem 0.58rem;
+  cursor: pointer;
+}
+
+.vignette-next-btn:hover {
+  background: rgba(28, 107, 120, 0.18);
+}
+
+.vignette-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.vignette-body {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.52;
+  margin-bottom: 0.55rem;
+}
+
+.vignette-sources {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 0.45rem;
+}
+
+/* Right Scrollable Story Chronicle */
+.story-chronicle {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.story-chapter-group {
+  scroll-margin-top: 84px;
+}
+
+.story-chapter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.story-event-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid transparent;
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.2rem;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.story-event-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.story-event-card.is-active {
+  border-color: rgba(181, 69, 38, 0.42);
+  border-left-color: var(--accent-brick);
+  background: #fffdf9;
+  box-shadow: var(--shadow-md);
+}
+
+.story-event-card h3 {
+  font-size: 1.16rem;
+  font-weight: 600;
+}
+
+.story-event-card p {
+  font-size: 0.89rem;
+  color: var(--text-secondary);
+}
+
+.story-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.is-flash {
+  outline: 2.5px solid var(--accent-brick);
+  outline-offset: 2px;
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   .hero-inner {
@@ -1880,13 +2271,22 @@ code {
     gap: 1.5rem;
   }
 
-  .atlas-workspace {
+  .atlas-workspace,
+  .story-exhibition-grid {
     grid-template-columns: 1fr;
+  }
+
+  .story-sticky-stage {
+    position: static;
   }
 
   .map-stage,
   .toronto-map {
     min-height: 520px;
+  }
+
+  .story-mini-map {
+    min-height: 270px;
   }
 
   .charts-layout,

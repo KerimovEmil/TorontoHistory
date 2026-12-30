@@ -397,6 +397,19 @@
       "commercial_use_allowed": true,
       "attribution_required": "Wise, Leonard & Gould, Allan, Toronto Street Names: An Illustrated Guide to Their Origins (2000), cross-referenced with City of Toronto Archives.",
       "notes": "Standard reference on the etymology and historical figures behind Toronto street and neighbourhood names."
+    },
+    {
+      "id": "frommers-toronto-history",
+      "title": "Frommer's — In Depth: History in Toronto",
+      "authors": ["Frommer's Editorial Contributors"],
+      "publisher": "FrommerMedia LLC",
+      "year": 2026,
+      "source_type": "academic_reference",
+      "url": "https://www.frommers.com/destinations/toronto/in-depth/history/",
+      "license": "Public Historical Facts / Bibliographic Citation",
+      "commercial_use_allowed": true,
+      "attribution_required": "Frommer's, 'History in Toronto' (frommers.com/destinations/toronto/in-depth/history/), cross-referenced against primary municipal and federal archives.",
+      "notes": "Narrative historical overview and cultural vignettes ('Muddy York', 'Toronto the Good', 'Montréal's Loss, Toronto's Gain') cross-checked with primary sources."
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "vignettes": [
+    {
+      "id": "vignette-tkaronto",
+      "era_id": "pre_1793_indigenous",
+      "title": "Turrono Today, Tkaronto Yesterday",
+      "year_label": "Pre-1793 Etymology",
+      "body": "The name Toronto comes from the Mohawk word tkaronto ('where there are trees standing in the water'), originally describing Indigenous wooden fishing weirs at the narrows between Lakes Simcoe and Couchiching before French cartographers carried the name south along the Humber River Carrying Place Trail.",
+      "source_ids": [
+        "frommers-toronto-history",
+        "cirnac-treaty-13-toronto-purchase"
+      ]
+    },
+    {
+      "id": "vignette-muddy-york",
+      "era_id": "1793_1834_town_of_york",
+      "title": "Why Early Settlers Called It 'Muddy York'",
+      "year_label": "1793–1834",
+      "body": "Built on flat, clay-heavy lakeshore marshes without paved streets or drainage, early York turned into ankle-deep mire every spring and autumn. A famous local anecdote joked of a passerby picking up a hat in the middle of King Street—only to discover a live man standing underneath it in the mud.",
+      "source_ids": [
+        "frommers-toronto-history",
+        "firth-town-of-york-champlain-society"
+      ]
+    },
+    {
+      "id": "vignette-toronto-the-good",
+      "era_id": "1883_1914_great_annexations",
+      "title": "'Toronto the Good' & Sunday Blue Laws",
+      "year_label": "1912–1950",
+      "body": "Toronto earned its nickname 'Toronto the Good' for strict Victorian Lord's Day regulations: Sunday tobogganing was outlawed in 1912, 24 men were arrested in a 1936 heat wave for going shirtless at public beaches, cocktail lounges were banned until 1947, and Sunday sports remained illegal until 1950. Physicist Leopold Infeld famously prayed that if he must die in Toronto, 'let it be on a Saturday afternoon to save me from one more Toronto Sunday.'",
+      "source_ids": [
+        "frommers-toronto-history",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "vignette-montreal-to-toronto",
+      "era_id": "1954_1997_metro_toronto",
+      "title": "Montréal's Loss, Toronto's Gain",
+      "year_label": "1976–1981",
+      "body": "For over a century Montréal was Canada's largest city and financial capital. Following rapid postwar growth in Ontario and the 1976 election of the Parti Québécois in Québec, dozens of major corporate headquarters and financial institutions relocated to Bay Street—catapulting Toronto into Canada's #1 economic and population centre.",
+      "source_ids": [
+        "frommers-toronto-history",
+        "statcan-historical-censuses-1851-1996"
+      ]
+    }
+  ]
+}
