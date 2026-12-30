@@ -171,6 +171,19 @@ def validate_all() -> list[str]:
         if ev.get("end_year") is not None and ev["end_year"] < ev["start_year"]:
             errors.append(f"Timeline event {ev['id']} has end_year < start_year")
 
+    # 4b. Validate Toronto namesakes directory
+    ns_schema = load_json(SCHEMAS_DIR / "namesake.schema.json")
+    ns_data = load_json(DATA_DIR / "timeline" / "namesakes.json")
+    try:
+        jsonschema.validate(instance=ns_data, schema=ns_schema)
+    except jsonschema.ValidationError as e:
+        errors.append(f"namesakes.json schema error: {e.message}")
+
+    ns_refs: set[str] = set()
+    collect_source_ids(ns_data, ns_refs)
+    if ns_refs - valid_source_ids:
+        errors.append(f"namesakes.json references unknown source_ids: {sorted(ns_refs - valid_source_ids)}")
+
     # 5. Validate historical maps catalog & local WebP previews
     map_schema = load_json(SCHEMAS_DIR / "historical_map.schema.json")
     map_data = load_json(DATA_DIR / "maps" / "catalog.json")

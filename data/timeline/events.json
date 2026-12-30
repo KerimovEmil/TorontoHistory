@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "event_count": 40,
+  "event_count": 50,
   "events": [
     {
       "id": "indigenous-carrying-place-trail",
@@ -97,6 +97,30 @@
       ]
     },
     {
+      "id": "elizabeth-simcoe-scarborough-1793",
+      "title": "Elizabeth Simcoe Names Scarborough & Castle Frank",
+      "start_year": 1793,
+      "end_year": 1796,
+      "exact_date": "1793-08-04",
+      "date_display": "August 1793",
+      "era_id": "1793_1834_town_of_york",
+      "category": "people_and_namesakes",
+      "significance": 2,
+      "summary": "Diarist and artist Elizabeth Simcoe named Scarborough after the white limestone bluffs reminded her of Scarborough, Yorkshire, while the Simcoes' summer pavilion overlooking the Don Valley was named Castle Frank after their young son Francis.",
+      "location": {
+        "label": "Scarborough Bluffs / Castle Frank",
+        "lat": 43.7059,
+        "lon": -79.2317
+      },
+      "related_boundary_ids": [
+        "metro_municipalities_1954_1997"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
       "id": "founding-of-town-of-york-1793",
       "title": "Founding of the Town of York",
       "start_year": 1793,
@@ -145,6 +169,30 @@
       ]
     },
     {
+      "id": "asa-danforth-road-1799",
+      "title": "Asa Danforth Jr. Cuts Danforth Road Eastward",
+      "start_year": 1799,
+      "end_year": 1801,
+      "exact_date": "1799",
+      "date_display": "1799–1801",
+      "era_id": "1793_1834_town_of_york",
+      "category": "people_and_namesakes",
+      "significance": 2,
+      "summary": "American road contractor Asa Danforth Jr. was commissioned by Upper Canada to cut a trunk highway east from York toward Kingston, giving his name to Danforth Road and later Danforth Avenue.",
+      "location": {
+        "label": "Danforth Avenue & Don River",
+        "lat": 43.6766,
+        "lon": -79.3586
+      },
+      "related_boundary_ids": [
+        "town_of_york_1793_1834"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
       "id": "battle-of-york-1813",
       "title": "Battle of York (War of 1812)",
       "start_year": 1813,
@@ -166,6 +214,80 @@
       "source_ids": [
         "firth-town-of-york-champlain-society",
         "lac-cartographic-collection"
+      ]
+    },
+    {
+      "id": "baldwin-spadina-avenue-1818",
+      "title": "Dr. William Warren Baldwin Lays Out Spadina Avenue & Spadina House",
+      "start_year": 1818,
+      "end_year": 1836,
+      "exact_date": "1818",
+      "date_display": "1818–1836",
+      "era_id": "1793_1834_town_of_york",
+      "category": "people_and_namesakes",
+      "significance": 2,
+      "summary": "Physician, lawyer, and Reform leader William Warren Baldwin built his estate atop the Lake Iroquois escarpment, naming it Spadina from the Ojibwe word ishpadinaa ('high hill'). He laid out Spadina Avenue at an extraordinary 160-foot width leading straight south to the harbour.",
+      "location": {
+        "label": "Spadina House & Spadina Avenue",
+        "lat": 43.6788,
+        "lon": -79.408
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "sheriff-jarvis-rosedale-1824",
+      "title": "Sheriff William Botsford Jarvis & Mary Powell Jarvis Establish Rosedale",
+      "start_year": 1824,
+      "end_year": 1846,
+      "exact_date": "1824",
+      "date_display": "1824–1846",
+      "era_id": "1793_1834_town_of_york",
+      "category": "people_and_namesakes",
+      "significance": 3,
+      "summary": "William Botsford Jarvis (Sheriff of the Home District, 1827–1856) built his hillside estate north of Bloor, which his wife Mary Powell Jarvis named 'Rosedale' for the abundant wild roses along the ravines. In 1845–1846, Sheriff Jarvis subdivided his family's Park Lot 6 south of Bloor to create Jarvis Street, soon lined with Victorian mansions.",
+      "location": {
+        "label": "Jarvis Street & Rosedale Valley",
+        "lat": 43.6716,
+        "lon": -79.3792
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "yorkville-founded-joseph-bloore-1830",
+      "title": "Joseph Bloore & Sheriff Jarvis Co-Found Yorkville (Origin of Bloor Street)",
+      "start_year": 1830,
+      "end_year": 1853,
+      "exact_date": "1830",
+      "date_display": "1830 / 1853",
+      "era_id": "1793_1834_town_of_york",
+      "category": "people_and_namesakes",
+      "significance": 3,
+      "summary": "Brewer and innkeeper Joseph Bloore (whose surname gave Bloor Street its name) and Sheriff William Botsford Jarvis subdivided lots north of the Concession Line (Bloor Street) in 1830 to establish the residential suburb of Yorkville. It incorporated as the independent Village of Yorkville in 1853 before becoming Toronto's first major suburban annexation in 1883.",
+      "location": {
+        "label": "Village of Yorkville (Yonge & Bloor)",
+        "lat": 43.6709,
+        "lon": -79.3895
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould",
+        "borealis-fortin-2023-annexations"
       ]
     },
     {
@@ -291,6 +413,30 @@
       ]
     },
     {
+      "id": "allan-gardens-bequest-1858",
+      "title": "George William Allan Donates Land for Allan Gardens",
+      "start_year": 1858,
+      "end_year": 1860,
+      "exact_date": "1858",
+      "date_display": "1858–1860",
+      "era_id": "1834_1882_early_city",
+      "category": "people_and_namesakes",
+      "significance": 2,
+      "summary": "Former Toronto Mayor George William Allan (son of early York merchant-banker William Allan of Moss Park) donated five acres of his estate to the Toronto Horticultural Society, opening in 1860 as one of Toronto's oldest public parks.",
+      "location": {
+        "label": "Allan Gardens (Carlton & Jarvis)",
+        "lat": 43.6615,
+        "lon": -79.3748
+      },
+      "related_boundary_ids": [
+        "heritage_landmarks"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "cot-open-heritage-register"
+      ]
+    },
+    {
       "id": "toronto-islands-eastern-gap-1858",
       "title": "Storm Severs the Toronto Peninsula into Islands",
       "start_year": 1858,
@@ -339,6 +485,30 @@
       ]
     },
     {
+      "id": "high-park-john-george-howard-1873",
+      "title": "Architect John George Howard Deedes High Park to Toronto",
+      "start_year": 1873,
+      "end_year": null,
+      "exact_date": "1873-07-01",
+      "date_display": "July 1, 1873",
+      "era_id": "1834_1882_early_city",
+      "category": "people_and_namesakes",
+      "significance": 2,
+      "summary": "Toronto's first City Surveyor and architect John George Howard and his wife Jemima deeded their 165-acre Colborne Lodge estate to the City of Toronto on condition it remain free to the public forever—forming the core of High Park.",
+      "location": {
+        "label": "Colborne Lodge / High Park",
+        "lat": 43.6465,
+        "lon": -79.4637
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "cot-archives-history"
+      ]
+    },
+    {
       "id": "great-annexation-wave-1883-1912",
       "title": "The Great Annexation Wave (Yorkville to North Toronto)",
       "start_year": 1883,
@@ -357,6 +527,31 @@
       "related_boundary_ids": [
         "annexations_1834_1967",
         "streetcar_routes_1861_1961"
+      ],
+      "source_ids": [
+        "borealis-fortin-2023-annexations",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "yorkville-annexed-1883",
+      "title": "Annexation of the Village of Yorkville Launches Toronto's Expansion Era",
+      "start_year": 1883,
+      "end_year": null,
+      "exact_date": "1883-02-01",
+      "date_display": "February 1, 1883",
+      "era_id": "1883_1914_great_annexations",
+      "category": "governance_and_borders",
+      "significance": 3,
+      "summary": "Seeking municipal waterworks, fire protection, and sewers, the Village of Yorkville (population ~4,800) voted to join Toronto as St. Paul's Ward—becoming the very first independent suburban municipality annexed into Toronto and kicking off three decades of rapid border expansion.",
+      "location": {
+        "label": "Yorkville Town Hall Site (Yonge St)",
+        "lat": 43.6725,
+        "lon": -79.3881
+      },
+      "related_boundary_ids": [
+        "annexations_1834_1967",
+        "wards_1834_1914"
       ],
       "source_ids": [
         "borealis-fortin-2023-annexations",
@@ -388,6 +583,30 @@
       ]
     },
     {
+      "id": "william-peyton-hubbard-elected-1894",
+      "title": "Election of William Peyton Hubbard, Toronto's First Black Alderman",
+      "start_year": 1894,
+      "end_year": 1914,
+      "exact_date": "1894-01-01",
+      "date_display": "1894–1914",
+      "era_id": "1883_1914_great_annexations",
+      "category": "people_and_namesakes",
+      "significance": 3,
+      "summary": "Born in Toronto to parents who escaped slavery via the Underground Railroad, William Peyton Hubbard won 15 elections as Ward 4 Alderman, served on the Board of Control and as Acting Mayor, and championed public hydroelectric power—commemorated by Hubbard Boulevard in The Beaches.",
+      "location": {
+        "label": "Ward 4 / Old City Hall",
+        "lat": 43.6525,
+        "lon": -79.3817
+      },
+      "related_boundary_ids": [
+        "wards_1834_1914"
+      ],
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "cot-archives-history"
+      ]
+    },
+    {
       "id": "old-city-hall-1899",
       "title": "Opening of Old City Hall",
       "start_year": 1899,
@@ -408,6 +627,30 @@
       ],
       "source_ids": [
         "cot-open-heritage-register",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "the-ward-immigrant-district-1911",
+      "title": "Growth of St. John's Ward ('The Ward') & First Chinatown",
+      "start_year": 1900,
+      "end_year": 1925,
+      "exact_date": "1911",
+      "date_display": "c. 1900–1925",
+      "era_id": "1883_1914_great_annexations",
+      "category": "demographics_and_culture",
+      "significance": 3,
+      "summary": "Bounded by College, Queen, Yonge, and University, St. John's Ward became Toronto's primary immigrant reception neighbourhood—home to Jewish, Italian, Black, and early Chinese communities along Elizabeth Street before later urban renewal cleared much of the area for New City Hall.",
+      "location": {
+        "label": "St. John's Ward (Bay & Dundas)",
+        "lat": 43.6558,
+        "lon": -79.3845
+      },
+      "related_boundary_ids": [
+        "wards_1834_1914"
+      ],
+      "source_ids": [
+        "statcan-historical-censuses-1851-1996",
         "cot-archives-history"
       ]
     },
@@ -433,30 +676,6 @@
       "source_ids": [
         "cot-archives-history",
         "the-canadian-encyclopedia-toronto"
-      ]
-    },
-    {
-      "id": "the-ward-immigrant-district-1911",
-      "title": "Growth of St. John's Ward ('The Ward') & First Chinatown",
-      "start_year": 1900,
-      "end_year": 1925,
-      "exact_date": "1911",
-      "date_display": "c. 1900–1925",
-      "era_id": "1883_1914_great_annexations",
-      "category": "demographics_and_culture",
-      "significance": 3,
-      "summary": "Bounded by College, Queen, Yonge, and University, St. John's Ward became Toronto's primary immigrant reception neighbourhood—home to Jewish, Italian, Black, and early Chinese communities along Elizabeth Street before later urban renewal cleared much of the area for New City Hall.",
-      "location": {
-        "label": "St. John's Ward (Bay & Dundas)",
-        "lat": 43.6558,
-        "lon": -79.3845
-      },
-      "related_boundary_ids": [
-        "wards_1834_1914"
-      ],
-      "source_ids": [
-        "statcan-historical-censuses-1851-1996",
-        "cot-archives-history"
       ]
     },
     {
@@ -603,6 +822,30 @@
       ]
     },
     {
+      "id": "hurricane-hazel-1954",
+      "title": "Hurricane Hazel Floods Toronto's River Valleys",
+      "start_year": 1954,
+      "end_year": null,
+      "exact_date": "1954-10-15",
+      "date_display": "October 15–16, 1954",
+      "era_id": "1954_1997_metro_toronto",
+      "category": "disasters_and_turning_points",
+      "significance": 3,
+      "summary": "Over 200 mm of rain fell on saturated ground, turning the Humber, Don, and Etobicoke rivers into torrents that killed 81 people (including 35 on Raymore Drive) and left nearly 1,900 families homeless. In response, the province restricted floodplain building and created Toronto's modern ravine park system under the TRCA.",
+      "location": {
+        "label": "Raymore Drive / Humber River Valley",
+        "lat": 43.6952,
+        "lon": -79.521
+      },
+      "related_boundary_ids": [
+        "metro_municipalities_1954_1997"
+      ],
+      "source_ids": [
+        "the-canadian-encyclopedia-toronto",
+        "cot-archives-history"
+      ]
+    },
+    {
       "id": "metro-toronto-created-1954",
       "title": "Creation of the Municipality of Metropolitan Toronto",
       "start_year": 1954,
@@ -651,20 +894,20 @@
       ]
     },
     {
-      "id": "hurricane-hazel-1954",
-      "title": "Hurricane Hazel Floods Toronto's River Valleys",
-      "start_year": 1954,
-      "end_year": null,
-      "exact_date": "1954-10-15",
-      "date_display": "October 15–16, 1954",
+      "id": "yorkville-1960s-bohemian-folk-era",
+      "title": "Yorkville Becomes Canada's 1960s Folk Music & Counterculture Hub",
+      "start_year": 1964,
+      "end_year": 1970,
+      "exact_date": "1967",
+      "date_display": "1964–1970",
       "era_id": "1954_1997_metro_toronto",
-      "category": "disasters_and_turning_points",
-      "significance": 3,
-      "summary": "Over 200 mm of rain fell on saturated ground, turning the Humber, Don, and Etobicoke rivers into torrents that killed 81 people (including 35 on Raymore Drive) and left nearly 1,900 families homeless. In response, the province restricted floodplain building and created Toronto's modern ravine park system under the TRCA.",
+      "category": "demographics_and_culture",
+      "significance": 2,
+      "summary": "Yorkville's Victorian coffeehouses (such as The Riverboat, Mynah Bird, and Penny Farthing) launched the careers of Joni Mitchell, Neil Young, Gordon Lightfoot, and Steppenwolf before rising land values following the 1966 Bloor–Danforth subway transformed the district into Bloor-Yorkville.",
       "location": {
-        "label": "Raymore Drive / Humber River Valley",
-        "lat": 43.6952,
-        "lon": -79.521
+        "label": "Yorkville Avenue & Cumberland Street",
+        "lat": 43.6708,
+        "lon": -79.3924
       },
       "related_boundary_ids": [
         "metro_municipalities_1954_1997"
@@ -722,6 +965,29 @@
       ]
     },
     {
+      "id": "caribana-first-festival-1967",
+      "title": "Inaugural Caribana Festival",
+      "start_year": 1967,
+      "end_year": null,
+      "exact_date": "1967-08-05",
+      "date_display": "August 5, 1967",
+      "era_id": "1954_1997_metro_toronto",
+      "category": "demographics_and_culture",
+      "significance": 2,
+      "summary": "Created by Toronto's Caribbean community as a Canadian Centennial gift, Caribana (now Toronto Caribbean Carnival) grew into North America's largest street festival, showcasing the city's expanding Afro-Caribbean cultural presence.",
+      "location": {
+        "label": "Exhibition Place / Lake Shore Blvd",
+        "lat": 43.6332,
+        "lon": -79.4177
+      },
+      "related_boundary_ids": [
+        "metro_municipalities_1954_1997"
+      ],
+      "source_ids": [
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
       "id": "metro-six-municipality-consolidation-1967",
       "title": "1967 Metro Consolidation into Six Municipalities & Points-Based Immigration Reform",
       "start_year": 1967,
@@ -745,29 +1011,6 @@
         "ontario-statutes-city-of-toronto-acts",
         "cot-open-former-municipalities",
         "statcan-historical-censuses-1851-1996"
-      ]
-    },
-    {
-      "id": "caribana-first-festival-1967",
-      "title": "Inaugural Caribana Festival",
-      "start_year": 1967,
-      "end_year": null,
-      "exact_date": "1967-08-05",
-      "date_display": "August 5, 1967",
-      "era_id": "1954_1997_metro_toronto",
-      "category": "demographics_and_culture",
-      "significance": 2,
-      "summary": "Created by Toronto's Caribbean community as a Canadian Centennial gift, Caribana (now Toronto Caribbean Carnival) grew into North America's largest street festival, showcasing the city's expanding Afro-Caribbean cultural presence.",
-      "location": {
-        "label": "Exhibition Place / Lake Shore Blvd",
-        "lat": 43.6332,
-        "lon": -79.4177
-      },
-      "related_boundary_ids": [
-        "metro_municipalities_1954_1997"
-      ],
-      "source_ids": [
-        "the-canadian-encyclopedia-toronto"
       ]
     },
     {
@@ -867,6 +1110,31 @@
       ]
     },
     {
+      "id": "twenty-first-century-condo-and-multicultural-boom",
+      "title": "21st-Century Vertical Densification & Global Multiculturalism",
+      "start_year": 2001,
+      "end_year": 2021,
+      "exact_date": "2021-05-11",
+      "date_display": "2001–2021",
+      "era_id": "1998_present_amalgamated",
+      "category": "demographics_and_culture",
+      "significance": 3,
+      "summary": "Between 2001 and 2021, the City of Toronto grew from 2.48 million to 2.79 million residents—driven by record downtown high-rise construction and global immigration. By the 2021 Census, 55.7% of Torontonians identified as visible minorities and 46.6% were foreign-born.",
+      "location": {
+        "label": "Downtown & City-wide",
+        "lat": 43.6487,
+        "lon": -79.3854
+      },
+      "related_boundary_ids": [
+        "city_boundary_1998_present",
+        "neighbourhoods_modern"
+      ],
+      "source_ids": [
+        "statcan-census-2001-2021",
+        "cot-open-neighbourhood-profiles"
+      ]
+    },
+    {
       "id": "sars-outbreak-2003",
       "title": "2003 SARS Public Health Crisis",
       "start_year": 2003,
@@ -911,31 +1179,6 @@
       ],
       "source_ids": [
         "cirnac-treaty-13-toronto-purchase"
-      ]
-    },
-    {
-      "id": "twenty-first-century-condo-and-multicultural-boom",
-      "title": "21st-Century Vertical Densification & Global Multiculturalism",
-      "start_year": 2001,
-      "end_year": 2021,
-      "exact_date": "2021-05-11",
-      "date_display": "2001–2021",
-      "era_id": "1998_present_amalgamated",
-      "category": "demographics_and_culture",
-      "significance": 3,
-      "summary": "Between 2001 and 2021, the City of Toronto grew from 2.48 million to 2.79 million residents—driven by record downtown high-rise construction and global immigration. By the 2021 Census, 55.7% of Torontonians identified as visible minorities and 46.6% were foreign-born.",
-      "location": {
-        "label": "Downtown & City-wide",
-        "lat": 43.6487,
-        "lon": -79.3854
-      },
-      "related_boundary_ids": [
-        "city_boundary_1998_present",
-        "neighbourhoods_modern"
-      ],
-      "source_ids": [
-        "statcan-census-2001-2021",
-        "cot-open-neighbourhood-profiles"
       ]
     },
     {

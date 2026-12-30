@@ -30,7 +30,8 @@
               "infrastructure_and_transit",
               "shoreline_and_environment",
               "economy_and_architecture",
-              "disasters_and_turning_points"
+              "disasters_and_turning_points",
+              "people_and_namesakes"
             ]
           },
           "significance": { "type": "integer", "minimum": 1, "maximum": 3 },

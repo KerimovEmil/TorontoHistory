@@ -4,10 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TorontoHistory — Interactive Atlas of Toronto's Borders, Demographics &amp; Past</title>
-  <meta name="description" content="Explore Toronto's historical boundaries from Indigenous treaties and the 1793 Town of York through 51 annexations, Metropolitan Toronto, and amalgamation, paired with verified census demographics, major events, and public-domain archival maps." />
+  <meta name="description" content="Explore Toronto's historical boundaries from Indigenous treaties and the 1793 Town of York through 51 annexations, Metropolitan Toronto, and amalgamation, paired with 3D buildings, major events, census demographics, and public-domain archival maps." />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
 
-  <!-- Editorial Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,16 +15,13 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
   <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 
-  <!-- Chart.js 4.4 -->
-  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-
   <link rel="stylesheet" href="styles/main.css" />
   <script defer type="module" src="js/app.js"></script>
 </head>
 <body>
   <header class="site-header" id="top">
     <div class="header-inner">
-      <a href="#top" class="brand" aria-label="TorontoHistory Home">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
         <span class="brand-mark" aria-hidden="true">TH</span>
         <div class="brand-text">
           <span class="brand-title">TorontoHistory</span>
@@ -33,18 +29,15 @@
         </div>
       </a>
 
-      <nav class="site-nav" aria-label="Primary sections">
-        <a href="#atlas" class="nav-link active" data-section="atlas">Borders &amp; Map</a>
-        <a href="#timeline" class="nav-link" data-section="timeline">Major Events</a>
-        <a href="#demographics" class="nav-link" data-section="demographics">Population</a>
+      <nav class="site-nav" aria-label="Primary pages">
+        <a href="index.html" class="nav-link active" aria-current="page">Borders &amp; Map</a>
+        <a href="explore3d.html" class="nav-link">3D View</a>
+        <a href="events.html" class="nav-link">Major Events</a>
+        <a href="population.html" class="nav-link">Population</a>
         <a href="culture.html" class="nav-link">Culture &amp; Immigration</a>
-        <a href="#maps-gallery" class="nav-link" data-section="maps-gallery">Archival Maps</a>
-        <a href="#sources" class="nav-link" data-section="sources">Sources</a>
+        <a href="maps.html" class="nav-link">Archival Maps</a>
+        <a href="sources.html" class="nav-link">Sources</a>
       </nav>
-
-      <div class="header-meta">
-        <span class="verified-stat" id="header-source-count">26 Verified Sources</span>
-      </div>
     </div>
   </header>
 
@@ -56,7 +49,7 @@
           <p class="eyebrow">Pre-1793 Indigenous Homelands to Modern Megacity</p>
           <h1>How Toronto Grew, Shifted, and Redefined Its Borders</h1>
           <p class="hero-lead">
-            An interactive, strictly cited archive of Toronto's territorial annexations, Lake Ontario shoreline reclamation, buried rivers, streetcar corridors, census demographics, and public-domain cartography.
+            An interactive, strictly cited archive of Toronto's territorial annexations, Lake Ontario shoreline reclamation, buried rivers, streetcar corridors, 3D building growth, census demographics, and public-domain cartography.
           </p>
         </div>
         <dl class="hero-metrics" aria-label="Archive coverage">
@@ -65,22 +58,22 @@
             <dd>51 <span class="metric-unit">1834–1967</span></dd>
           </div>
           <div class="metric-item">
-            <dt>Shoreline Surveys</dt>
-            <dd>12 <span class="metric-unit">1818–1910</span></dd>
+            <dt>Verified 3D Buildings</dt>
+            <dd>6,365 <span class="metric-unit">Old Toronto</span></dd>
           </div>
           <div class="metric-item">
             <dt>Population Span</dt>
             <dd>2.79M <span class="metric-unit">from 241 in 1797</span></dd>
           </div>
           <div class="metric-item">
-            <dt>Archival Plates</dt>
-            <dd>10 <span class="metric-unit">1792–1912 PD</span></dd>
+            <dt>Verified Sources</dt>
+            <dd id="hero-source-count">30 <span class="metric-unit">CI-enforced</span></dd>
           </div>
         </dl>
       </div>
     </section>
 
-    <!-- Section 1: Interactive Evolving Borders & Map Explorer -->
+    <!-- Primary Stage: Interactive Evolving Borders & Map Explorer -->
     <section class="section-atlas" id="atlas" aria-labelledby="atlas-heading">
       <div class="section-header-bar">
         <div>
@@ -91,7 +84,6 @@
       </div>
 
       <div class="atlas-workspace">
-        <!-- Left Sidebar: Controls, Layers & Active Era Info -->
         <aside class="atlas-sidebar" aria-label="Map controls and historical context">
           <div class="year-readout-panel">
             <div class="year-readout-top">
@@ -185,7 +177,6 @@
           </div>
         </aside>
 
-        <!-- Main Interactive Map Canvas -->
         <div class="map-stage">
           <div id="toronto-map" class="toronto-map" role="application" aria-label="Interactive historical map of Toronto"></div>
           <div class="map-legend" id="map-legend">
@@ -198,101 +189,51 @@
       </div>
     </section>
 
-    <!-- Section 2: Major Events Timeline -->
-    <section class="content-section" id="timeline" aria-labelledby="timeline-heading">
+    <!-- Dedicated Pages Gateway -->
+    <section class="content-section section-tinted" aria-labelledby="gateway-heading">
       <div class="section-intro">
-        <p class="eyebrow">Chronicle of Turning Points</p>
-        <h2 id="timeline-heading">Major Events Shaping Toronto</h2>
-        <p class="section-subtitle">Filter milestones by theme or select any event to fly directly to its historical site on the map above.</p>
+        <p class="eyebrow">Explore Every Dimension of Toronto's History</p>
+        <h2 id="gateway-heading">Dedicated Interactive Studios</h2>
+        <p class="section-subtitle">Each theme in the TorontoHistory archive now has its own focused, full-page visual experience.</p>
       </div>
 
-      <div class="filter-bar" id="timeline-filters" role="group" aria-label="Filter timeline by category"></div>
-      <div class="timeline-grid" id="timeline-grid"></div>
-    </section>
-
-    <!-- Section 3: Population & Cultural/Demographic Shifts -->
-    <section class="content-section section-tinted" id="demographics" aria-labelledby="demographics-heading">
-      <div class="section-intro">
-        <p class="eyebrow">Official Censuses · 1797–2021</p>
-        <h2 id="demographics-heading">Population Growth &amp; Cultural Transformation</h2>
-        <p class="section-subtitle">
-          Historical comparisons often conflate Old Toronto's pre-1998 limits with the modern 630.2 km² city. Here, every census count is bound to its exact municipal boundary definition.
-        </p>
-      </div>
-
-      <div class="charts-layout">
-        <article class="chart-card chart-card-wide">
-          <div class="chart-card-header">
-            <div>
-              <h3>Population Trajectory by Geographic Boundary (1797–2021)</h3>
-              <p class="chart-note">Compare Old Toronto's legal corporate borders against constant-geography Metro/Amalgamated Toronto.</p>
-            </div>
-            <div class="chart-controls" role="group" aria-label="Population scale">
-              <button type="button" class="pill-btn active" data-scale="linear">Linear</button>
-              <button type="button" class="pill-btn" data-scale="logarithmic">Log Scale</button>
-            </div>
-          </div>
-          <div class="chart-canvas-wrap">
-            <canvas id="population-chart"></canvas>
-          </div>
-          <div class="chart-footnote" id="population-footnote"></div>
-        </article>
-
-        <article class="chart-card">
-          <div class="chart-card-header">
-            <div>
-              <h3>1996 Pre-Amalgamation Breakdown</h3>
-              <p class="chart-note">The 6 Metro municipalities summing to 2,385,421 residents prior to Jan 1, 1998.</p>
-            </div>
-          </div>
-          <div class="chart-canvas-wrap chart-canvas-sm">
-            <canvas id="metro-1996-chart"></canvas>
-          </div>
-        </article>
-
-        <article class="chart-card chart-card-wide culture-callout-card">
-          <div class="culture-callout-copy">
-            <p class="eyebrow" style="margin-bottom:0.35rem;">Dedicated Interactive Studio · 1871–2021</p>
-            <h3>Ethnocultural &amp; Immigration Shifts</h3>
-            <p>Explore Toronto's 150-year transformation from 93.4% British Isles origin (1871) to 55.7% visible minority and 46.6% foreign-born (2021) with a fixed census timeline rail, proportional strip, 150-year arc chart, and side-by-side era comparison.</p>
-          </div>
-          <a href="culture.html" class="btn-primary" style="flex:0 0 auto;white-space:nowrap;">Open Culture &amp; Immigration Page &rarr;</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- Section 4: Public-Domain Archival Maps Gallery -->
-    <section class="content-section" id="maps-gallery" aria-labelledby="maps-heading">
-      <div class="section-intro">
-        <p class="eyebrow">Public-Domain Archival Cartography · 1792–1912</p>
-        <h2 id="maps-heading">Original Historical Maps of Toronto</h2>
-        <p class="section-subtitle">Inspect high-resolution WebP scans from Library and Archives Canada, Toronto Public Library, and City of Toronto Archives—or project any plate directly onto the live map.</p>
-      </div>
-
-      <div class="maps-grid" id="maps-grid"></div>
-    </section>
-
-    <!-- Section 5: Verified Primary Sources & Licensing -->
-    <section class="content-section section-tinted" id="sources" aria-labelledby="sources-heading">
-      <div class="section-intro">
-        <p class="eyebrow">Zero-Unsourced-Claims Registry</p>
-        <h2 id="sources-heading">Primary Sources &amp; Licensing Attribution</h2>
-        <p class="section-subtitle">Every polygon, census figure, timeline milestone, and map plate in this atlas traces directly to an entry in <code>sources/registry.json</code>.</p>
-      </div>
-
-      <div class="sources-table-wrap">
-        <table class="sources-table" id="sources-table">
-          <thead>
-            <tr>
-              <th>Title &amp; Authors</th>
-              <th>Type</th>
-              <th>Year</th>
-              <th>License</th>
-              <th>Link / DOI</th>
-            </tr>
-          </thead>
-          <tbody id="sources-tbody"></tbody>
-        </table>
+      <div class="gateway-grid">
+        <a href="explore3d.html" class="gateway-card">
+          <span class="gateway-tag">WebGL 3D · MapLibre</span>
+          <h3>3D Toronto Through Time</h3>
+          <p>Orbit and scrub 6,365 verified 3D extruded buildings from City of Toronto 3D Massing, Heritage Register, and RentSafeTO (1793–2025).</p>
+          <span class="gateway-cta">Open 3D Explorer &rarr;</span>
+        </a>
+        <a href="events.html" class="gateway-card">
+          <span class="gateway-tag">Chronological Timeline &amp; Biographies</span>
+          <h3>Major Events &amp; Namesakes</h3>
+          <p>Walk the full historical timeline and meet Sheriff Jarvis, Joseph Bloore (Yorkville), the Baldwins, Simcoes, and William Peyton Hubbard.</p>
+          <span class="gateway-cta">Open Timeline &amp; Namesakes &rarr;</span>
+        </a>
+        <a href="population.html" class="gateway-card">
+          <span class="gateway-tag">Official Censuses · 1797–2021</span>
+          <h3>Population Growth</h3>
+          <p>Compare Town of York, Old Toronto's annexed borders, the 1996 6-municipality Metro split, and modern amalgamated Toronto.</p>
+          <span class="gateway-cta">Open Population Studio &rarr;</span>
+        </a>
+        <a href="culture.html" class="gateway-card">
+          <span class="gateway-tag">1871–2021 Transformation</span>
+          <h3>Culture &amp; Immigration</h3>
+          <p>Fixed-rail census explorer tracking Toronto's evolution from 93.4% British Isles origin to 55.7% visible minority with side-by-side comparison.</p>
+          <span class="gateway-cta">Open Culture Studio &rarr;</span>
+        </a>
+        <a href="maps.html" class="gateway-card">
+          <span class="gateway-tag">Public Domain · 1792–1912</span>
+          <h3>Archival Cartography</h3>
+          <p>Inspect 10 original archival maps from Bouchette (1792) and Chewett (1834) to the 1912 streetcar network, or project them onto the map.</p>
+          <span class="gateway-cta">Open Archival Maps &rarr;</span>
+        </a>
+        <a href="sources.html" class="gateway-card">
+          <span class="gateway-tag">Zero-Unsourced-Claims Registry</span>
+          <h3>Primary Sources &amp; Licenses</h3>
+          <p>Search and filter every DOI, official government open dataset, census volume, and licensing attribution backing this archive.</p>
+          <span class="gateway-cta">Inspect Source Registry &rarr;</span>
+        </a>
       </div>
     </section>
   </main>
@@ -303,30 +244,5 @@
       <p class="footer-note">All spatial layers normalized to WGS84 (EPSG:4326) and validated by automated CI.</p>
     </div>
   </footer>
-
-  <!-- Lightbox Modal for Archival Maps -->
-  <div class="lightbox" id="map-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
-    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
-    <div class="lightbox-content">
-      <div class="lightbox-header">
-        <div>
-          <span class="lightbox-year" id="lightbox-year"></span>
-          <h3 id="lightbox-title"></h3>
-          <p id="lightbox-cartographer"></p>
-        </div>
-        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close map viewer">&times;</button>
-      </div>
-      <div class="lightbox-img-wrap">
-        <img id="lightbox-img" alt="" />
-      </div>
-      <div class="lightbox-footer">
-        <p id="lightbox-notes"></p>
-        <div class="lightbox-actions">
-          <button type="button" class="btn-primary" id="lightbox-overlay-btn">Project onto Live Map</button>
-          <a id="lightbox-source-link" class="btn-secondary" target="_blank" rel="noopener">Archival Record &nearr;</a>
-        </div>
-      </div>
-    </div>
-  </div>
 </body>
 </html>

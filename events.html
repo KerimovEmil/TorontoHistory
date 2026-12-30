@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Major Events &amp; Toronto Namesakes Timeline — TorontoHistory</title>
+  <meta name="description" content="Explore a chronological timeline of major events in Toronto's history alongside the people and Indigenous origins behind Toronto's streets and neighbourhoods—including Sheriff William Botsford Jarvis, Joseph Bloore, Yorkville, Baldwin, and Simcoe." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/eventsPage.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary pages">
+        <a href="index.html" class="nav-link">Borders &amp; Map</a>
+        <a href="explore3d.html" class="nav-link">3D View</a>
+        <a href="events.html" class="nav-link active" aria-current="page">Major Events</a>
+        <a href="population.html" class="nav-link">Population</a>
+        <a href="culture.html" class="nav-link">Culture &amp; Immigration</a>
+        <a href="maps.html" class="nav-link">Archival Maps</a>
+        <a href="sources.html" class="nav-link">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Chronicle &amp; Biographical Archive · Pre-1793–2025</p>
+          <h1>Major Events &amp; The People Behind Toronto's Names</h1>
+          <p class="hero-lead">
+            Follow Toronto's turning points along an interactive chronological timeline, and discover the historical figures—from Sheriff William Botsford Jarvis and Yorkville founder Joseph Bloore to the Baldwins, Simcoes, and William Peyton Hubbard—whose names still anchor the city's streets and neighbourhoods.
+          </p>
+        </div>
+        <dl class="hero-metrics" aria-label="Events & namesakes summary">
+          <div class="metric-item">
+            <dt>Timeline Milestones</dt>
+            <dd id="metric-event-count">—</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Namesake Profiles</dt>
+            <dd id="metric-namesake-count">—</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Thematic Tracks</dt>
+            <dd>8 <span class="metric-unit">verified</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Map Integration</dt>
+            <dd>100% <span class="metric-unit">geocoded</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Chronological Timeline Section -->
+    <section class="content-section" id="chronicle" aria-labelledby="chronicle-heading">
+      <div class="events-toolbar">
+        <div>
+          <p class="eyebrow">Chronological Archive</p>
+          <h2 id="chronicle-heading">Toronto Historical Timeline</h2>
+        </div>
+
+        <div class="events-toolbar-controls">
+          <input type="search" id="events-search" class="search-input" placeholder="Search events, Jarvis, Yorkville, 1904…" aria-label="Search timeline events" />
+          <div class="view-toggle-group" role="group" aria-label="Timeline view mode">
+            <button type="button" class="pill-btn active" id="btn-view-timeline" data-view="timeline">Timeline View</button>
+            <button type="button" class="pill-btn" id="btn-view-grid" data-view="grid">Card Grid</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar" id="events-filter-bar" role="group" aria-label="Filter events by category"></div>
+
+      <div id="events-container" class="timeline-spine-wrap"></div>
+    </section>
+
+    <!-- Dedicated Namesakes Section -->
+    <section class="content-section section-tinted" id="namesakes" aria-labelledby="namesakes-heading">
+      <div class="events-toolbar">
+        <div>
+          <p class="eyebrow">Street &amp; Neighbourhood Origins</p>
+          <h2 id="namesakes-heading">People &amp; Origins Behind Toronto's Names</h2>
+          <p class="section-subtitle">Search any street, park, or neighbourhood (e.g. Jarvis, Bloor, Yorkville, Rosedale, Spadina, Danforth, High Park, Ossington) to see who it is named after and why.</p>
+        </div>
+        <div class="events-toolbar-controls">
+          <input type="search" id="namesakes-search" class="search-input" placeholder="Filter by street or person…" aria-label="Search Toronto namesakes" />
+        </div>
+      </div>
+
+      <div class="namesakes-grid" id="namesakes-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory</strong> — Open-source historical archive (<a href="https://github.com/KerimovEmil/TorontoHistory" target="_blank" rel="noopener">GitHub Repository</a>). Every milestone and biography is cited in <a href="sources.html">Sources</a>.</p>
+      <p class="footer-note">Click "Locate on Map" on any entry to jump straight to its historical year and site.</p>
+    </div>
+  </footer>
+</body>
+</html>

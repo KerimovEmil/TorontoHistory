@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.0",
+  "count": 15,
+  "namesakes": [
+    {
+      "id": "indigenous-place-names-tkaronto",
+      "person_or_origin": "Indigenous Place Names (Mohawk, Ojibwe, Huron-Wendat)",
+      "lifespan": "Pre-contact – Present",
+      "role": "Original Geographic & Ecological Naming",
+      "era_year": -1000,
+      "places_named": [
+        "Toronto (Tkaronto)",
+        "Spadina (Ishpadinaa)",
+        "Etobicoke (Adoopekog)",
+        "Mimico (Omiimii)",
+        "Humber (Cobechenonk)"
+      ],
+      "biography": "Many of Toronto's most iconic names derive from Indigenous languages: Tkaronto (Mohawk: 'where there are trees standing in the water', referring to fish weirs at Lake Simcoe's narrows and applied to the Carrying Place), Adoopekog (Ojibwe: 'place where the alders grow' → Etobicoke), and Ishpadinaa (Ojibwe: 'high hill' → Spadina).",
+      "legacy_notes": "Documented by the Mississaugas of the Credit First Nation and Crown-Indigenous Relations records.",
+      "location": {
+        "label": "Humber River / Carrying Place",
+        "lat": 43.6318,
+        "lon": -79.4715
+      },
+      "source_ids": [
+        "cirnac-treaty-13-toronto-purchase",
+        "the-canadian-encyclopedia-toronto"
+      ]
+    },
+    {
+      "id": "john-graves-and-elizabeth-simcoe",
+      "person_or_origin": "John Graves Simcoe & Elizabeth Posthuma Simcoe",
+      "lifespan": "1752–1806 / 1762–1850",
+      "role": "First Lieutenant-Governor of Upper Canada & Diarist/Artist",
+      "era_year": 1793,
+      "places_named": [
+        "Simcoe Street",
+        "Scarborough",
+        "Castle Frank",
+        "Town of York (1793–1834)"
+      ],
+      "biography": "John Graves Simcoe founded the Town of York in 1793 as Upper Canada's capital and laid out the strategic military road network (Yonge and Dundas streets). Elizabeth Simcoe's illustrated diary provides the richest primary record of early York; she named Scarborough after the bluffs of Scarborough, Yorkshire, and Castle Frank after their son Francis.",
+      "legacy_notes": "Simcoe Day (Civic Holiday in August) is named in John Graves Simcoe's honour.",
+      "location": {
+        "label": "Castle Frank / Old Town of York",
+        "lat": 43.6737,
+        "lon": -79.3688
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "firth-town-of-york-champlain-society",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "sir-george-yonge",
+      "person_or_origin": "Sir George Yonge, 5th Baronet",
+      "lifespan": "1731–1812",
+      "role": "British Secretary at War & Friend of Simcoe",
+      "era_year": 1793,
+      "places_named": [
+        "Yonge Street",
+        "Yonge–Eglinton",
+        "Yonge–Dundas"
+      ],
+      "biography": "British Secretary at War (1782–1794) and an expert on Roman roads, Sir George Yonge never visited Toronto. Lt.-Gov. Simcoe named the military road north from York Harbour to Lake Simcoe in his honour in 1793.",
+      "legacy_notes": "Yonge Street became Toronto's east–west street-numbering dividing line and main commercial spine.",
+      "location": {
+        "label": "Yonge Street Corridor",
+        "lat": 43.6561,
+        "lon": -79.3802
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "henry-dundas",
+      "person_or_origin": "Henry Dundas, 1st Viscount Melville",
+      "lifespan": "1742–1811",
+      "role": "British Home Secretary (1791–1794)",
+      "era_year": 1793,
+      "places_named": [
+        "Dundas Street",
+        "Dundas West"
+      ],
+      "biography": "Scottish statesman and British Home Secretary when Upper Canada was organized; Simcoe named the western military road (Dundas Street) after him in 1793. Dundas never set foot in North America.",
+      "legacy_notes": "Following public review of Dundas's role in delaying abolition of the transatlantic slave trade, Toronto City Council voted to rename Yonge-Dundas Square to Sankofa Square (2023–2024).",
+      "location": {
+        "label": "Dundas Street & Yonge",
+        "lat": 43.6561,
+        "lon": -79.3802
+      },
+      "source_ids": [
+        "toronto-street-names-wise-gould",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "peter-russell",
+      "person_or_origin": "Peter Russell",
+      "lifespan": "1733–1808",
+      "role": "Receiver General & Administrator of Upper Canada",
+      "era_year": 1796,
+      "places_named": [
+        "Peter Street",
+        "Russell Hill",
+        "Russell Creek (Lost River)"
+      ],
+      "biography": "Irish-born colonial administrator who governed Upper Canada after Simcoe's 1796 departure and accumulated extensive Park Lots west of Yonge Street, including Petersfield (near modern Peter Street) and Russell Hill.",
+      "legacy_notes": "Russell opposed Lt.-Gov. Simcoe's anti-slavery reforms and enslaved Peggy Pompadour and her family in early York—a documented chapter of early Toronto's history.",
+      "location": {
+        "label": "Peter Street / Russell Hill",
+        "lat": 43.6481,
+        "lon": -79.3935
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "asa-danforth-jr",
+      "person_or_origin": "Asa Danforth Jr.",
+      "lifespan": "1768–1821",
+      "role": "Pioneer Road Contractor",
+      "era_year": 1799,
+      "places_named": [
+        "Danforth Avenue",
+        "Danforth Road",
+        "The Danforth"
+      ],
+      "biography": "Massachusetts-born contractor hired by Upper Canada in 1799 to clear a 33-foot-wide trunk road eastward from York to the Bay of Quinte. Completed in 1801, the corridor carried his name across eastern Toronto.",
+      "legacy_notes": "Connected directly to downtown after the 1918 Prince Edward (Bloor) Viaduct bridged the Don Valley.",
+      "location": {
+        "label": "Danforth Avenue (Greektown)",
+        "lat": 43.678,
+        "lon": -79.349
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "george-taylor-denison",
+      "person_or_origin": "George Taylor Denison I & The Denison Family",
+      "lifespan": "1783–1853",
+      "role": "Militia Officer, Landowner & Civic Patriarch",
+      "era_year": 1815,
+      "places_named": [
+        "Ossington Avenue",
+        "Dovercourt",
+        "Rusholme",
+        "Bellevue Square",
+        "Denison Avenue"
+      ],
+      "biography": "Commanded Toronto's cavalry during the War of 1812 and acquired vast Park Lots west of Bathurst Street. His estates and his sons' properties (Bellevue, Rusholme, Dovercourt, and Ossington—named after Ossington, Nottinghamshire) shaped the entire west-end street grid.",
+      "legacy_notes": "The Denison family remained prominent Toronto aldermen, magistrates, and military officers for four generations.",
+      "location": {
+        "label": "Ossington Avenue & Dundas St W",
+        "lat": 43.6494,
+        "lon": -79.4201
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "william-warren-and-robert-baldwin",
+      "person_or_origin": "Dr. William Warren Baldwin & Robert Baldwin",
+      "lifespan": "1775–1844 / 1804–1858",
+      "role": "Reform Politicians, Architects of Responsible Government",
+      "era_year": 1818,
+      "places_named": [
+        "Spadina Avenue",
+        "Spadina House",
+        "Baldwin Street",
+        "Robert Street"
+      ],
+      "biography": "Irish-born physician and lawyer William Warren Baldwin named his escarpment estate Spadina (from Ojibwe ishpadinaa) and surveyed Spadina Avenue in 1818–1836. His son Robert Baldwin co-led the Reform alliance with Louis-Hippolyte LaFontaine that achieved Responsible Government in Canada (1848).",
+      "legacy_notes": "Spadina House (rebuilt by James Austin in 1866) survives as a City of Toronto historic museum next to Casa Loma.",
+      "location": {
+        "label": "Spadina Museum (285 Spadina Rd)",
+        "lat": 43.6788,
+        "lon": -79.408
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "sheriff-william-botsford-jarvis",
+      "person_or_origin": "Sheriff William Botsford Jarvis & Mary Powell Jarvis",
+      "lifespan": "1799–1864 / 1804–1852",
+      "role": "Sheriff of the Home District & Land Developers",
+      "era_year": 1824,
+      "places_named": [
+        "Jarvis Street",
+        "Rosedale",
+        "Co-founder of Yorkville"
+      ],
+      "biography": "Nephew of Upper Canada's first Provincial Secretary William Jarvis, William Botsford Jarvis served nearly three decades as Sheriff of the Home District (1827–1856) and commanded loyalist militia during the 1837 Rebellion. He and his wife Mary Powell Jarvis built 'Rosedale' (named by Mary for the wild roses on their hillside estate) in 1824, co-founded Yorkville with Joseph Bloore in 1830, and subdivided Park Lot 6 in 1845–1846 to create Jarvis Street.",
+      "legacy_notes": "Jarvis Street became Toronto's grandest late-Victorian avenue of mansions, including the Massey and Gooderham residences.",
+      "location": {
+        "label": "Jarvis Street & Rosedale",
+        "lat": 43.6716,
+        "lon": -79.3792
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "joseph-bloore",
+      "person_or_origin": "Joseph Bloore (Bloor)",
+      "lifespan": "1789–1862",
+      "role": "Brewer, Innkeeper & Co-Founder of Yorkville",
+      "era_year": 1830,
+      "places_named": [
+        "Bloor Street",
+        "Village of Yorkville (co-founder)"
+      ],
+      "biography": "English-born brewer and proprietor of the Farmers' Arms inn on King Street, Joseph Bloore built a brewery in the Rosedale Valley ravine (1830) and partnered with Sheriff William Botsford Jarvis to subdivide lots north of the First Concession Line—creating the Village of Yorkville. The bordering concession road was officially renamed Bloor Street (dropping the final 'e') in the 1850s.",
+      "legacy_notes": "Yorkville incorporated in 1853, became Toronto's first major annexation in 1883, and evolved from a 1960s folk-music haven into Bloor-Yorkville.",
+      "location": {
+        "label": "Bloor Street & Yonge (Yorkville)",
+        "lat": 43.6709,
+        "lon": -79.3867
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould",
+        "borealis-fortin-2023-annexations"
+      ]
+    },
+    {
+      "id": "henry-bathurst",
+      "person_or_origin": "Henry Bathurst, 3rd Earl Bathurst",
+      "lifespan": "1762–1834",
+      "role": "British Secretary of State for War and the Colonies (1812–1827)",
+      "era_year": 1820,
+      "places_named": [
+        "Bathurst Street"
+      ],
+      "biography": "Oversaw British colonial policy during and after the War of 1812; Bathurst Street was named in his honour as the western boundary of the 1834 City of Toronto proper (separating the City from the western Liberties and Garrison Reserve).",
+      "legacy_notes": "Bathurst Street historically anchored Toronto's Jewish, Caribbean (Little Jamaica / Eglinton West), and Annex communities.",
+      "location": {
+        "label": "Bathurst Street & Queen St W",
+        "lat": 43.647,
+        "lon": -79.4037
+      },
+      "source_ids": [
+        "toronto-street-names-wise-gould",
+        "cot-archives-history"
+      ]
+    },
+    {
+      "id": "john-beverley-robinson",
+      "person_or_origin": "Sir John Beverley Robinson, 1st Baronet",
+      "lifespan": "1791–1863",
+      "role": "Chief Justice of Upper Canada (1829–1862)",
+      "era_year": 1830,
+      "places_named": [
+        "Beverley Street",
+        "Robinson Street"
+      ],
+      "biography": "Leading figure of the Family Compact, Attorney General, and Chief Justice of Upper Canada for 33 years. His mansion, Beverley House (John & Richmond), and surrounding Park Lot holdings gave Beverley Street its name.",
+      "legacy_notes": "Beverley Street later hosted iconic heritage mansions including George Brown House and the Italian Consulate.",
+      "location": {
+        "label": "Beverley Street & Dundas St W",
+        "lat": 43.6536,
+        "lon": -79.3941
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "william-and-george-allan",
+      "person_or_origin": "William Allan & George William Allan",
+      "lifespan": "1770–1853 / 1822–1901",
+      "role": "Banker, Mayor of Toronto (1855) & Philanthropist",
+      "era_year": 1858,
+      "places_named": [
+        "Allan Gardens",
+        "Moss Park"
+      ],
+      "biography": "Scottish-born William Allan served as York's postmaster, collector of customs, and first president of the Bank of Upper Canada from his Moss Park estate. His son George William Allan served as Mayor of Toronto (1855) and Canadian Senator, donating five acres in 1858 to create Allan Gardens.",
+      "legacy_notes": "The 1910 cast-iron Palm House conservatory at Allan Gardens remains a designated heritage landmark.",
+      "location": {
+        "label": "Allan Gardens (160 Gerrard St E)",
+        "lat": 43.6615,
+        "lon": -79.3748
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "cot-open-heritage-register"
+      ]
+    },
+    {
+      "id": "john-george-howard",
+      "person_or_origin": "John George Howard",
+      "lifespan": "1803–1890",
+      "role": "Architect, First City Surveyor & Benefactor of High Park",
+      "era_year": 1873,
+      "places_named": [
+        "High Park",
+        "Howard Park Avenue",
+        "Colborne Lodge Drive"
+      ],
+      "biography": "Trained in England as an architect and civil engineer, John George Howard arrived in York in 1832, became Toronto's first City Surveyor, designed the Provincial Lunatic Asylum (999 Queen St W), and deeded his 165-acre High Park estate to the city in 1873 for permanent public enjoyment.",
+      "legacy_notes": "His Regency cottage Colborne Lodge (1837) still stands in High Park as a civic museum.",
+      "location": {
+        "label": "High Park / Colborne Lodge",
+        "lat": 43.6465,
+        "lon": -79.4637
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "toronto-street-names-wise-gould"
+      ]
+    },
+    {
+      "id": "william-peyton-hubbard",
+      "person_or_origin": "William Peyton Hubbard",
+      "lifespan": "1842–1935",
+      "role": "First Black Alderman & Acting Mayor of Toronto",
+      "era_year": 1894,
+      "places_named": [
+        "Hubbard Boulevard (The Beaches)",
+        "William Peyton Hubbard Award"
+      ],
+      "biography": "Born in Toronto to parents who fled slavery in Virginia, Hubbard invented a commercial baker's oven before winning 15 consecutive elections to Toronto City Council (1894–1914). As Ward 4 Alderman, Board of Control member, and Acting Mayor, he championed municipal public hydroelectric power and civic integrity.",
+      "legacy_notes": "Honoured annually through the City of Toronto's William Peyton Hubbard Award for Race Relations.",
+      "location": {
+        "label": "Hubbard Boulevard / The Beaches",
+        "lat": 43.668,
+        "lon": -79.2981
+      },
+      "source_ids": [
+        "dcb-dictionary-canadian-biography",
+        "cot-archives-history"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historical Population Growth (1797–2021) — TorontoHistory</title>
+  <meta name="description" content="Boundary-disambiguated population history of Toronto from the 1797 Town of York through Old Toronto's annexations, Metropolitan Toronto, and the amalgamated City of Toronto (2021 Census)." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/populationPage.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary pages">
+        <a href="index.html" class="nav-link">Borders &amp; Map</a>
+        <a href="explore3d.html" class="nav-link">3D View</a>
+        <a href="events.html" class="nav-link">Major Events</a>
+        <a href="population.html" class="nav-link active" aria-current="page">Population</a>
+        <a href="culture.html" class="nav-link">Culture &amp; Immigration</a>
+        <a href="maps.html" class="nav-link">Archival Maps</a>
+        <a href="sources.html" class="nav-link">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Official Censuses · 1797–2021</p>
+          <h1>Toronto's Population Growth by Exact Boundary</h1>
+          <p class="hero-lead">
+            Historical statistics often mix Old Toronto's pre-1998 limits with Metropolitan Toronto or the modern 630.2 km² amalgamated city. Every count here is strictly bound to its municipal boundary definition.
+          </p>
+        </div>
+        <dl class="hero-metrics" aria-label="Population milestones">
+          <div class="metric-item">
+            <dt>1797 Town of York</dt>
+            <dd>241 <span class="metric-unit">colonial return</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>1834 Incorporation</dt>
+            <dd>9,252 <span class="metric-unit">City &amp; Liberties</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>1951 Crosses 1M</dt>
+            <dd>1.12M <span class="metric-unit">modern footprint</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>2021 Census</dt>
+            <dd>2.79M <span class="metric-unit">CSD 3520005</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="pop-charts-heading">
+      <h2 id="pop-charts-heading" style="margin-bottom:1.25rem;font-size:clamp(1.6rem,2.3vw,2.1rem);">Multi-Series Census Trajectories</h2>
+
+      <div class="charts-layout">
+        <article class="chart-card">
+          <div class="chart-card-header">
+            <div>
+              <h3>Population Trajectory by Geographic Boundary (1797–2021)</h3>
+              <p class="chart-note">Compare Old Toronto's contemporaneous corporate borders against constant-geography Metro/Amalgamated Toronto.</p>
+            </div>
+            <div class="chart-controls" role="group" aria-label="Population scale">
+              <button type="button" class="pill-btn active" data-scale="linear">Linear</button>
+              <button type="button" class="pill-btn" data-scale="logarithmic">Log Scale</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="population-chart"></canvas>
+          </div>
+          <div class="chart-footnote" id="population-footnote"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-card-header">
+            <div>
+              <h3>1996 Pre-Amalgamation Breakdown</h3>
+              <p class="chart-note">The 6 Metro municipalities summing to 2,385,421 residents prior to Jan 1, 1998.</p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-canvas-sm">
+            <canvas id="metro-1996-chart"></canvas>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-tinted" aria-labelledby="bdefs-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Geographic Disambiguation</p>
+        <h2 id="bdefs-heading">Boundary Definitions Used in This Archive</h2>
+        <p class="section-subtitle">Why two charts of "Toronto's 1951 population" can legitimately show either 675,754 or 1,117,470—and how we keep them distinct.</p>
+      </div>
+      <div class="timeline-grid" id="boundary-defs-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory</strong> — Official census data from Edith G. Firth (<em>Town of York</em>) and Statistics Canada (<a href="sources.html">View Sources</a>).</p>
+      <p class="footer-note">Download raw tabular CSV at <a href="data/demographics/population_1793_2021.csv">population_1793_2021.csv</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

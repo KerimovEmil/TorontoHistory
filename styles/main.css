@@ -1575,6 +1575,304 @@ code {
   color: var(--text-secondary);
 }
 
+/* ==========================================================================
+   Multi-Page Components: Chronological Timeline, Namesakes, 3D & Gateway
+   ========================================================================== */
+
+.events-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.events-toolbar-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.search-input {
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.48rem 0.8rem;
+  min-width: 240px;
+}
+
+.search-input:focus {
+  outline: 2px solid rgba(28, 107, 120, 0.35);
+  border-color: var(--accent-teal);
+}
+
+.view-toggle-group,
+.color-mode-group {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+/* Vertical Editorial Timeline Spine */
+.timeline-spine-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.timeline-era-banner {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-inverse);
+  background: var(--bg-ink);
+  display: inline-block;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.15rem;
+}
+
+.timeline-spine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding-left: 2rem;
+}
+
+.timeline-spine::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--border-strong);
+}
+
+.timeline-node {
+  position: relative;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.timeline-node-marker {
+  position: absolute;
+  left: -2rem;
+  top: 16px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent-brick);
+  border: 3px solid var(--bg-page);
+  box-shadow: 0 0 0 1.5px var(--accent-brick);
+  transform: translateX(3px);
+}
+
+.timeline-node-year {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--accent-brick);
+  padding-top: 0.85rem;
+}
+
+.timeline-node-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.timeline-node-card h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.timeline-node-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.timeline-loc-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent-teal);
+}
+
+.timeline-node-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.65rem;
+  margin-top: 0.2rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.timeline-node-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.timeline-node-sources {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* Namesakes Directory */
+.namesakes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.15rem;
+}
+
+.namesake-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.namesake-lifespan {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent-brick);
+  font-weight: 600;
+}
+
+.namesake-card h3 {
+  font-size: 1.22rem;
+  margin-top: 0.15rem;
+}
+
+.namesake-role {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.namesake-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.place-chip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--accent-teal);
+  background: rgba(28, 107, 120, 0.10);
+  padding: 0.18rem 0.5rem;
+  border-radius: 4px;
+}
+
+.namesake-bio {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.namesake-legacy {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  background: var(--bg-page);
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--accent-brass);
+}
+
+/* 3D Explorer Controls */
+.speed-select {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.48rem 0.6rem;
+  cursor: pointer;
+}
+
+.legend-3d {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem 0.65rem;
+  margin-top: 0.7rem;
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+}
+
+/* Home Page Gateway Cards */
+.gateway-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.15rem;
+}
+
+.gateway-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.gateway-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-brick);
+  text-decoration: none;
+}
+
+.gateway-tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-brick);
+}
+
+.gateway-card h3 {
+  font-size: 1.3rem;
+}
+
+.gateway-card p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  flex: 1;
+}
+
+.gateway-cta {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--accent-teal);
+  margin-top: 0.35rem;
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   .hero-inner {
@@ -1627,5 +1925,15 @@ code {
   .census-node-pop {
     display: none;
   }
+
+  .timeline-node {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+
+  .timeline-node-year {
+    padding-top: 0;
+  }
 }
+
 

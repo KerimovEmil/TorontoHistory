@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Toronto Through Time — TorontoHistory</title>
+  <meta name="description" content="Explore Old Toronto in interactive 3D WebGL using MapLibre GL, OpenFreeMap, and official City of Toronto 3D Massing spatially joined with verified Heritage Register and RentSafeTO construction years." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- MapLibre GL JS 4.7 (Open-Source WebGL 3D Engine) -->
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <script defer src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/explore3dPage.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary pages">
+        <a href="index.html" class="nav-link">Borders &amp; Map</a>
+        <a href="explore3d.html" class="nav-link active" aria-current="page">3D View</a>
+        <a href="events.html" class="nav-link">Major Events</a>
+        <a href="population.html" class="nav-link">Population</a>
+        <a href="culture.html" class="nav-link">Culture &amp; Immigration</a>
+        <a href="maps.html" class="nav-link">Archival Maps</a>
+        <a href="sources.html" class="nav-link">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-atlas" aria-labelledby="view3d-heading">
+      <div class="section-header-bar">
+        <div>
+          <p class="eyebrow">MapLibre GL + OpenFreeMap + City of Toronto 3D Massing</p>
+          <h1 id="view3d-heading" style="font-size:clamp(1.75rem,2.6vw,2.4rem);">3D Toronto Through Time (Verified Buildings)</h1>
+          <p class="section-subtitle">
+            Orbit, tilt, and scrub through 1793–2025. Every extruded 3D building uses official City of Toronto 3D Massing heights joined exclusively with verified construction years from the Heritage Register, RentSafeTO, and iconic landmarks—zero guessed dates.
+          </p>
+        </div>
+        <div class="era-quick-tabs" id="camera-presets" role="group" aria-label="3D camera presets">
+          <button type="button" class="era-tab-btn active" data-preset="downtown">Downtown Skyline</button>
+          <button type="button" class="era-tab-btn" data-preset="oldtown">Old Town of York</button>
+          <button type="button" class="era-tab-btn" data-preset="yorkville">Yorkville &amp; Bloor</button>
+          <button type="button" class="era-tab-btn" data-preset="waterfront">Harbourfront</button>
+          <button type="button" class="era-tab-btn" data-preset="topdown">Top-Down 2D</button>
+        </div>
+      </div>
+
+      <div class="atlas-workspace">
+        <aside class="atlas-sidebar" aria-label="3D timeline and layer controls">
+          <div class="year-readout-panel">
+            <div class="year-readout-top">
+              <span class="year-label">Active 3D Year</span>
+              <span class="year-badge" id="bldg-count-badge">Loading…</span>
+            </div>
+            <div class="year-display" id="year-3d-display">2025</div>
+            <div class="playback-controls">
+              <button type="button" id="btn-3d-play" class="btn-primary">
+                <span id="play-3d-icon">&#9654;</span> <span id="play-3d-label">Play Growth</span>
+              </button>
+              <select id="speed-3d" class="speed-select" aria-label="Animation speed">
+                <option value="2">2 yr/s</option>
+                <option value="6" selected>6 yr/s</option>
+                <option value="15">15 yr/s</option>
+              </select>
+            </div>
+            <div class="scrubber-wrap">
+              <input type="range" id="year-3d-slider" min="1793" max="2025" value="2025" step="1" aria-label="3D building year slider" />
+              <div class="scrubber-ticks">
+                <span>1793</span>
+                <span>1850</span>
+                <span>1900</span>
+                <span>1931</span>
+                <span>1967</span>
+                <span>1998</span>
+                <span>2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="layers-panel">
+            <h3>3D Color Mode</h3>
+            <div class="color-mode-group" role="group" aria-label="3D building color mode">
+              <button type="button" class="pill-btn active" id="mode-era" data-mode="era">Architectural Era</button>
+              <button type="button" class="pill-btn" id="mode-source" data-mode="source">Data Provenance</button>
+            </div>
+            <div class="legend-3d" id="legend-3d"></div>
+
+            <h3 style="margin-top:1rem;">Historical 3D Context Layers</h3>
+            <div class="layer-toggles">
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-3d-annex" checked />
+                <span class="swatch" style="background:#b54526;"></span>
+                <span>Annexation Borders <small>(1834–1967)</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-3d-shoreline" checked />
+                <span class="swatch swatch-shoreline"></span>
+                <span>Historical Shoreline <small>(1818–1910)</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-3d-streetcars" />
+                <span class="swatch swatch-streetcars"></span>
+                <span>Streetcar Routes <small>(1861–1961)</small></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="context-panel">
+            <h3>3D Building Inspector</h3>
+            <div class="feature-inspector" id="inspector-3d" style="border-top:none;padding-top:0;">
+              <span class="inspector-hint">Click any extruded 3D building to inspect its measured height, verified construction year, and official source record. Right-click + drag (or Ctrl + drag) to rotate and tilt the camera.</span>
+            </div>
+          </div>
+        </aside>
+
+        <div class="map-stage">
+          <div id="map-3d" class="toronto-map" role="application" aria-label="Interactive 3D historical map of Toronto"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory 3D</strong> — Built with MapLibre GL JS &amp; OpenFreeMap using official City of Toronto Open Data (<a href="sources.html">View Full Sources</a>).</p>
+      <p class="footer-note">Inspired by <a href="https://torontothroughtime.com/methodology" target="_blank" rel="noopener">Toronto Through Time</a>; restricted strictly to verified build dates.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Public-Domain Archival Maps (1792–1912) — TorontoHistory</title>
+  <meta name="description" content="Inspect 10 high-resolution public-domain historical maps of York and Toronto (1792 Bouchette through 1912 Streetcar Network) or overlay them directly on the interactive map." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/mapsPage.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary pages">
+        <a href="index.html" class="nav-link">Borders &amp; Map</a>
+        <a href="explore3d.html" class="nav-link">3D View</a>
+        <a href="events.html" class="nav-link">Major Events</a>
+        <a href="population.html" class="nav-link">Population</a>
+        <a href="culture.html" class="nav-link">Culture &amp; Immigration</a>
+        <a href="maps.html" class="nav-link active" aria-current="page">Archival Maps</a>
+        <a href="sources.html" class="nav-link">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Public-Domain Archival Cartography · 1792–1912</p>
+          <h1>Original Historical Maps of York &amp; Toronto</h1>
+          <p class="hero-lead">
+            Inspect verified public-domain cartographic plates from Library and Archives Canada, Toronto Public Library (Baldwin Collection), and City of Toronto Archives—or project any plate directly onto the live interactive map.
+          </p>
+        </div>
+        <dl class="hero-metrics" aria-label="Cartographic archive stats">
+          <div class="metric-item">
+            <dt>Archival Plates</dt>
+            <dd>10 <span class="metric-unit">WebP verified</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Time Span</dt>
+            <dd>120 yr <span class="metric-unit">1792–1912</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>License</dt>
+            <dd>PD <span class="metric-unit">Public Domain</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Integrity</dt>
+            <dd>SHA-256 <span class="metric-unit">verified</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="maps-gallery-heading">
+      <h2 id="maps-gallery-heading" style="margin-bottom:1.25rem;font-size:clamp(1.6rem,2.3vw,2.1rem);">Cartographic Plate Gallery</h2>
+      <div class="maps-grid" id="maps-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory</strong> — Public-domain historical maps cataloged in <code>data/maps/catalog.json</code> (<a href="sources.html">View Sources</a>).</p>
+      <p class="footer-note">Click "Overlay on Live Map" on any plate to project it onto the interactive Borders &amp; Map explorer.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="map-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-header">
+        <div>
+          <span class="lightbox-year" id="lightbox-year"></span>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-cartographer"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close map viewer">&times;</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightbox-notes"></p>
+        <div class="lightbox-actions">
+          <a id="lightbox-overlay-link" class="btn-primary" href="index.html">Overlay on Live Map &rarr;</a>
+          <a id="lightbox-source-link" class="btn-secondary" target="_blank" rel="noopener">Archival Record &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

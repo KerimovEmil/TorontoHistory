@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primary Sources &amp; Licensing Registry — TorontoHistory</title>
+  <meta name="description" content="Complete, searchable bibliography and licensing attribution for every GIS layer, census count, historical map, 3D building footprint, and timeline milestone in TorontoHistory." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/sourcesPage.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary pages">
+        <a href="index.html" class="nav-link">Borders &amp; Map</a>
+        <a href="explore3d.html" class="nav-link">3D View</a>
+        <a href="events.html" class="nav-link">Major Events</a>
+        <a href="population.html" class="nav-link">Population</a>
+        <a href="culture.html" class="nav-link">Culture &amp; Immigration</a>
+        <a href="maps.html" class="nav-link">Archival Maps</a>
+        <a href="sources.html" class="nav-link active" aria-current="page">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Zero-Unsourced-Claims Contract</p>
+          <h1>Primary Sources &amp; Licensing Attribution</h1>
+          <p class="hero-lead">
+            Every polygon, 3D building height, census figure, timeline milestone, namesake biography, and archival map plate in TorontoHistory is verified by automated CI against <code>sources/registry.json</code>.
+          </p>
+        </div>
+        <dl class="hero-metrics" aria-label="Registry summary">
+          <div class="metric-item">
+            <dt>Verified Sources</dt>
+            <dd id="metric-total-sources">—</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Open / Commercial OK</dt>
+            <dd id="metric-open-sources">—</dd>
+          </div>
+          <div class="metric-item">
+            <dt>Non-Commercial Tagged</dt>
+            <dd id="metric-nc-sources">—</dd>
+          </div>
+          <div class="metric-item">
+            <dt>CI Validation</dt>
+            <dd>100% <span class="metric-unit">enforced</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="content-section" aria-labelledby="registry-heading">
+      <div class="events-toolbar">
+        <div>
+          <h2 id="registry-heading">Master Provenance Registry</h2>
+        </div>
+        <div class="events-toolbar-controls">
+          <input type="search" id="sources-search" class="search-input" placeholder="Search title, author, DOI, license…" aria-label="Search sources" />
+        </div>
+      </div>
+
+      <div class="filter-bar" id="sources-filter-bar" role="group" aria-label="Filter sources by type"></div>
+
+      <div class="sources-table-wrap">
+        <table class="sources-table">
+          <thead>
+            <tr>
+              <th>Title &amp; Authors</th>
+              <th>Type</th>
+              <th>Year</th>
+              <th>License</th>
+              <th>Link / DOI</th>
+            </tr>
+          </thead>
+          <tbody id="sources-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory</strong> — Repository code licensed under GPL-3.0; third-party data retains upstream institutional licenses.</p>
+      <p class="footer-note">Raw JSON registry: <a href="sources/registry.json">sources/registry.json</a></p>
+    </div>
+  </footer>
+</body>
+</html>

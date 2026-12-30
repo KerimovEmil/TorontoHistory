@@ -345,6 +345,58 @@
       "commercial_use_allowed": true,
       "attribution_required": "Toronto Transit Commission, Official Historical Milestones.",
       "notes": "Primary transit dates including TTC founding (1921), Yonge Subway opening (March 30, 1954), Bloor-Danforth Subway (1966), and Scarborough RT (1985–2023)."
+    },
+    {
+      "id": "cot-open-3d-massing",
+      "title": "3D Massing — City of Toronto Context Building Footprints & Heights",
+      "authors": ["City of Toronto City Planning — Urban Design"],
+      "publisher": "City of Toronto Open Data Portal",
+      "year": 2025,
+      "source_type": "official_government_open_data",
+      "url": "https://open.toronto.ca/dataset/3d-massing/",
+      "license": "Open Government Licence – Toronto",
+      "commercial_use_allowed": true,
+      "attribution_required": "Contains information licensed under the Open Government Licence – Toronto. City of Toronto, 3D Massing.",
+      "notes": "Official 3D building footprint polygons with measured roof elevation and building heights (MAX_HEIGHT / AVG_HEIGHT) across Toronto."
+    },
+    {
+      "id": "cot-open-apartment-registry",
+      "title": "Apartment Building Registration Data (RentSafeTO)",
+      "authors": ["City of Toronto Municipal Licensing & Standards"],
+      "publisher": "City of Toronto Open Data Portal",
+      "year": 2026,
+      "source_type": "official_government_open_data",
+      "url": "https://open.toronto.ca/dataset/apartment-building-registration/",
+      "license": "Open Government Licence – Toronto",
+      "commercial_use_allowed": true,
+      "attribution_required": "Contains information licensed under the Open Government Licence – Toronto. City of Toronto, Apartment Building Registration.",
+      "notes": "Official municipal registry of multi-unit residential buildings (3+ storeys, 10+ units) recording verified year built, storeys, and coordinates."
+    },
+    {
+      "id": "dcb-dictionary-canadian-biography",
+      "title": "Dictionary of Canadian Biography / Dictionnaire biographique du Canada",
+      "authors": ["University of Toronto", "Université Laval"],
+      "publisher": "University of Toronto Press / Les Presses de l'Université Laval",
+      "year": "1966-2025",
+      "source_type": "academic_reference",
+      "url": "https://www.biographi.ca/",
+      "license": "Public Historical Facts / Bibliographic Citation",
+      "commercial_use_allowed": true,
+      "attribution_required": "Dictionary of Canadian Biography, University of Toronto / Université Laval (biographi.ca).",
+      "notes": "Peer-reviewed biographical entries for Sheriff William Botsford Jarvis, Joseph Bloore, William Warren Baldwin, Robert Baldwin, John Graves Simcoe, George Taylor Denison, William Allan, John George Howard, and William Peyton Hubbard."
+    },
+    {
+      "id": "toronto-street-names-wise-gould",
+      "title": "Toronto Street Names: An Illustrated Guide to Their Origins",
+      "authors": ["Leonard Wise", "Allan Gould"],
+      "publisher": "Firefly Books",
+      "year": 2000,
+      "source_type": "academic_reference",
+      "url": "https://www.toronto.ca/city-government/accountability-operations-customer-service/access-city-information-or-records/city-of-toronto-archives/",
+      "license": "Public Historical Facts / Bibliographic Citation",
+      "commercial_use_allowed": true,
+      "attribution_required": "Wise, Leonard & Gould, Allan, Toronto Street Names: An Illustrated Guide to Their Origins (2000), cross-referenced with City of Toronto Archives.",
+      "notes": "Standard reference on the etymology and historical figures behind Toronto street and neighbourhood names."
     }
   ]
 }
