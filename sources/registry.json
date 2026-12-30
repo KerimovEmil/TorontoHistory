@@ -410,6 +410,19 @@
       "commercial_use_allowed": true,
       "attribution_required": "Frommer's, 'History in Toronto' (frommers.com/destinations/toronto/in-depth/history/), cross-referenced against primary municipal and federal archives.",
       "notes": "Narrative historical overview and cultural vignettes ('Muddy York', 'Toronto the Good', 'Montréal's Loss, Toronto's Gain') cross-checked with primary sources."
+    },
+    {
+      "id": "cot-gis-historic-aerials",
+      "title": "City of Toronto GIS Historical Aerial Photography (1939–2025) & Bare-Earth LiDAR Basemap Services",
+      "authors": ["City of Toronto Geospatial Competency Centre"],
+      "publisher": "City of Toronto ArcGIS REST Services",
+      "year": "1939-2025",
+      "source_type": "official_government_open_data",
+      "url": "https://gis.toronto.ca/arcgis/rest/services/basemap",
+      "license": "Open Government Licence – Toronto",
+      "commercial_use_allowed": true,
+      "attribution_required": "Contains information licensed under the Open Government Licence – Toronto. City of Toronto GIS Historical Aerial Imagery & LiDAR.",
+      "notes": "Public Web Mercator (EPSG:3857) XYZ tile services for 1939, 1954, 1965, 1978, 1999, 2015, and 2025 aerial orthophotos plus 2015 Bare-Earth LiDAR Hillshade."
     }
   ]
 }

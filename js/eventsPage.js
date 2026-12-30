@@ -1,4 +1,5 @@
 import { fetchJSON } from "./dataLoader.js";
+import { createPeriodMapController } from "./periodMapEngine.js";
 
 const CATEGORY_LABELS = {
   all: "All Milestones",
@@ -110,10 +111,17 @@ async function initEventsPage() {
   let manualVignetteOverride = false;
   let observer = null;
 
-  // Initialize Leaflet mini-map (OpenStreetMap + archival CSS filter)
+  // Initialize Leaflet mini-map with reusable Modern / Period Map Engine
   let miniMap = null;
+  let periodMap = null;
   let backgroundDotsLayer = null;
   let activeMarker = null;
+
+  const btnBasemapModern = document.getElementById("story-basemap-modern");
+  const btnBasemapPeriod = document.getElementById("story-basemap-period");
+  const plateToggleWrap = document.getElementById("story-plate-toggle-wrap");
+  const plateToggle = document.getElementById("story-plate-toggle");
+  const periodStatusBar = document.getElementById("story-period-status");
 
   if (typeof L !== "undefined" && document.getElementById("story-mini-map")) {
     miniMap = L.map("story-mini-map", {
@@ -124,10 +132,36 @@ async function initEventsPage() {
       attributionControl: true,
     });
 
-    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 18,
-      attribution: "&copy; OpenStreetMap",
-    }).addTo(miniMap);
+    periodMap = createPeriodMapController(miniMap, {
+      initialMode: "modern",
+      initialYear: 1793,
+      includeBoundaryVectors: true,
+      includeArchivalPlate: true,
+      plateOpacity: 0.48,
+      onStateChange(info) {
+        if (periodStatusBar) {
+          periodStatusBar.textContent = info.periodLabel;
+          periodStatusBar.classList.toggle("is-period", info.mode === "period");
+        }
+        if (plateToggleWrap) {
+          plateToggleWrap.hidden = !(info.mode === "period" && info.hasArchivalPlate);
+        }
+      },
+    });
+
+    [btnBasemapModern, btnBasemapPeriod].forEach((btn) => {
+      if (!btn) return;
+      btn.addEventListener("click", () => {
+        const next = btn.dataset.basemap;
+        btnBasemapModern?.classList.toggle("active", next === "modern");
+        btnBasemapPeriod?.classList.toggle("active", next === "period");
+        periodMap.setMode(next);
+      });
+    });
+
+    plateToggle?.addEventListener("change", () => {
+      periodMap.setPlateVisible(plateToggle.checked);
+    });
 
     backgroundDotsLayer = L.layerGroup().addTo(miniMap);
   }
@@ -187,6 +221,11 @@ async function initEventsPage() {
     link2D.href = mapDeepLink(ev.location, ev.start_year);
     link3D.href = `explore3d.html?year=${Math.max(1793, Math.min(2025, ev.start_year))}`;
 
+    // Sync Period Map Engine to this milestone's year
+    if (periodMap) {
+      periodMap.setYear(ev.start_year);
+    }
+
     // Sync vignette by era unless user manually cycled it recently
     if (!manualVignetteOverride) {
       const targetVigId = ERA_TO_VIGNETTE[ev.era_id];
@@ -242,16 +281,24 @@ async function initEventsPage() {
     });
   }
 
+  let isProgrammaticScroll = false;
+  let scrollUnlockTimer = null;
+
   function scrollToEvent(eventId) {
     const targetEv = filteredEvents.find((e) => e.id === eventId);
     if (!targetEv) return;
 
     if (viewMode === "story") {
+      isProgrammaticScroll = true;
+      clearTimeout(scrollUnlockTimer);
       setActiveEvent(targetEv, { fly: true });
       const card = storyChronicle.querySelector(`.story-event-card[data-event-id="${eventId}"]`);
       if (card) {
         card.scrollIntoView({ behavior: "smooth", block: "center" });
       }
+      scrollUnlockTimer = setTimeout(() => {
+        isProgrammaticScroll = false;
+      }, 900);
     } else {
       const card = container.querySelector(`[data-event-id="${eventId}"]`);
       if (card) {
@@ -349,6 +396,7 @@ async function initEventsPage() {
 
     observer = new IntersectionObserver(
       (entries) => {
+        if (isProgrammaticScroll) return;
         // Pick the intersecting card closest to the upper-middle reading band
         const visible = entries
           .filter((e) => e.isIntersecting)

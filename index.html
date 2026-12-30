@@ -178,6 +178,13 @@
         </aside>
 
         <div class="map-stage">
+          <div class="map-stage-topbar">
+            <div class="basemap-switcher" role="group" aria-label="Choose main map basemap view">
+              <button type="button" class="basemap-btn active" id="main-basemap-modern" data-basemap="modern">Modern Map</button>
+              <button type="button" class="basemap-btn" id="main-basemap-period" data-basemap="period">Period Map</button>
+            </div>
+            <div class="period-status-pill" id="main-period-status">Modern OpenStreetMap (Archival Tint)</div>
+          </div>
           <div id="toronto-map" class="toronto-map" role="application" aria-label="Interactive historical map of Toronto"></div>
           <div class="map-legend" id="map-legend">
             <div class="legend-item"><span class="legend-box legend-annex-new"></span> Newly Annexed</div>

@@ -128,9 +128,22 @@
               <p class="story-stage-loc" id="story-active-loc">Toronto, Ontario</p>
             </div>
 
+            <div class="basemap-bar" role="group" aria-label="Choose basemap view">
+              <div class="basemap-switcher">
+                <button type="button" class="basemap-btn active" id="story-basemap-modern" data-basemap="modern">Modern Map</button>
+                <button type="button" class="basemap-btn" id="story-basemap-period" data-basemap="period">Period Map</button>
+              </div>
+              <label class="plate-toggle-label" id="story-plate-toggle-wrap" hidden>
+                <input type="checkbox" id="story-plate-toggle" checked />
+                <span>Survey Plate</span>
+              </label>
+            </div>
+
             <div class="story-mini-map-wrap">
               <div id="story-mini-map" class="toronto-map story-mini-map" role="application" aria-label="Synchronized historical milestone map"></div>
             </div>
+
+            <div class="period-status-bar" id="story-period-status">Modern OpenStreetMap (Archival Tint)</div>
 
             <div class="story-stage-actions">
               <a id="story-link-2d" href="index.html" class="btn-secondary story-action-btn">Full 2D Borders Map &rarr;</a>

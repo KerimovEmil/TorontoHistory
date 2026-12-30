@@ -1,4 +1,5 @@
 import { fetchJSON } from "./dataLoader.js";
+import { createPeriodMapController } from "./periodMapEngine.js";
 
 const TORONTO_CENTER = [43.685, -79.383];
 const DEFAULT_ZOOM = 11;
@@ -23,11 +24,33 @@ export function initMapExplorer(datasets) {
     scrollWheelZoom: true,
   });
 
-  // OpenStreetMap basemap (styled with warm archival desaturation via CSS .leaflet-tile-pane)
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    maxZoom: 19,
-  }).addTo(map);
+  // Reusable Modern / Period Map Engine (index.html renders its own interactive boundaries)
+  const mainStatusEl = document.getElementById("main-period-status");
+  const btnModern = document.getElementById("main-basemap-modern");
+  const btnPeriod = document.getElementById("main-basemap-period");
+
+  const periodMap = createPeriodMapController(map, {
+    initialMode: "modern",
+    initialYear: 1912,
+    includeBoundaryVectors: false,
+    includeArchivalPlate: false,
+    onStateChange(info) {
+      if (mainStatusEl) {
+        mainStatusEl.textContent = info.periodLabel;
+        mainStatusEl.classList.toggle("is-period", info.mode === "period");
+      }
+    },
+  });
+
+  [btnModern, btnPeriod].forEach((btn) => {
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const next = btn.dataset.basemap;
+      btnModern?.classList.toggle("active", next === "modern");
+      btnPeriod?.classList.toggle("active", next === "period");
+      periodMap.setMode(next);
+    });
+  });
 
   const activeLayerGroup = L.layerGroup().addTo(map);
   const optionalLayers = new Map();
@@ -265,6 +288,7 @@ export function initMapExplorer(datasets) {
       btn.classList.toggle("active", Math.abs(ty - year) <= 10 || (ty === 2021 && year >= 1998));
     });
 
+    periodMap.setYear(year);
     renderBoundariesForYear(year);
 
     if (adjustZoom) {

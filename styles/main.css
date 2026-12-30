@@ -2264,6 +2264,123 @@ code {
   outline-offset: 2px;
 }
 
+/* ==========================================================================
+   Reusable Period Map Switcher & Tile Filters (events.html + index.html)
+   ========================================================================== */
+
+.basemap-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--bg-page);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.map-stage-topbar {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 650;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: calc(100% - 4.25rem);
+}
+
+.basemap-switcher {
+  display: inline-flex;
+  background: rgba(253, 251, 247, 0.96);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 2px;
+  box-shadow: var(--shadow-sm);
+}
+
+.basemap-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.basemap-btn:hover {
+  color: var(--text-primary);
+}
+
+.basemap-btn.active {
+  background: var(--bg-ink);
+  color: var(--text-inverse);
+}
+
+.plate-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.plate-toggle-label[hidden] {
+  display: none;
+}
+
+.period-status-bar {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  background: var(--bg-page);
+  padding: 0.42rem 0.9rem;
+  border-top: 1px solid var(--border-subtle);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.period-status-bar.is-period {
+  color: var(--accent-teal);
+  background: rgba(28, 107, 120, 0.08);
+  font-weight: 600;
+}
+
+.period-status-pill {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  background: rgba(253, 251, 247, 0.94);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 0.28rem 0.72rem;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(4px);
+}
+
+.period-status-pill.is-period {
+  color: var(--accent-teal);
+  border-color: rgba(28, 107, 120, 0.45);
+  font-weight: 600;
+}
+
+/* Override default OSM archival sepia filter when showing real Period Aerials or Bare-Earth LiDAR */
+.toronto-map.is-period-aerial .leaflet-tile-pane {
+  filter: contrast(1.04) brightness(1.02);
+}
+
+.toronto-map.is-period-terrain .leaflet-tile-pane {
+  filter: sepia(32%) saturate(65%) brightness(1.08) contrast(0.9);
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   .hero-inner {
