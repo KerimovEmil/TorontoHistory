@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TorontoHistory — Interactive Atlas of Toronto's Borders, Demographics &amp; Past</title>
+  <meta name="description" content="Explore Toronto's historical boundaries from Indigenous treaties and the 1793 Town of York through 51 annexations, Metropolitan Toronto, and amalgamation, paired with verified census demographics, major events, and public-domain archival maps." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313202c'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f7f4ed' font-family='Georgia,serif' font-size='28' font-weight='600'%3ETH%3C/text%3E%3C/svg%3E" />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Leaflet 1.9.4 -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Chart.js 4.4 -->
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="styles/main.css" />
+  <script defer type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="TorontoHistory Home">
+        <span class="brand-mark" aria-hidden="true">TH</span>
+        <div class="brand-text">
+          <span class="brand-title">TorontoHistory</span>
+          <span class="brand-sub">Primary-Source Historical Atlas</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary sections">
+        <a href="#atlas" class="nav-link active" data-section="atlas">Borders &amp; Map</a>
+        <a href="#timeline" class="nav-link" data-section="timeline">Major Events</a>
+        <a href="#demographics" class="nav-link" data-section="demographics">People &amp; Culture</a>
+        <a href="#maps-gallery" class="nav-link" data-section="maps-gallery">Archival Maps</a>
+        <a href="#sources" class="nav-link" data-section="sources">Sources</a>
+      </nav>
+
+      <div class="header-meta">
+        <span class="verified-stat" id="header-source-count">26 Verified Sources</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Introduction -->
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Pre-1793 Indigenous Homelands to Modern Megacity</p>
+          <h1>How Toronto Grew, Shifted, and Redefined Its Borders</h1>
+          <p class="hero-lead">
+            An interactive, strictly cited archive of Toronto's territorial annexations, Lake Ontario shoreline reclamation, buried rivers, streetcar corridors, census demographics, and public-domain cartography.
+          </p>
+        </div>
+        <dl class="hero-metrics" aria-label="Archive coverage">
+          <div class="metric-item">
+            <dt>Annexation Records</dt>
+            <dd>51 <span class="metric-unit">1834–1967</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Shoreline Surveys</dt>
+            <dd>12 <span class="metric-unit">1818–1910</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Population Span</dt>
+            <dd>2.79M <span class="metric-unit">from 241 in 1797</span></dd>
+          </div>
+          <div class="metric-item">
+            <dt>Archival Plates</dt>
+            <dd>10 <span class="metric-unit">1792–1912 PD</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Section 1: Interactive Evolving Borders & Map Explorer -->
+    <section class="section-atlas" id="atlas" aria-labelledby="atlas-heading">
+      <div class="section-header-bar">
+        <div>
+          <h2 id="atlas-heading">Interactive Territorial &amp; Landscape Explorer</h2>
+          <p class="section-subtitle">Scrub through time or press Play to watch Toronto expand from Treaty 13 and the 10-block Town of York across 51 annexations and Metropolitan federation.</p>
+        </div>
+        <div class="era-quick-tabs" id="era-quick-tabs" role="tablist" aria-label="Jump to historical era"></div>
+      </div>
+
+      <div class="atlas-workspace">
+        <!-- Left Sidebar: Controls, Layers & Active Era Info -->
+        <aside class="atlas-sidebar" aria-label="Map controls and historical context">
+          <div class="year-readout-panel">
+            <div class="year-readout-top">
+              <span class="year-label">Selected Year</span>
+              <span class="year-badge" id="active-era-tag">Loading…</span>
+            </div>
+            <div class="year-display" id="active-year-display">1912</div>
+            <div class="playback-controls">
+              <button type="button" id="btn-play-pause" class="btn-primary" aria-label="Play border evolution animation">
+                <span id="play-icon">&#9654;</span> <span id="play-label">Play Evolution</span>
+              </button>
+              <button type="button" id="btn-reset-view" class="btn-secondary">Reset View</button>
+            </div>
+            <div class="scrubber-wrap">
+              <input type="range" id="year-slider" min="1787" max="2025" value="1912" step="1" aria-label="Historical year scrubber" />
+              <div class="scrubber-ticks">
+                <span>1787</span>
+                <span>1834</span>
+                <span>1889</span>
+                <span>1912</span>
+                <span>1954</span>
+                <span>1998</span>
+                <span>2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="context-panel" id="era-context-panel">
+            <h3 id="era-title">Loading historical era…</h3>
+            <p id="era-description"></p>
+            <div class="context-stats-row">
+              <div class="mini-stat">
+                <span class="mini-label">Old City Pop.</span>
+                <span class="mini-val" id="stat-old-pop">—</span>
+              </div>
+              <div class="mini-stat">
+                <span class="mini-label">Modern Footprint Pop.</span>
+                <span class="mini-val" id="stat-modern-pop">—</span>
+              </div>
+            </div>
+            <div class="feature-inspector" id="feature-inspector">
+              <span class="inspector-hint">Click any boundary, annexation parcel, or transit line on the map to inspect its primary record and citation.</span>
+            </div>
+          </div>
+
+          <div class="layers-panel">
+            <h3>Historical Overlays</h3>
+            <div class="layer-toggles" id="layer-toggles">
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-shoreline" />
+                <span class="swatch swatch-shoreline"></span>
+                <span>Shoreline Evolution <small>(1818–1910)</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-wards" />
+                <span class="swatch swatch-wards"></span>
+                <span>Historical Wards <small>(1834–1914)</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-streetcars" />
+                <span class="swatch swatch-streetcars"></span>
+                <span>Streetcar Network <small>(1861–1961)</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-lost-rivers" />
+                <span class="swatch swatch-rivers"></span>
+                <span>Buried "Lost Rivers" <small class="nc-tag">NC</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-hcd" />
+                <span class="swatch swatch-hcd"></span>
+                <span>Heritage Districts <small>(32)</small></span>
+              </label>
+              <label class="layer-toggle">
+                <input type="checkbox" id="toggle-neighbourhoods" />
+                <span class="swatch swatch-neighbourhoods"></span>
+                <span>Modern Neighbourhoods <small>(158)</small></span>
+              </label>
+            </div>
+
+            <div class="map-overlay-control" id="raster-overlay-control" hidden>
+              <div class="overlay-header">
+                <span>Archival Map Overlay: <strong id="overlay-map-name">None</strong></span>
+                <button type="button" id="btn-clear-overlay" class="btn-link">Clear</button>
+              </div>
+              <label class="opacity-label">
+                Opacity
+                <input type="range" id="overlay-opacity" min="0.1" max="1" step="0.05" value="0.72" />
+              </label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Interactive Map Canvas -->
+        <div class="map-stage">
+          <div id="toronto-map" class="toronto-map" role="application" aria-label="Interactive historical map of Toronto"></div>
+          <div class="map-legend" id="map-legend">
+            <div class="legend-item"><span class="legend-box legend-annex-new"></span> Newly Annexed</div>
+            <div class="legend-item"><span class="legend-box legend-annex-prev"></span> Cumulative Old Toronto</div>
+            <div class="legend-item"><span class="legend-box legend-metro"></span> Metro / Amalgamated</div>
+            <div class="legend-item"><span class="legend-box legend-treaty"></span> Treaties / York</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Major Events Timeline -->
+    <section class="content-section" id="timeline" aria-labelledby="timeline-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Chronicle of Turning Points</p>
+        <h2 id="timeline-heading">Major Events Shaping Toronto</h2>
+        <p class="section-subtitle">Filter milestones by theme or select any event to fly directly to its historical site on the map above.</p>
+      </div>
+
+      <div class="filter-bar" id="timeline-filters" role="group" aria-label="Filter timeline by category"></div>
+      <div class="timeline-grid" id="timeline-grid"></div>
+    </section>
+
+    <!-- Section 3: Population & Cultural/Demographic Shifts -->
+    <section class="content-section section-tinted" id="demographics" aria-labelledby="demographics-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Official Censuses · 1797–2021</p>
+        <h2 id="demographics-heading">Population Growth &amp; Cultural Transformation</h2>
+        <p class="section-subtitle">
+          Historical comparisons often conflate Old Toronto's pre-1998 limits with the modern 630.2 km² city. Here, every census count is bound to its exact municipal boundary definition.
+        </p>
+      </div>
+
+      <div class="charts-layout">
+        <article class="chart-card chart-card-wide">
+          <div class="chart-card-header">
+            <div>
+              <h3>Population Trajectory by Geographic Boundary (1797–2021)</h3>
+              <p class="chart-note">Compare Old Toronto's legal corporate borders against constant-geography Metro/Amalgamated Toronto.</p>
+            </div>
+            <div class="chart-controls" role="group" aria-label="Population scale">
+              <button type="button" class="pill-btn active" data-scale="linear">Linear</button>
+              <button type="button" class="pill-btn" data-scale="logarithmic">Log Scale</button>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap">
+            <canvas id="population-chart"></canvas>
+          </div>
+          <div class="chart-footnote" id="population-footnote"></div>
+        </article>
+
+        <article class="chart-card">
+          <div class="chart-card-header">
+            <div>
+              <h3>1996 Pre-Amalgamation Breakdown</h3>
+              <p class="chart-note">The 6 Metro municipalities summing to 2,385,421 residents prior to Jan 1, 1998.</p>
+            </div>
+          </div>
+          <div class="chart-canvas-wrap chart-canvas-sm">
+            <canvas id="metro-1996-chart"></canvas>
+          </div>
+        </article>
+
+        <article class="chart-card chart-card-wide">
+          <div class="chart-card-header">
+            <div>
+              <h3>Ethnocultural &amp; Immigration Shifts (1871–2021)</h3>
+              <p class="chart-note" id="cultural-era-summary">Select a benchmark census year to inspect Toronto's demographic transformation.</p>
+            </div>
+            <div class="year-pill-group" id="cultural-year-pills" role="tablist" aria-label="Select cultural census year"></div>
+          </div>
+          <div class="cultural-body">
+            <div class="chart-canvas-wrap chart-canvas-sm">
+              <canvas id="cultural-chart"></canvas>
+            </div>
+            <div class="cultural-meta" id="cultural-meta"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Public-Domain Archival Maps Gallery -->
+    <section class="content-section" id="maps-gallery" aria-labelledby="maps-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Public-Domain Archival Cartography · 1792–1912</p>
+        <h2 id="maps-heading">Original Historical Maps of Toronto</h2>
+        <p class="section-subtitle">Inspect high-resolution WebP scans from Library and Archives Canada, Toronto Public Library, and City of Toronto Archives—or project any plate directly onto the live map.</p>
+      </div>
+
+      <div class="maps-grid" id="maps-grid"></div>
+    </section>
+
+    <!-- Section 5: Verified Primary Sources & Licensing -->
+    <section class="content-section section-tinted" id="sources" aria-labelledby="sources-heading">
+      <div class="section-intro">
+        <p class="eyebrow">Zero-Unsourced-Claims Registry</p>
+        <h2 id="sources-heading">Primary Sources &amp; Licensing Attribution</h2>
+        <p class="section-subtitle">Every polygon, census figure, timeline milestone, and map plate in this atlas traces directly to an entry in <code>sources/registry.json</code>.</p>
+      </div>
+
+      <div class="sources-table-wrap">
+        <table class="sources-table" id="sources-table">
+          <thead>
+            <tr>
+              <th>Title &amp; Authors</th>
+              <th>Type</th>
+              <th>Year</th>
+              <th>License</th>
+              <th>Link / DOI</th>
+            </tr>
+          </thead>
+          <tbody id="sources-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>TorontoHistory</strong> — Open-source historical archive (<a href="https://github.com/KerimovEmil/TorontoHistory" target="_blank" rel="noopener">GitHub Repository</a>). Code licensed under GPL-3.0; archival data retains upstream institutional licenses.</p>
+      <p class="footer-note">All spatial layers normalized to WGS84 (EPSG:4326) and validated by automated CI.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Archival Maps -->
+  <div class="lightbox" id="map-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-header">
+        <div>
+          <span class="lightbox-year" id="lightbox-year"></span>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-cartographer"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close map viewer">&times;</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <p id="lightbox-notes"></p>
+        <div class="lightbox-actions">
+          <button type="button" class="btn-primary" id="lightbox-overlay-btn">Project onto Live Map</button>
+          <a id="lightbox-source-link" class="btn-secondary" target="_blank" rel="noopener">Archival Record &nearr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
